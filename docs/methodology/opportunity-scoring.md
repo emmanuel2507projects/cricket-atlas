@@ -1,5 +1,5 @@
 ﻿# Analytical Methodology
-## CricketAtlas Portfolio â€” Community Cricket Data & Insights Analyst, Cricket Australia
+## CricketAtlas Portfolio  -  Community Cricket Data & Insights Analyst, Cricket Australia
 
 **Version:** 1.0  
 **Date:** 2026-12-18  
@@ -12,10 +12,10 @@
 
 1. [Overview and Analytical Philosophy](#1-overview-and-analytical-philosophy)
 2. [Epistemic Framework](#2-epistemic-framework)
-3. [Module 1 Methodology â€” National Participation Monitor](#3-module-1-methodology--national-participation-monitor)
-4. [Module 2 Methodology â€” Cricket Participation Explorer](#4-module-2-methodology--cricket-participation-explorer)
-5. [Module 3 Methodology â€” Victorian Opportunity Atlas](#5-module-3-methodology--victorian-opportunity-atlas)
-6. [Module 4 Methodology â€” Data Quality Observatory](#6-module-4-methodology--data-quality-observatory)
+3. [Module 1 Methodology  -  National Participation Monitor](#3-module-1-methodology--national-participation-monitor)
+4. [Module 2 Methodology  -  Cricket Participation Explorer](#4-module-2-methodology--cricket-participation-explorer)
+5. [Module 3 Methodology  -  Victorian Opportunity Atlas](#5-module-3-methodology--victorian-opportunity-atlas)
+6. [Module 4 Methodology  -  Data Quality Observatory](#6-module-4-methodology--data-quality-observatory)
 7. [What Cannot Be Answered](#7-what-cannot-be-answered)
 8. [Analytical Validation Approach](#8-analytical-validation-approach)
 9. [Statistical Limitations](#9-statistical-limitations)
@@ -29,7 +29,7 @@
 CricketAtlas analyses publicly available data to surface insights relevant to Cricket Australia's community participation agenda. The four MVP modules address complementary facets of that agenda:
 
 - **Module 1** tracks registered participation trajectories against CA's published 2027 strategic targets using the National Cricket Census time series.
-- **Module 2** characterises the total cricket-active population â€” beyond formal registrations â€” using AusPlay survey data, and contextualises the relationship between survey estimates and registered counts.
+- **Module 2** characterises the total cricket-active population  -  beyond formal registrations  -  using AusPlay survey data, and contextualises the relationship between survey estimates and registered counts.
 - **Module 3** maps cricket infrastructure against youth population distributions across Victorian Statistical Areas Level 2 (SA2), enriched with SEIFA socioeconomic context, to identify areas where facility access may warrant further investigation.
 - **Module 4** documents and displays the data quality properties of all pipeline inputs, so every insight produced by Modules 1â€“3 is accompanied by a transparent account of its provenance, limitations, and known defects.
 
@@ -61,7 +61,7 @@ All analyses in CricketAtlas conform to the following standing commitments:
 
 ## 2. Epistemic Framework
 
-All findings, claims, and inferences produced by CricketAtlas are assigned one of the following epistemic labels. These labels appear in research documents, pipeline outputs, and â€” where the distinction is material â€” in user-facing module text.
+All findings, claims, and inferences produced by CricketAtlas are assigned one of the following epistemic labels. These labels appear in research documents, pipeline outputs, and  -  where the distinction is material  -  in user-facing module text.
 
 ### Label Definitions
 
@@ -79,13 +79,13 @@ Labels are applied at the claim level, not the dataset level. A single analysis 
 
 - The statement "total registered participants in 2024-25 were 669,642" is [VERIFIED FACT] if the original CA source is confirmed, or [ASSUMPTION] if only secondary sources have been found.
 - The statement "Cricket Blast growth and junior club decline may reflect a Blast-to-club transition failure" is [HYPOTHESIS].
-- The statement "facilities per 1,000 children aged 5-12 provides an indicator of geographic access" is [PROXY MEASURE] â€” it substitutes for a direct measure of registered participation by SA2, which is not publicly available.
+- The statement "facilities per 1,000 children aged 5-12 provides an indicator of geographic access" is [PROXY MEASURE]  -  it substitutes for a direct measure of registered participation by SA2, which is not publicly available.
 
 Outputs that combine findings of different epistemic certainty carry an aggregate label for the most uncertain component. A chart annotated with verified data values but framed with a hypothetical interpretation must carry the [HYPOTHESIS] label for the interpretive frame.
 
 ---
 
-## 3. Module 1 Methodology â€” National Participation Monitor
+## 3. Module 1 Methodology  -  National Participation Monitor
 
 ### 3.1 Purpose and Scope
 
@@ -99,7 +99,7 @@ Module 1 produces a time-series view of Cricket Australia's registered participa
 
 ### 3.2 Primary Data Source
 
-**`data/raw/census/census_timeseries.csv`** â€” 79 rows; season Ã— state Ã— format Ã— gender Ã— count, assembled from CA press releases and state annual reports for seasons 2019-20 to 2024-25. Some cells for 2023-24 and 2024-25 are sourced from secondary outlets (CricExec; Indian wire services) and are labelled [ASSUMPTION: pending primary source verification] until confirmed at cricket.com.au.
+**`data/raw/census/census_timeseries.csv`**  -  79 rows; season Ã- state Ã- format Ã- gender Ã- count, assembled from CA press releases and state annual reports for seasons 2019-20 to 2024-25. Some cells for 2023-24 and 2024-25 are sourced from secondary outlets (CricExec; Indian wire services) and are labelled [ASSUMPTION: pending primary source verification] until confirmed at cricket.com.au.
 
 ### 3.3 Time Series Construction
 
@@ -114,8 +114,8 @@ Module 1 produces a time-series view of Cricket Australia's registered participa
 | Total registered (national) | 2019-20 to 2024-25 (6 seasons) |
 | Cricket Blast (national) | 2019-20 to 2023-24 (absolute); 2024-25 partial |
 | Junior club 9-17 | 2022-23 and 2023-24 confirmed; others sparse |
-| Women+girls â€” Segment A | 2019-20 to 2022-23 (clubs+Blast definition) |
-| Women+girls â€” Segment B | 2023-24 to 2024-25 (all formats definition) |
+| Women+girls  -  Segment A | 2019-20 to 2022-23 (clubs+Blast definition) |
+| Women+girls  -  Segment B | 2023-24 to 2024-25 (all formats definition) |
 | Girls aged 5-12 | 2022-23 and partial 2025-26 |
 | South Asian participants | 2023-24 and 2024-25 |
 
@@ -147,7 +147,7 @@ CAGR_required = (850,000 / 669,642) ^ (1/2) - 1 â‰ˆ 12.6%
 
 This required CAGR substantially exceeds the recent trajectory of approximately 1-2% per year, implying the 850,000 target is unlikely to be met at current growth rates. This is presented as a [VERIFIED FACT] in terms of the arithmetic and a [HYPOTHESIS] in terms of whether growth could accelerate sufficiently.
 
-### 3.5 Women+Girls Series Break â€” Non-Negotiable Treatment
+### 3.5 Women+Girls Series Break  -  Non-Negotiable Treatment
 
 The women+girls participation series contains a confirmed definition change between the 2022-23 and 2023-24 census releases:
 
@@ -160,9 +160,9 @@ This is a methodological discontinuity, not a real participation change. The ste
 
 1. The two segments are stored and displayed as separate series (`womens_segment_a`, `womens_segment_b`).
 2. No trend line, arrow, or percentage change annotation connects Segment A to Segment B values.
-3. All visualisations display a vertical break marker at the 2022-23/2023-24 boundary, labelled "Definition change â€” series not comparable across this boundary."
+3. All visualisations display a vertical break marker at the 2022-23/2023-24 boundary, labelled "Definition change  -  series not comparable across this boundary."
 4. All text narratives that reference both segments include the sentence: "The 2023-24 figure uses an expanded definition that includes all formats; it is not directly comparable with figures from 2022-23 and earlier."
-5. Any CAGR or growth calculation for the women+girls series uses only Segment A (for historical trend) or only Segment B (for current period trend) â€” never across the break.
+5. Any CAGR or growth calculation for the women+girls series uses only Segment A (for historical trend) or only Segment B (for current period trend)  -  never across the break.
 
 **CA's published target of 140,000 female registered participants by 2027** is tracked against Segment B figures only, since the target was presumably set with the broader definition in mind. This is flagged as [ASSUMPTION] until CA documentation confirming the target's definition basis is found.
 
@@ -186,15 +186,15 @@ CA's Chief of Cricket publicly identified the divergence between Blast growth (1
 
 **What cannot be established [HYPOTHESIS]:** Whether individual Blast participants are failing to convert to club cricket, whether this reflects age-range mismatch, pricing, format preference, or geographic barriers. Establishing these would require individual longitudinal registration data with format and pathway attribution.
 
-All outputs presenting the Blast/junior club trend include a prominent caveat: "These are aggregate counts in separate programs at a point in time. This chart shows what the data shows â€” an aggregate divergence â€” and cannot establish whether individual Blast participants are or are not transitioning to clubs."
+All outputs presenting the Blast/junior club trend include a prominent caveat: "These are aggregate counts in separate programs at a point in time. This chart shows what the data shows  -  an aggregate divergence  -  and cannot establish whether individual Blast participants are or are not transitioning to clubs."
 
 ---
 
-## 4. Module 2 Methodology â€” Cricket Participation Explorer
+## 4. Module 2 Methodology  -  Cricket Participation Explorer
 
 ### 4.1 Purpose and Scope
 
-Module 2 characterises the total cricket-active population using AusPlay survey data. Its distinct value relative to Module 1 is that AusPlay captures participation beyond formal registration â€” including informal, unregistered, and occasional play. It addresses:
+Module 2 characterises the total cricket-active population using AusPlay survey data. Its distinct value relative to Module 1 is that AusPlay captures participation beyond formal registration  -  including informal, unregistered, and occasional play. It addresses:
 
 1. What is the total cricket-active population (beyond registered participants)?
 2. What proportion participate in organised cricket vs informal cricket?
@@ -218,7 +218,7 @@ Nine AusPlay Excel files downloaded from the Australian Sports Commission (CC BY
 | `ausplay_by_sport_2022-07_2023-06.xlsx` | Jul 2022â€“Jun 2023 | CATI telephone |
 | `ausplay_vic_2022-07_2023-06.xlsx` | Jul 2022â€“Jun 2023 | CATI telephone |
 
-### 4.3 The July 2023 Methodology Break â€” Non-Negotiable Treatment
+### 4.3 The July 2023 Methodology Break  -  Non-Negotiable Treatment
 
 AusPlay switched from Computer-Assisted Telephone Interviewing (CATI) to an online panel methodology (Dynata) in July 2023. The Australian Sports Commission explicitly states the two series cannot be directly compared.
 
@@ -234,10 +234,10 @@ The apparent shift in cricket participation estimates at the break:
 **Required treatment in every output:**
 
 1. Pre-2023 and post-2023 series are stored and displayed as distinct series with different visual encoding (dashed line for pre-2023 CATI; solid line for post-2023 online panel).
-2. A vertical discontinuity marker is placed at July 2023, labelled: "Methodology change â€” CATI to online panel. Data before and after this point cannot be directly compared. Source: Australian Sports Commission."
+2. A vertical discontinuity marker is placed at July 2023, labelled: "Methodology change  -  CATI to online panel. Data before and after this point cannot be directly compared. Source: Australian Sports Commission."
 3. No growth rate, percentage change, or trend arrow spans the July 2023 break.
 4. Within-series analysis is valid: the post-2023 three-year trend (2023/24 â†’ 2024/25 â†’ 2025/26: 541,743 â†’ 545,354 â†’ 555,760) shows flat to slightly increasing participation and can be legitimately discussed as a trend.
-5. The pre-2023 within-series telephone trend (available as seven periods in `ausplay_by_sport_2022-07_2023-06.xlsx` Table 7) can be shown for historical context if clearly labelled as "CATI methodology â€” not comparable to current series."
+5. The pre-2023 within-series telephone trend (available as seven periods in `ausplay_by_sport_2022-07_2023-06.xlsx` Table 7) can be shown for historical context if clearly labelled as "CATI methodology  -  not comparable to current series."
 
 ### 4.4 Presenting AusPlay and CA Census Counts Side by Side
 
@@ -245,7 +245,7 @@ AusPlay and the CA National Cricket Census measure fundamentally different popul
 
 | Dimension | AusPlay | CA Census |
 |---|---|---|
-| Scope | Total participation â€” formal and informal | Registered players only |
+| Scope | Total participation  -  formal and informal | Registered players only |
 | Threshold | Participated at least once in 12 months | Seasonally registered (paid registration) |
 | Coverage | Adults 15+ and children 0-17 (separately) | All ages |
 | Timing | Continuous survey, annual financial year | Season-based snapshot |
@@ -292,13 +292,13 @@ The volunteer base (~186,000) is roughly 33% of the total adult cricket particip
 
 ### 4.7 Age Bracket Analysis
 
-**[VERIFIED FACT]** (2025/26): The 15-17 age bracket has the highest cricket participation rate of any age group: 8.53%. The rate drops substantially to 4.61% for 18-24. This observed pattern is analytically relevant to the question of youth retention â€” the data is consistent with (though does not prove) a retention drop from adolescence to young adulthood.
+**[VERIFIED FACT]** (2025/26): The 15-17 age bracket has the highest cricket participation rate of any age group: 8.53%. The rate drops substantially to 4.61% for 18-24. This observed pattern is analytically relevant to the question of youth retention  -  the data is consistent with (though does not prove) a retention drop from adolescence to young adulthood.
 
-Epistemic note: AusPlay does not track individuals. The lower 18-24 rate compared to 15-17 is a cross-sectional pattern, not a measured retention rate. It is presented as "the participation rate among 18-24 year-olds is lower than among 15-17 year-olds â€” consistent with a youth-to-adult transition drop, though this cannot be confirmed from cross-sectional survey data alone." [HYPOTHESIS for the causal interpretation; VERIFIED FACT for the rate difference itself.]
+Epistemic note: AusPlay does not track individuals. The lower 18-24 rate compared to 15-17 is a cross-sectional pattern, not a measured retention rate. It is presented as "the participation rate among 18-24 year-olds is lower than among 15-17 year-olds  -  consistent with a youth-to-adult transition drop, though this cannot be confirmed from cross-sectional survey data alone." [HYPOTHESIS for the causal interpretation; VERIFIED FACT for the rate difference itself.]
 
 ---
 
-## 5. Module 3 Methodology â€” Victorian Opportunity Atlas
+## 5. Module 3 Methodology  -  Victorian Opportunity Atlas
 
 ### 5.1 Purpose and Scope
 
@@ -309,13 +309,13 @@ The Victorian Opportunity Atlas is CricketAtlas's flagship analytical module. It
 - How does facility accessibility relate to socioeconomic disadvantage (SEIFA IEO)?
 - How should an "opportunity score" be constructed transparently?
 
-**Critical scope boundary:** This module analyses physical cricket infrastructure, not active program access. The gap between a facility's physical presence and an active, registered club delivering junior programs is explicitly acknowledged throughout. The term "opportunity" in the module title refers to the potential for expanded access to cricket infrastructure â€” not confirmed unmet demand.
+**Critical scope boundary:** This module analyses physical cricket infrastructure, not active program access. The gap between a facility's physical presence and an active, registered club delivering junior programs is explicitly acknowledged throughout. The term "opportunity" in the module title refers to the potential for expanded access to cricket infrastructure  -  not confirmed unmet demand.
 
 ### 5.2 Facility Dataset Selection Rationale
 
 Two facility sources are available. Their roles in the analysis are defined by their respective strengths and limitations.
 
-**OpenStreetMap (OSM) â€” Primary current-era layer**
+**OpenStreetMap (OSM)  -  Primary current-era layer**
 
 | Property | Value |
 |---|---|
@@ -328,7 +328,7 @@ Two facility sources are available. Their roles in the analysis are defined by t
 
 OSM is the primary layer for the geographic opportunity analysis because it represents the best available current picture of physical cricket infrastructure in Victoria. It is a continuous community mapping effort; grounds added, improved, or relocated since 2020 are captured where mappers have recorded them.
 
-**DataVic DJSIR Sport Facilities â€” Enrichment layer**
+**DataVic DJSIR Sport Facilities  -  Enrichment layer**
 
 | Property | Value |
 |---|---|
@@ -348,9 +348,9 @@ DataVic is used as an enrichment layer to add administrative metadata (LGA, surf
 
 SA2 (Statistical Area Level 2) is the operational geographic unit for the opportunity analysis. It is the finest level at which all three primary data sources (ABS population, ABS SEIFA, ABS boundaries) are natively available.
 
-**Step 1 â€” CRS alignment (see 5.6)**
+**Step 1  -  CRS alignment (see 5.6)**
 
-**Step 2 â€” Spatial point-in-polygon join: facilities to SA2 boundaries**
+**Step 2  -  Spatial point-in-polygon join: facilities to SA2 boundaries**
 
 ```python
 import geopandas as gpd
@@ -377,11 +377,11 @@ facility_counts = (
 
 SA2s with zero facilities in the join output are retained with `facility_count = 0`. These are analytically significant: SA2s with youth population and no mapped facilities are primary candidates for the opportunity score.
 
-**Step 3 â€” Population join**
+**Step 3  -  Population join**
 
 The youth population denominator (see 5.4) is joined to the facility counts on SA2 9-digit code. The SEIFA IEO decile is joined from `data/raw/abs/seifa_2021_sa2.xlsx` Table 1.
 
-**Step 4 â€” Exclusions**
+**Step 4  -  Exclusions**
 
 The following SA2s are excluded from analysis:
 - 2 SA2s with null geometries in the boundary file ("Migratory â€“ Offshore â€“ Shipping" and "No usual address")
@@ -396,7 +396,7 @@ The analysis requires a count of cricket-age youth per SA2. Two ABS sources offe
 
 **Option A: ABS Cat. 3235.0 Population Estimates (June 2025)**
 - Age bands: 5-year groups (5-9, 10-14 are the relevant bands)
-- Approximation needed: `pop_5_12_approx = pop_5_9 + pop_10_14 Ã— (3/5)`
+- Approximation needed: `pop_5_12_approx = pop_5_9 + pop_10_14 Ã- (3/5)`
 - Accuracy: [ASSUMPTION] Uniform distribution within the 10-14 band. Error approximately Â±5-10% at SA2 level, potentially higher in rapidly growing greenfield areas where the within-band age skew may be non-uniform.
 - Recency: June 2025 (most current available)
 
@@ -421,12 +421,12 @@ Exactness is prioritised over recency because:
 The primary accessibility metric is facilities per 1,000 children aged 5-12 at SA2 level:
 
 ```
-facility_ratio_sa2 = (facility_count_sa2 / pop_5_12_sa2) Ã— 1,000
+facility_ratio_sa2 = (facility_count_sa2 / pop_5_12_sa2) Ã- 1,000
 ```
 
 Where `facility_count_sa2` is the count of unique OSM elements (ways and nodes representing distinct physical cricket infrastructure locations) assigned to the SA2 via spatial join.
 
-**Epistemic status of this ratio:** [PROXY MEASURE] â€” it substitutes for a direct measure of registered participation rate by SA2, which is not publicly available. Physical facility proximity is at best a necessary (not sufficient) condition for participation access. An SA2 with high facility density may still have low participation if the clubs operating there are not accepting junior players, charge fees that are unaffordable, or offer formats that do not attract the local community. These caveats are stated in every output.
+**Epistemic status of this ratio:** [PROXY MEASURE]  -  it substitutes for a direct measure of registered participation rate by SA2, which is not publicly available. Physical facility proximity is at best a necessary (not sufficient) condition for participation access. An SA2 with high facility density may still have low participation if the clubs operating there are not accepting junior players, charge fees that are unaffordable, or offer formats that do not attract the local community. These caveats are stated in every output.
 
 **Handling zero-facility SA2s:** SA2s with `facility_count_sa2 = 0` produce a division of zero/denominator, yielding a ratio of 0. These are retained and interpreted as "no mapped cricket infrastructure" rather than infinity or null. They represent SA2s where cricket infrastructure access, as measured by the available public data, is absent entirely.
 
@@ -450,14 +450,14 @@ osm_gdf = gpd.GeoDataFrame(
     crs="EPSG:4326"
 )
 
-# Load SA2 boundaries â€” native CRS is EPSG:7844
+# Load SA2 boundaries  -  native CRS is EPSG:7844
 sa2_boundaries = gpd.read_file("data/raw/abs/boundaries/SA2_2021_AUST_GDA2020/SA2_2021_AUST_GDA2020.shp")
 # Confirm: sa2_boundaries.crs == EPSG:7844
 
 # Reproject OSM points to match SA2 boundaries
 osm_gdf_projected = osm_gdf.to_crs("EPSG:7844")
 
-# DataVic coordinates are WGS84 â€” same reprojection required
+# DataVic coordinates are WGS84  -  same reprojection required
 datavic_gdf_projected = datavic_gdf.to_crs("EPSG:7844")
 ```
 
@@ -467,18 +467,18 @@ All spatial joins are performed in EPSG:7844. Any intermediate outputs written t
 
 SEIFA (Socio-Economic Indexes for Areas) provides four composite socioeconomic indices for each SA2 based on 2021 Census variables. CricketAtlas uses the **Index of Education and Occupation (IEO)** decile as the primary contextualisation variable for the opportunity analysis.
 
-**Selection rationale:** IEO captures the educational and occupational profile of an area's residents â€” closely related to the economic capacity of community cricket clubs to recruit volunteers, retain coaches, and afford facility maintenance. IRSD (disadvantage only) and IRSAD (disadvantage and advantage) are available as secondary variables for sensitivity analysis.
+**Selection rationale:** IEO captures the educational and occupational profile of an area's residents  -  closely related to the economic capacity of community cricket clubs to recruit volunteers, retain coaches, and afford facility maintenance. IRSD (disadvantage only) and IRSAD (disadvantage and advantage) are available as secondary variables for sensitivity analysis.
 
-**Epistemic constraint â€” Non-Negotiable:** SEIFA is an area-level measure. The IEO decile of an SA2 describes the socioeconomic profile of the aggregate resident population of that area. It says nothing about the socioeconomic characteristics of individual residents, cricket participants, or club members within the area. CricketAtlas never infers individual socioeconomic characteristics from SA2 SEIFA scores.
+**Epistemic constraint  -  Non-Negotiable:** SEIFA is an area-level measure. The IEO decile of an SA2 describes the socioeconomic profile of the aggregate resident population of that area. It says nothing about the socioeconomic characteristics of individual residents, cricket participants, or club members within the area. CricketAtlas never infers individual socioeconomic characteristics from SA2 SEIFA scores.
 
 **Contextualisation approach:** SEIFA IEO decile (1 = most disadvantaged by education/occupation; 10 = least disadvantaged) is used as a contextual overlay on the opportunity score, not as a component of the score. The purpose is to allow the stakeholder to distinguish:
 
-- **High-population, low-facility, low-IEO SA2s:** Areas where infrastructure gap coincides with social disadvantage context â€” typically warranting targeted investment, since community-funded infrastructure development is less accessible in these areas.
-- **High-population, low-facility, high-IEO SA2s:** New-growth high-income corridors â€” areas where population growth has outpaced infrastructure, and where community-funded or council-funded development may be more accessible.
+- **High-population, low-facility, low-IEO SA2s:** Areas where infrastructure gap coincides with social disadvantage context  -  typically warranting targeted investment, since community-funded infrastructure development is less accessible in these areas.
+- **High-population, low-facility, high-IEO SA2s:** New-growth high-income corridors  -  areas where population growth has outpaced infrastructure, and where community-funded or council-funded development may be more accessible.
 
 These distinctions are analytically useful for investment prioritisation and are directly relevant to CA's $500M women's infrastructure commitment.
 
-**What the SEIFA overlay does not establish:** It does not establish that lower-IEO areas have lower cricket participation rates (participation data by SA2 is not available). It does not confirm that higher-IEO areas have better self-funding capacity. These are [HYPOTHESIS] interpretations of the SEIFA context â€” plausible and consistent with the evidence base, but not directly demonstrable from public data.
+**What the SEIFA overlay does not establish:** It does not establish that lower-IEO areas have lower cricket participation rates (participation data by SA2 is not available). It does not confirm that higher-IEO areas have better self-funding capacity. These are [HYPOTHESIS] interpretations of the SEIFA context  -  plausible and consistent with the evidence base, but not directly demonstrable from public data.
 
 ### 5.8 Opportunity Score Construction
 
@@ -499,9 +499,9 @@ The opportunity score is a composite research signal designed to identify SA2s w
 The opportunity score for SA2 _i_ is defined as:
 
 ```
-opportunity_score_i = w1 Ã— norm(pop_5_12_i) 
-                    + w2 Ã— norm(1 / max(facility_ratio_i, epsilon))
-                    + w3 Ã— norm(10 - ieo_decile_i)
+opportunity_score_i = w1 Ã- norm(pop_5_12_i) 
+                    + w2 Ã- norm(1 / max(facility_ratio_i, epsilon))
+                    + w3 Ã- norm(10 - ieo_decile_i)
 ```
 
 Where:
@@ -519,7 +519,7 @@ Where:
 |---|---|---|---|
 | Youth population | `pop_5_12` | **w1 = 0.40** | Population base is the primary driver of market size; without children there is no demand regardless of facilities or socioeconomics. |
 | Infrastructure gap | `1 / facility_ratio` | **w2 = 0.40** | The analysis is fundamentally about facility access; equal weighting to population reflects the dual-condition nature of the opportunity. |
-| Socioeconomic context | `10 - ieo_decile` | **w3 = 0.20** | Context modulator â€” amplifies priority where infrastructure gaps coincide with disadvantage, but does not dominate the score. |
+| Socioeconomic context | `10 - ieo_decile` | **w3 = 0.20** | Context modulator  -  amplifies priority where infrastructure gaps coincide with disadvantage, but does not dominate the score. |
 
 Weights sum to 1.0.
 
@@ -536,7 +536,7 @@ def minmax_norm(series):
 
 SA2s excluded from the analysis (zero population, non-residential) are excluded before normalisation. SA2s with zero facilities receive the maximum inverted-facility value (1.0 for the infrastructure gap component) after normalisation, correctly identifying them as highest-priority on that dimension.
 
-**Limitation of min-max normalisation:** The normalised score is relative to the Victoria-wide distribution. An SA2 that scores 0.8 on the opportunity score is high relative to other Victorian SA2s â€” it does not imply a known absolute level of unmet demand. Any revision of the SA2 set (e.g., a national extension) would change all scores. This relativity is documented in module output.
+**Limitation of min-max normalisation:** The normalised score is relative to the Victoria-wide distribution. An SA2 that scores 0.8 on the opportunity score is high relative to other Victorian SA2s  -  it does not imply a known absolute level of unmet demand. Any revision of the SA2 set (e.g., a national extension) would change all scores. This relativity is documented in module output.
 
 #### 5.8.4 Sensitivity Analysis Recommendation
 
@@ -561,11 +561,11 @@ Every visualisation, table, and narrative output from Module 3 must include the 
 
 ---
 
-## 6. Module 4 Methodology â€” Data Quality Observatory
+## 6. Module 4 Methodology  -  Data Quality Observatory
 
 ### 6.1 Purpose
 
-Module 4 is not a traditional analytical module. It documents and surfaces the data quality properties of CricketAtlas's pipeline inputs as first-class outputs. Its purpose is to demonstrate analytical maturity â€” the understanding that data quality is not a background concern but a central analytical responsibility directly named in the JD ("Aggregating and validating data from multiple sources to ensure accurate reporting"; "Investigating data issues and recommending improvements to reporting quality").
+Module 4 is not a traditional analytical module. It documents and surfaces the data quality properties of CricketAtlas's pipeline inputs as first-class outputs. Its purpose is to demonstrate analytical maturity  -  the understanding that data quality is not a background concern but a central analytical responsibility directly named in the JD ("Aggregating and validating data from multiple sources to ensure accurate reporting"; "Investigating data issues and recommending improvements to reporting quality").
 
 Module 4 is also the location where all known data limitations are publicly disclosed, ensuring Modules 1-3 outputs are accompanied by transparent quality context.
 
@@ -577,7 +577,7 @@ A data quality metric in Module 4 is a reproducible, pipeline-generated measure 
 |---|---|---|
 | **Completeness** | Proportion of records where a required field is populated | % of DataVic cricket records with valid latitude/longitude |
 | **Accuracy** | Agreement between recorded values and an independent reference | % census season totals within Â±2% of published CA press release figures |
-| **Consistency** | Absence of internal contradictions within or across sources | % AusPlay cricket rows where participation rate Ã— population â‰ˆ estimated count (within rounding) |
+| **Consistency** | Absence of internal contradictions within or across sources | % AusPlay cricket rows where participation rate Ã- population â‰ˆ estimated count (within rounding) |
 | **Currency** | Age of data relative to the analysis date | Dataset last-updated date vs. analysis date; staleness flag |
 | **Referential integrity** | Valid join keys between linked tables | % SA2 codes in population table that match SA2 boundary file |
 | **Definition stability** | Absence of metric definition changes within a series | Explicit log of all identified definition changes with their effect |
@@ -646,14 +646,14 @@ Module 4 displays a lineage map showing which source datasets feed which modules
 
 | Source | Module 1 | Module 2 | Module 3 |
 |---|---|---|---|
-| `census_timeseries.csv` | Primary | â€” | â€” |
-| AusPlay Excel files (9) | Context overlay | Primary | â€” |
-| OSM cricket facilities (VIC) | â€” | â€” | Primary |
-| DataVic sport facilities | â€” | â€” | Enrichment |
-| ABS Census 2021 GCP (VIC SA2) | â€” | â€” | Denominator |
-| ABS SEIFA 2021 (SA2) | â€” | â€” | Context |
-| ABS SA2 boundaries | â€” | â€” | Spatial join |
-| State annual report PDFs (WS4) | Supplementary state detail | â€” | â€” |
+| `census_timeseries.csv` | Primary |  -  |  -  |
+| AusPlay Excel files (9) | Context overlay | Primary |  -  |
+| OSM cricket facilities (VIC) |  -  |  -  | Primary |
+| DataVic sport facilities |  -  |  -  | Enrichment |
+| ABS Census 2021 GCP (VIC SA2) |  -  |  -  | Denominator |
+| ABS SEIFA 2021 (SA2) |  -  |  -  | Context |
+| ABS SA2 boundaries |  -  |  -  | Spatial join |
+| State annual report PDFs (WS4) | Supplementary state detail |  -  |  -  |
 
 ---
 
@@ -669,13 +669,13 @@ This section identifies research questions that cannot be answered with the data
 
 **What internal data would enable it:** PlayHQ / MyCricket registration records with a stable player identifier maintained across seasons, plus a first-registration flag and format/season history for each player.
 
-**Demonstrated approach in CricketAtlas:** Module 2 presents the AusPlay age-band participation rates and identifies the cross-sectional pattern of declining rates from 15-17 to 18-24 â€” consistent with a retention drop hypothesis. This is acknowledged as [PROXY MEASURE] for understanding the age transition issue, not as a retention rate.
+**Demonstrated approach in CricketAtlas:** Module 2 presents the AusPlay age-band participation rates and identifies the cross-sectional pattern of declining rates from 15-17 to 18-24  -  consistent with a retention drop hypothesis. This is acknowledged as [PROXY MEASURE] for understanding the age transition issue, not as a retention rate.
 
 ### 7.2 Cricket Blast-to-Club Conversion Rates
 
 **Question:** What proportion of Cricket Blast participants go on to register for junior club cricket?
 
-**Why it cannot be answered:** Blast and junior club cricket are counted in separate aggregate totals. Even if both counts were available for the same season and state, dividing one aggregate by another does not produce a conversion rate â€” it produces a ratio of two aggregate counts in different programs at a point in time. Individual pathway attribution (which club players previously participated in Blast) requires internal CA data linking Blast program records to subsequent club registrations.
+**Why it cannot be answered:** Blast and junior club cricket are counted in separate aggregate totals. Even if both counts were available for the same season and state, dividing one aggregate by another does not produce a conversion rate  -  it produces a ratio of two aggregate counts in different programs at a point in time. Individual pathway attribution (which club players previously participated in Blast) requires internal CA data linking Blast program records to subsequent club registrations.
 
 **Epistemic boundary [NON-NEGOTIABLE]:** Any figure labelled as a "Blast-to-club conversion rate" derived from public data would be methodologically invalid. CricketAtlas does not produce such a figure.
 
@@ -685,7 +685,7 @@ This section identifies research questions that cannot be answered with the data
 
 **Question:** Which SA2s have active, registered cricket clubs delivering junior programs?
 
-**Why it cannot be answered:** The Play Cricket program finder â€” the most relevant public source for active program locations â€” is dynamically loaded via JavaScript and does not expose a bulk data export. All eight state cricket associations defer to play.cricket.com.au for their club directories. The Play Cricket API is not publicly accessible.
+**Why it cannot be answered:** The Play Cricket program finder  -  the most relevant public source for active program locations  -  is dynamically loaded via JavaScript and does not expose a bulk data export. All eight state cricket associations defer to play.cricket.com.au for their club directories. The Play Cricket API is not publicly accessible.
 
 Neither OSM nor DataVic identifies whether a mapped facility hosts a currently registered, active club in a current competition season. An OSM `leisure=pitch sport=cricket` element confirms someone mapped a cricket pitch at that location at some point. It does not confirm active club registration.
 
@@ -715,7 +715,7 @@ Neither OSM nor DataVic identifies whether a mapped facility hosts a currently r
 
 ### 8.1 Principles
 
-All material calculations in CricketAtlas are independently verified before incorporation into outputs. Verification does not require an independent analyst â€” it requires the calculation to be re-derived from a different path and the results compared.
+All material calculations in CricketAtlas are independently verified before incorporation into outputs. Verification does not require an independent analyst  -  it requires the calculation to be re-derived from a different path and the results compared.
 
 The goal is not certainty of zero error; it is confidence that the most consequential numbers are correct and that any residual uncertainty is disclosed.
 
@@ -731,7 +731,7 @@ For each national total in `census_timeseries.csv`:
 
 For each AusPlay period:
 
-1. **Rate Ã— population â‰ˆ count:** For each cricket row, `participation_rate Ã— estimated_adult_population â‰ˆ estimated_count`. The pipeline computes this for each row and flags cases where the implied count differs from the reported count by >3%. (These arise from rounding in the published data and are expected to be small; large discrepancies indicate a structural issue in how the row was read.)
+1. **Rate Ã- population â‰ˆ count:** For each cricket row, `participation_rate Ã- estimated_adult_population â‰ˆ estimated_count`. The pipeline computes this for each row and flags cases where the implied count differs from the reported count by >3%. (These arise from rounding in the published data and are expected to be small; large discrepancies indicate a structural issue in how the row was read.)
 2. **Organised participation â‰¤ total participation:** `organised_count â‰¤ total_count` for each row. If organised exceeds total, the pipeline raises a CRITICAL error.
 3. **Year-on-year consistency within post-2023 series:** The three available post-2023 periods (2023/24, 2024/25, 2025/26) show cricket national participation at 541,743 â†’ 545,354 â†’ 555,760. These figures are internally consistent (monotonically increasing, within reasonable inter-period variation) and are confirmed by cross-referencing the YoY table in the 2026-10 release file.
 
@@ -747,7 +747,7 @@ For each AusPlay period:
 For the opportunity score, spot-check validation is performed by:
 
 1. Manually inspecting the top-10 highest-scoring SA2s and confirming that each has visually large youth population and few mapped facilities (review against the MapLibre map layer).
-2. Confirming that Melbourne CBD and inner-city SA2s â€” which have low residential youth populations â€” do not appear in the top opportunity tier (they would if the formula was incorrectly specified).
+2. Confirming that Melbourne CBD and inner-city SA2s  -  which have low residential youth populations  -  do not appear in the top opportunity tier (they would if the formula was incorrectly specified).
 3. Re-running the score calculation with a different weight configuration (the infrastructure-led scenario from Section 5.8.4) and confirming the top-10 SA2s are plausibly different in the expected direction (more rural/peri-urban areas with infrastructure gaps, less dominated by population growth corridors).
 
 ---
@@ -759,7 +759,7 @@ For the opportunity score, spot-check validation is performed by:
 AusPlay's national survey has approximately 20,000 annual responses, weighted to ABS population benchmarks. For a sport with approximately 2.43% participation rate (cricket), the expected number of cricketers in the sample is roughly:
 
 ```
-expected_sample_cricketers â‰ˆ 20,000 Ã— 0.0243 â‰ˆ 486 respondents
+expected_sample_cricketers â‰ˆ 20,000 Ã- 0.0243 â‰ˆ 486 respondents
 ```
 
 This sample supports reliable national estimates but constrains sub-national analysis:
@@ -783,20 +783,20 @@ The transition from CATI to online panel in July 2023 changed not only the level
 
 This suggests the online panel, which over-represents digitally engaged demographics, may more accurately capture younger cricket participants than CATI. However, this cannot be treated as confirmed without the ASC's parallel-run study results.
 
-**Conservative position:** The magnitude of the methodology-break effect on any specific demographic subgroup is unknown without the parallel-run study. CricketAtlas does not attempt to quantify the break for any demographic subgroup â€” it treats the break as a hard boundary for all subgroups, not only the national aggregate.
+**Conservative position:** The magnitude of the methodology-break effect on any specific demographic subgroup is unknown without the parallel-run study. CricketAtlas does not attempt to quantify the break for any demographic subgroup  -  it treats the break as a hard boundary for all subgroups, not only the national aggregate.
 
 ### 9.3 Census-Based Denominator Lag
 
 The age 5-12 denominator (Census 2021 GCP G04A) is 4-5 years behind the analysis date. Victoria's population has grown approximately 4% in the intervening period, with new-growth corridors potentially growing 10-20% (Mickleham-Yuroke: approximately 39,000 total population in 2025 estimated vs. presumably lower in 2021). This lag means:
 
-- **Denominator undercount in growth areas:** The facility ratio (facilities per 1,000 children) in high-growth new suburbs may be understated by the denominator â€” fewer children in the 2021 Census than are actually resident in 2026. This understates the access deficit, making these already-high-opportunity areas appear slightly less acute than they are.
+- **Denominator undercount in growth areas:** The facility ratio (facilities per 1,000 children) in high-growth new suburbs may be understated by the denominator  -  fewer children in the 2021 Census than are actually resident in 2026. This understates the access deficit, making these already-high-opportunity areas appear slightly less acute than they are.
 - **Denominator overcount in declining areas:** SA2s experiencing population decline since 2021 may have fewer actual children than the 2021 Census reports, slightly overstating their opportunity score.
 
-**Practical effect:** The direction of the bias is consistent â€” it slightly understates the opportunity in the highest-growth corridors. For a portfolio analysis, this is acknowledged as a limitation that would be corrected with current population data in a production system. The sensitivity analysis can illustrate this by substituting Option A (2025 estimated population) alongside Option B (2021 Census) for the top-20 SA2s and documenting the direction and magnitude of change.
+**Practical effect:** The direction of the bias is consistent  -  it slightly understates the opportunity in the highest-growth corridors. For a portfolio analysis, this is acknowledged as a limitation that would be corrected with current population data in a production system. The sensitivity analysis can illustrate this by substituting Option A (2025 estimated population) alongside Option B (2021 Census) for the top-20 SA2s and documenting the direction and magnitude of change.
 
 ### 9.4 Spatial Join Approximations
 
-**OSM way centroids:** OSM cricket ways (the dominant element type) are exported as polygon centroids. A large recreation reserve may have its centroid slightly offset from where a spatial join would expect it. For SA2 joins, this is inconsequential â€” SA2s are large enough that a centroid offset of tens of metres will not change the SA2 assignment. For any future smaller-geography analysis (SA1, postcode), centroid offsets would require attention.
+**OSM way centroids:** OSM cricket ways (the dominant element type) are exported as polygon centroids. A large recreation reserve may have its centroid slightly offset from where a spatial join would expect it. For SA2 joins, this is inconsequential  -  SA2s are large enough that a centroid offset of tens of metres will not change the SA2 assignment. For any future smaller-geography analysis (SA1, postcode), centroid offsets would require attention.
 
 **SA2 boundary edge cases:** A small number of facility locations may fall exactly on an SA2 boundary. Geopandas' `sjoin` with `predicate="within"` assigns a point on a boundary to neither polygon. This is handled by using `predicate="intersects"` as a fallback for unassigned points, or by buffering the point geometry by 1 metre.
 
@@ -804,7 +804,7 @@ The age 5-12 denominator (Census 2021 GCP G04A) is 4-5 years behind the analysis
 
 SEIFA scores are relative to the 2021 national distribution (mean = 1,000; standard deviation â‰ˆ 100). An SA2 with IRSD = 900 is approximately 1 standard deviation below the national mean in relative disadvantage. What this means in absolute terms (income levels, unemployment rates) changes over time as economic conditions evolve. SEIFA 2021 reflects 2021 economic conditions; using it in a 2026 analysis introduces a potential for relative positioning to have shifted.
 
-**Practical effect:** While some SA2s may have changed their relative socioeconomic position since 2021, the SEIFA index is used as an area-level context variable, not as a precise socioeconomic measurement. Its role in the opportunity score is to amplify priority in historically disadvantaged areas â€” the direction of its effect is likely stable even if specific decile assignments have drifted.
+**Practical effect:** While some SA2s may have changed their relative socioeconomic position since 2021, the SEIFA index is used as an area-level context variable, not as a precise socioeconomic measurement. Its role in the opportunity score is to amplify priority in historically disadvantaged areas  -  the direction of its effect is likely stable even if specific decile assignments have drifted.
 
 A new SEIFA release based on the 2026 Census (when conducted) would update this. CricketAtlas documents the reference year (2021) on every output using SEIFA.
 

@@ -1,8 +1,8 @@
 ﻿"""
-verify_census.py â€” Cricket Australia National Census Time Series Validation Script
+verify_census.py  -  Cricket Australia National Census Time Series Validation Script
 ===================================================================================
 Workstream 1: National Cricket Census Time Series
-CricketAtlas portfolio project â€” Community Cricket Data & Insights Analyst role
+CricketAtlas portfolio project  -  Community Cricket Data & Insights Analyst role
 
 PURPOSE
 -------
@@ -241,7 +241,7 @@ def main():
     args = parser.parse_args()
 
     print("=" * 70)
-    print("CRICKET AUSTRALIA CENSUS TIME SERIES â€” VALIDATION REPORT")
+    print("CRICKET AUSTRALIA CENSUS TIME SERIES  -  VALIDATION REPORT")
     print("=" * 70)
     print(f"Input file: {args.input}\n")
 
@@ -362,7 +362,7 @@ def main():
     print(f"  Discrepancy (season,metric) pairs: {n_disc_pairs}")
     print(f"  Rows from OFFICIAL_CA sources: {official_pct:.1f}%")
     print(
-        f"  Missing 2025-26 national total: {'YES â€” check cricket.com.au Aug 2026' if '2025-26' not in seasons_with_total else 'NO (present)'}"
+        f"  Missing 2025-26 national total: {'YES  -  check cricket.com.au Aug 2026' if '2025-26' not in seasons_with_total else 'NO (present)'}"
     )
     print(
         "\n  KEY CAVEATS:"
@@ -374,10 +374,10 @@ def main():
         "  2. 2024-25 Blast, junior club, and female absolute totals not in sources found."
     )
     print(
-        "  3. 2025-26 full national census may now be on cricket.com.au â€” check directly."
+        "  3. 2025-26 full national census may now be on cricket.com.au  -  check directly."
     )
     print(
-        "  4. Some figures from secondary sources (CricExec, ANI wire) â€” verify originals."
+        "  4. Some figures from secondary sources (CricExec, ANI wire)  -  verify originals."
     )
     print("\nValidation complete.")
 

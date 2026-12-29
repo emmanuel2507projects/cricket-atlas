@@ -1,5 +1,5 @@
 ﻿"""
-Workstream 6 â€” Cricket Infrastructure and Accessibility
+Workstream 6  -  Cricket Infrastructure and Accessibility
 Inspection script: loads DataVic and OSM cricket facility data,
 produces counts by LGA/region, and compares the two sources.
 
@@ -311,7 +311,7 @@ def compare_sources(datavic_rows, osm_records, threshold_m=100, comparison_out=N
 # â”€â”€â”€ Main â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 if __name__ == "__main__":
     print("=" * 70)
-    print("Workstream 6 â€” Cricket Infrastructure Inspection")
+    print("Workstream 6  -  Cricket Infrastructure Inspection")
     print("=" * 70)
 
     # Load DataVic
@@ -335,6 +335,6 @@ if __name__ == "__main__":
                         threshold_m=100,
                         comparison_out=COMPARISON_OUT)
     else:
-        print("\n[Comparison] Skipped â€” one or both datasets not loaded.")
+        print("\n[Comparison] Skipped  -  one or both datasets not loaded.")
 
     print("\n[Done]")

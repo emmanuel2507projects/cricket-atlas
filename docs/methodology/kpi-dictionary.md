@@ -1,33 +1,33 @@
 ﻿# KPI Dictionary
-## CricketAtlas â€” Community Cricket Growth Intelligence
+## CricketAtlas  -  Community Cricket Growth Intelligence
 
 **Document version:** 1.0  
 **Date:** 2026-12-18  
-**Phase:** 1 â€” Product Specification and Architecture  
-**Status:** Draft â€” awaiting Phase 1 approval  
+**Phase:** 1  -  Product Specification and Architecture  
+**Status:** Draft  -  awaiting Phase 1 approval  
 
 This dictionary defines every metric produced by or displayed in CricketAtlas. Each entry includes a precise definition, formula, data source, available dimensions, known limitations, and an epistemic label. No metric may appear in any module without a corresponding entry here.
 
 **Epistemic labels used throughout:**  
-`[VERIFIED FACT]` â€” directly supported by cited source  
-`[HYPOTHESIS]` â€” plausible claim not yet tested  
-`[PROXY MEASURE]` â€” substitute variable used in place of an unavailable direct measure  
-`[DERIVED]` â€” computed from verified source data via documented formula  
+`[VERIFIED FACT]`  -  directly supported by cited source  
+`[HYPOTHESIS]`  -  plausible claim not yet tested  
+`[PROXY MEASURE]`  -  substitute variable used in place of an unavailable direct measure  
+`[DERIVED]`  -  computed from verified source data via documented formula  
 
 ---
 
 ## Table of Contents
 
-1. [Module 1 â€” National Participation Monitor KPIs](#module-1--national-participation-monitor-kpis)
-2. [Module 2 â€” Cricket Participation Explorer KPIs](#module-2--cricket-participation-explorer-kpis)
-3. [Module 3 â€” Victorian Opportunity Atlas KPIs](#module-3--victorian-opportunity-atlas-kpis)
-4. [Module 4 â€” Data Quality Observatory KPIs](#module-4--data-quality-observatory-kpis)
+1. [Module 1  -  National Participation Monitor KPIs](#module-1--national-participation-monitor-kpis)
+2. [Module 2  -  Cricket Participation Explorer KPIs](#module-2--cricket-participation-explorer-kpis)
+3. [Module 3  -  Victorian Opportunity Atlas KPIs](#module-3--victorian-opportunity-atlas-kpis)
+4. [Module 4  -  Data Quality Observatory KPIs](#module-4--data-quality-observatory-kpis)
 5. [Cross-module KPIs](#cross-module-kpis)
 6. [Explicitly excluded metrics](#explicitly-excluded-metrics)
 
 ---
 
-## Module 1 â€” National Participation Monitor KPIs
+## Module 1  -  National Participation Monitor KPIs
 
 ### KPI-001: Total Registered Participants
 
@@ -41,8 +41,8 @@ This dictionary defines every metric produced by or displayed in CricketAtlas. E
 | **Dimensions available** | Season, State, Format, Gender |
 | **Time granularity** | Annual (cricket season, e.g. 2024-25) |
 | **Geographic granularity** | National, State |
-| **Known limitations** | National totals for 2023-24 and 2024-25 are from secondary sources (CricExec, ANI wire copy) â€” primary CA press release verification outstanding; definitions of "registered" may vary slightly across states and seasons |
-| **Epistemic label** | `[VERIFIED FACT]` for 2019-20 through 2022-23; `[HYPOTHESIS â€” requires primary source verification]` for 2023-24 and 2024-25 |
+| **Known limitations** | National totals for 2023-24 and 2024-25 are from secondary sources (CricExec, ANI wire copy)  -  primary CA press release verification outstanding; definitions of "registered" may vary slightly across states and seasons |
+| **Epistemic label** | `[VERIFIED FACT]` for 2019-20 through 2022-23; `[HYPOTHESIS  -  requires primary source verification]` for 2023-24 and 2024-25 |
 
 ---
 
@@ -184,7 +184,7 @@ This dictionary defines every metric produced by or displayed in CricketAtlas. E
 
 ---
 
-## Module 2 â€” Cricket Participation Explorer KPIs
+## Module 2  -  Cricket Participation Explorer KPIs
 
 ### KPI-010: AusPlay Total Cricket Participation Estimate
 
@@ -198,7 +198,7 @@ This dictionary defines every metric produced by or displayed in CricketAtlas. E
 | **Dimensions available** | Survey wave (quarterly rolling), State (national and selected states) |
 | **Time granularity** | Quarterly (rolling 12-month) |
 | **Geographic granularity** | National; State (NSW and VIC available, others have small-sample limitations) |
-| **Known limitations** | **CRITICAL â€” METHODOLOGY BREAK:** AusPlay methodology changed in July 2023. Pre-2023 and post-2023 series are NOT directly comparable. Each era is a separate time series. Sample sizes for sub-national estimates are small â€” treat state-level estimates with caution. This is a survey estimate, NOT a count. Must never be combined with or presented alongside census registered counts as equivalent measures. |
+| **Known limitations** | **CRITICAL  -  METHODOLOGY BREAK:** AusPlay methodology changed in July 2023. Pre-2023 and post-2023 series are NOT directly comparable. Each era is a separate time series. Sample sizes for sub-national estimates are small  -  treat state-level estimates with caution. This is a survey estimate, NOT a count. Must never be combined with or presented alongside census registered counts as equivalent measures. |
 | **Epistemic label** | `[VERIFIED FACT]` from AusPlay source; treatment of cross-era trends is `[PROXY MEASURE]` |
 
 ---
@@ -276,7 +276,7 @@ This dictionary defines every metric produced by or displayed in CricketAtlas. E
 | Field | Value |
 |---|---|
 | **Name** | Registered Participants as Share of AusPlay Cricket-Active Population |
-| **Definition** | Registered census participants as a percentage of AusPlay total cricket participation estimate, presented as a contextual comparison â€” NOT as a conversion rate or as equivalent measures |
+| **Definition** | Registered census participants as a percentage of AusPlay total cricket participation estimate, presented as a contextual comparison  -  NOT as a conversion rate or as equivalent measures |
 | **Formula** | `census_registered[season] / ausplay_total_cricket[corresponding_period] * 100` |
 | **Source** | KPI-001 (census), KPI-010 (AusPlay) |
 | **Denominator** | AusPlay total cricket participation estimate |
@@ -284,13 +284,13 @@ This dictionary defines every metric produced by or displayed in CricketAtlas. E
 | **Time granularity** | Annual |
 | **Geographic granularity** | National |
 | **Known limitations** | **CRITICAL: These two measures use different methodologies, different populations, different definitions of "participation", and different collection approaches. This comparison must NEVER be presented as a conversion rate. It is a contextual scale comparison only. Must be labelled explicitly as such in every visualisation.** |
-| **Epistemic label** | `[PROXY MEASURE]` â€” contextual comparison only |
+| **Epistemic label** | `[PROXY MEASURE]`  -  contextual comparison only |
 
 ---
 
-## Module 3 â€” Victorian Opportunity Atlas KPIs
+## Module 3  -  Victorian Opportunity Atlas KPIs
 
-All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **proxy measures** for physical cricket accessibility â€” not for active program supply, actual participation, or unmet demand.
+All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **proxy measures** for physical cricket accessibility  -  not for active program supply, actual participation, or unmet demand.
 
 ### KPI-016: Cricket Facility Count per SA2
 
@@ -299,13 +299,13 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Name** | Cricket Facilities per SA2 |
 | **Definition** | Count of distinct cricket ground/facility locations within or assigned to an SA2, based on OSM data (primary) with DataVic enrichment |
 | **Formula** | `COUNT(facility_location.facility_id) WHERE SA2_code = [sa2]` |
-| **Source** | OpenStreetMap (ODbL; primary â€” current), DataVic Sport Facilities (CC BY 4.0; enrichment â€” August 2020, 6 years stale) |
+| **Source** | OpenStreetMap (ODbL; primary  -  current), DataVic Sport Facilities (CC BY 4.0; enrichment  -  August 2020, 6 years stale) |
 | **Denominator** | None (absolute count) |
 | **Dimensions available** | SA2 |
 | **Time granularity** | Point-in-time (OSM current; DataVic August 2020) |
 | **Geographic granularity** | SA2 |
 | **Known limitations** | OSM data quality varies by region; rural areas may be under-mapped. DataVic is 6 years stale and is used for attribute enrichment only, not as a facility count source. Count reflects physical locations, not active programs. Some facilities may no longer be operational. |
-| **Epistemic label** | `[PROXY MEASURE]` â€” physical location count, not active program count |
+| **Epistemic label** | `[PROXY MEASURE]`  -  physical location count, not active program count |
 
 ---
 
@@ -321,7 +321,7 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Dimensions available** | SA2 |
 | **Time granularity** | 2024 estimate (latest available from ABS) |
 | **Geographic granularity** | SA2 |
-| **Known limitations** | SA2 populations are estimates updated annually; small SA2s have higher relative uncertainty; the 5â€“17 age range is used as a cricket-age proxy â€” actual cricket-eligible ages vary by format |
+| **Known limitations** | SA2 populations are estimates updated annually; small SA2s have higher relative uncertainty; the 5â€“17 age range is used as a cricket-age proxy  -  actual cricket-eligible ages vary by format |
 | **Epistemic label** | `[VERIFIED FACT]` from ABS; age range selection is `[PROXY MEASURE]` |
 
 ---
@@ -355,7 +355,7 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Dimensions available** | SA2 |
 | **Time granularity** | 2024 estimate |
 | **Geographic granularity** | SA2 |
-| **Known limitations** | Low density SA2s are very large geographically â€” a facility in one part of a large rural SA2 may not be accessible to residents at the other end |
+| **Known limitations** | Low density SA2s are very large geographically  -  a facility in one part of a large rural SA2 may not be accessible to residents at the other end |
 | **Epistemic label** | `[DERIVED]` |
 
 ---
@@ -372,7 +372,7 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Dimensions available** | SA2 |
 | **Time granularity** | 2021 Census-based (updated every 5 years) |
 | **Geographic granularity** | SA2 |
-| **Known limitations** | **CRITICAL: SEIFA is an AREA-LEVEL index â€” it measures the socioeconomic characteristics of the SA2 population in aggregate. It MUST NOT be used to infer the socioeconomic characteristics of any individual or sub-group within the SA2. It is used here solely as contextual information for geographic prioritisation.** SEIFA 2021 is based on the 2021 Census and may not reflect current conditions (5 years between updates). |
+| **Known limitations** | **CRITICAL: SEIFA is an AREA-LEVEL index  -  it measures the socioeconomic characteristics of the SA2 population in aggregate. It MUST NOT be used to infer the socioeconomic characteristics of any individual or sub-group within the SA2. It is used here solely as contextual information for geographic prioritisation.** SEIFA 2021 is based on the 2021 Census and may not reflect current conditions (5 years between updates). |
 | **Epistemic label** | `[VERIFIED FACT]` from ABS; use as individual-level measure is `[PROHIBITED]` |
 
 ---
@@ -383,18 +383,18 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 |---|---|
 | **Name** | Opportunity Score |
 | **Definition** | A composite index ranging 0â€“100 indicating the relative priority of an SA2 for cricket infrastructure or program investment, based on: (1) youth population density, (2) facility access ratio (inverse of KPI-018), and (3) socioeconomic context (IEO decile). Higher scores indicate higher relative opportunity. |
-| **Formula** | `opportunity_score = w1 Ã— normalised_youth_density + w2 Ã— normalised_inverse_facility_ratio + w3 Ã— normalised_ieo_disadvantage_component` where: w1 = 0.4, w2 = 0.4, w3 = 0.2; all components normalised to [0, 1] using min-max scaling across all Victorian SA2s |
+| **Formula** | `opportunity_score = w1 Ã- normalised_youth_density + w2 Ã- normalised_inverse_facility_ratio + w3 Ã- normalised_ieo_disadvantage_component` where: w1 = 0.4, w2 = 0.4, w3 = 0.2; all components normalised to [0, 1] using min-max scaling across all Victorian SA2s |
 | **Source** | Derived from KPI-017, KPI-018, KPI-020 |
 | **Denominator** | Min-max normalised across Victorian SA2 range |
 | **Dimensions available** | SA2 |
 | **Time granularity** | Point-in-time (recalculated with each pipeline run) |
 | **Geographic granularity** | SA2 (Victoria only) |
-| **Known limitations** | **CRITICAL: This is a [PROXY MEASURE] and research hypothesis, not a validated measure of unmet demand. The weights (0.4, 0.4, 0.2) are analytically informed but not empirically validated. Component weights should be treated as configurable parameters subject to sensitivity analysis. The score measures relative physical accessibility context â€” it does NOT measure: active program gaps, participant preferences, population interest in cricket, transport accessibility, or facility quality. Must be labelled explicitly as an opportunity proxy in all visualisations.** |
-| **Epistemic label** | `[PROXY MEASURE]` â€” composite research construct, explicitly not a confirmed demand metric |
+| **Known limitations** | **CRITICAL: This is a [PROXY MEASURE] and research hypothesis, not a validated measure of unmet demand. The weights (0.4, 0.4, 0.2) are analytically informed but not empirically validated. Component weights should be treated as configurable parameters subject to sensitivity analysis. The score measures relative physical accessibility context  -  it does NOT measure: active program gaps, participant preferences, population interest in cricket, transport accessibility, or facility quality. Must be labelled explicitly as an opportunity proxy in all visualisations.** |
+| **Epistemic label** | `[PROXY MEASURE]`  -  composite research construct, explicitly not a confirmed demand metric |
 
 ---
 
-## Module 4 â€” Data Quality Observatory KPIs
+## Module 4  -  Data Quality Observatory KPIs
 
 ### KPI-022: Validation Pass Rate
 
@@ -408,7 +408,7 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Dimensions available** | Dataset, Pipeline run date |
 | **Time granularity** | Per pipeline run |
 | **Geographic granularity** | N/A |
-| **Known limitations** | A high pass rate does not mean data is correct â€” only that it conforms to defined schema rules |
+| **Known limitations** | A high pass rate does not mean data is correct  -  only that it conforms to defined schema rules |
 | **Epistemic label** | `[DERIVED]` from pipeline outputs |
 
 ---
@@ -442,7 +442,7 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Dimensions available** | Per pipeline run |
 | **Time granularity** | Per pipeline run |
 | **Geographic granularity** | N/A (overall Victoria) |
-| **Known limitations** | WS5 research test achieved 99.6% match rate â€” expected production rate is similar; unmatched SA2s may be water bodies, industrial areas, or very remote regions |
+| **Known limitations** | WS5 research test achieved 99.6% match rate  -  expected production rate is similar; unmatched SA2s may be water bodies, industrial areas, or very remote regions |
 | **Epistemic label** | `[VERIFIED FACT]` from pipeline |
 
 ---
@@ -459,7 +459,7 @@ All Module 3 KPIs are geographic in nature and computed at SA2 level. All are **
 | **Dimensions available** | Dataset, Season, Discrepancy type |
 | **Time granularity** | Per pipeline run |
 | **Geographic granularity** | N/A |
-| **Known limitations** | Discrepancy count depends on the completeness of the cross-source rules defined â€” an absence of flagged discrepancies does not guarantee data correctness |
+| **Known limitations** | Discrepancy count depends on the completeness of the cross-source rules defined  -  an absence of flagged discrepancies does not guarantee data correctness |
 | **Epistemic label** | `[DERIVED]` from pipeline |
 
 ---

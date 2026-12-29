@@ -1,5 +1,5 @@
-# Dataset Feasibility Report
-## CricketAtlas Portfolio — Consolidated Assessment
+﻿# Dataset Feasibility Report
+## CricketAtlas Portfolio - Consolidated Assessment
 
 **Date:** 2026-12-18  
 **Purpose:** Assess whether the preferred hybrid portfolio concept (Concept A + Concept C, with Concept B as executive module) is feasible with available public data, and specify which features should proceed, be modified, or be excluded.
@@ -32,11 +32,11 @@
 | 3 | AusPlay By-Sport Data Tables | WS2 | **Downloaded and inspected** | CC BY 3.0 AU | `data/raw/ausplay/ausplay_by_sport_2026-10.xlsx` | Jul 2025–Jun 2026 | National | Cricket-specific; no postcode/SA2 |
 | 4 | AusPlay State Tables (VIC, NSW) | WS2 | **Downloaded and inspected** | CC BY 3.0 AU | `data/raw/ausplay/ausplay_vic_2026-10.xlsx` etc. | Jul 2025–Jun 2026 | State | Only VIC and NSW downloaded |
 | 5 | AusPlay pre-2023 tables (CATI methodology) | WS2 | **Downloaded and inspected** | CC BY 3.0 AU | `data/raw/ausplay/ausplay_national_2022-07_2023-06.xlsx` etc. | Jul 2022–Jun 2023 | National; VIC | Cannot be directly compared with post-2023 series |
-| 6 | State annual reports — NSW, SA, WA, TAS (2024-25) | WS4 | **Downloaded and inspected** | Public annual reports | `data/raw/state_reports/state_[code]_annual_report_2024-25.pdf` | 2024-25 | State | PDF; definitions inconsistent across states |
-| 7 | State annual reports — QLD (2023-24) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_qld_annual_report_2023-24.pdf` | 2023-24 | State | One season behind other states; 2024-25 not yet published |
-| 8 | State annual report — NT (mislabeled as 2024-25) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_nt_annual_report_2024-25.pdf` | 2023-24 (content mismatch with filename) | State | File URL says 2024-25; internal content is 2023-24. Darwin only. |
-| 9 | State annual report — VIC (2024-25) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_vic_annual_report_2024-25.pdf` | 2024-25 | State | Largely image-based; no text extraction. Website figures used (214,509 participants — different definition from census registered count) |
-| 10 | State annual report — ACT (2021-22) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_act_annual_report_2021-22.pdf` | 2021-22 | State | 3+ seasons stale; COVID-impacted year; no more recent report found |
+| 6 | State annual reports - NSW, SA, WA, TAS (2024-25) | WS4 | **Downloaded and inspected** | Public annual reports | `data/raw/state_reports/state_[code]_annual_report_2024-25.pdf` | 2024-25 | State | PDF; definitions inconsistent across states |
+| 7 | State annual reports - QLD (2023-24) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_qld_annual_report_2023-24.pdf` | 2023-24 | State | One season behind other states; 2024-25 not yet published |
+| 8 | State annual report - NT (mislabeled as 2024-25) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_nt_annual_report_2024-25.pdf` | 2023-24 (content mismatch with filename) | State | File URL says 2024-25; internal content is 2023-24. Darwin only. |
+| 9 | State annual report - VIC (2024-25) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_vic_annual_report_2024-25.pdf` | 2024-25 | State | Largely image-based; no text extraction. Website figures used (214,509 participants - different definition from census registered count) |
+| 10 | State annual report - ACT (2021-22) | WS4 | **Downloaded and inspected** | Public annual report | `data/raw/state_reports/state_act_annual_report_2021-22.pdf` | 2021-22 | State | 3+ seasons stale; COVID-impacted year; no more recent report found |
 | 11 | Cross-jurisdiction participation summary | WS4 | **Downloaded and inspected** | Derived | `data/raw/state_reports/state_participation_summary.csv` | Mixed (2021-22 to 2024-25) | State | Comparability flags documented; Blast definitions vary |
 | 12 | OpenStreetMap cricket facilities (national) | WS3 | **Downloaded and inspected** | ODbL | `data/raw/clubs/osm_cricket_australia.json` | Snapshot 2026-12-17 | Point (lat/lon) | 96.8% are physical pitches; 16.3% named; no program data |
 | 13 | OpenStreetMap cricket facilities (Victoria) | WS6 | **Downloaded and inspected** | ODbL | `data/raw/infrastructure/osm_cricket_victoria.json` | Snapshot Dec 2026 | Point (lat/lon) | 99.3% lack address fields; sparse attribute data |
@@ -45,20 +45,20 @@
 | 16 | ABS Census 2021 GCP Victoria (SA2 level) | WS5 | **Downloaded and inspected** | CC BY 4.0 | `data/raw/abs/census_2021_gcp_vic.zip` | 2021 | SA2 (524 in VIC) | 2021 data; single-year age columns allow exact 5-12 calculation |
 | 17 | ABS SEIFA 2021 (SA2 level) | WS5 | **Downloaded and inspected** | CC BY 4.0 | `data/raw/abs/seifa_2021_sa2.xlsx` | 2021 | SA2 (2,366 nationally) | IRSD, IRSAD, IER, IEO; 0 missing values |
 | 18 | ABS SA2 2021 Boundary Shapefile (GDA2020) | WS5 | **Downloaded and inspected** | CC BY 4.0 | `data/raw/abs/boundaries/SA2_2021_AUST_GDA2020/` | 2021 ASGS Ed. 3 | SA2 polygon (2,473 nationally) | EPSG:7844; CRS conversion needed for WGS84 (OSM) data |
-| 19 | Play Cricket program finder | WS3 | **Restricted** | Not assessed (JavaScript, no ToS published) | — | — | — | Dynamically loaded; no bulk export; most relevant source for active programs |
-| 20 | State association club directories | WS3 | **Restricted** | Defers to Play Cricket | — | — | — | All 8 state associations defer to play.cricket.com.au |
-| 21 | CA registered participation (individual-level) | — | **Restricted** | Internal (PlayHQ) | — | Ongoing | Player; postcode | Core requirement for retention/acquisition analysis; not publicly accessible |
-| 22 | Victoria 2025-26 full census / newer DataVic refresh | — | **Not found** | — | — | — | — | National 2025-26 census total not published as of research date |
+| 19 | Play Cricket program finder | WS3 | **Restricted** | Not assessed (JavaScript, no ToS published) | - | - | - | Dynamically loaded; no bulk export; most relevant source for active programs |
+| 20 | State association club directories | WS3 | **Restricted** | Defers to Play Cricket | - | - | - | All 8 state associations defer to play.cricket.com.au |
+| 21 | CA registered participation (individual-level) | - | **Restricted** | Internal (PlayHQ) | - | Ongoing | Player; postcode | Core requirement for retention/acquisition analysis; not publicly accessible |
+| 22 | Victoria 2025-26 full census / newer DataVic refresh | - | **Not found** | - | - | - | - | National 2025-26 census total not published as of research date |
 
 ---
 
-## Part 2: Feasibility Assessment — Hybrid Concept
+## Part 2: Feasibility Assessment - Hybrid Concept
 
 ### Concept structure under assessment
 
 - **Concept A** (Funnel analysis): National participation trend analysis across formats and demographics, framed around the aggregate relationship between entry-level (Blast) and junior club cricket volumes
 - **Concept B** (Executive dashboard): Progress against 2027 strategic targets, presented as a Power BI tracking module
-- **Concept C** (Geographic): Victorian cricket facility accessibility analysis — physical facility locations relative to population by SA2/LGA
+- **Concept C** (Geographic): Victorian cricket facility accessibility analysis - physical facility locations relative to population by SA2/LGA
 - **Hybrid** = Concepts A + C with Concept B as the unifying executive layer
 
 ---
@@ -67,14 +67,14 @@
 
 #### Module B: National Participation Tracking Dashboard (Power BI)
 
-**Verdict: Feasible — highest confidence**
+**Verdict: Feasible - highest confidence**
 
 | Feature | Data available? | Dataset(s) | Notes |
 |---|---|---|---|
 | Total registered trend (2019-20 to 2024-25) | Yes | WS1 census CSV | 6 seasons; some secondary sources |
 | Cricket Blast trend | Partial | WS1 | Missing 2024-25 Blast absolute; partial 2025-26 |
 | Junior club cricket trend | Partial | WS1 | 2022-23 and 2023-24 available; 2024-25 missing |
-| Female participation trend | Partial — with caveat | WS1 | **Definition shift between 2022-23 and 2023-24 means a continuous female trend series is unreliable across this boundary.** Must be presented as two separate series or with explicit break notation. |
+| Female participation trend | Partial - with caveat | WS1 | **Definition shift between 2022-23 and 2023-24 means a continuous female trend series is unreliable across this boundary.** Must be presented as two separate series or with explicit break notation. |
 | Girls aged 5-12 trend | Partial | WS1 | Available for 2022-23 and partial 2025-26 |
 | South Asian participation trend | Partial | WS1 | 2023-24 and 2024-25 |
 | Progress against 2027 targets | Yes | WS1 + published targets | Feasible; targets are public |
@@ -82,7 +82,7 @@
 | State comparison (registered) | Partial | WS4 | Different seasons and definitions; use YoY growth rather than absolute comparisons |
 | State comparison (AusPlay) | Yes for NSW, VIC | WS2 | Only two states downloaded; can download others |
 
-**Required for Power BI:** Census CSV (WS1) + AusPlay Excel files (WS2) + 2027 targets from strategy documents. All available. The Power BI dashboard is the strongest deliverable — data is cleanest here.
+**Required for Power BI:** Census CSV (WS1) + AusPlay Excel files (WS2) + 2027 targets from strategy documents. All available. The Power BI dashboard is the strongest deliverable - data is cleanest here.
 
 **Mandatory caveats to include:**
 - Women+girls definition break between 2022-23 and 2023-24
@@ -94,7 +94,7 @@
 
 #### Module A: Participation Trend Decomposition (Python analysis)
 
-**Verdict: Feasible with scope constraints — medium confidence**
+**Verdict: Feasible with scope constraints - medium confidence**
 
 This module analyses the aggregate relationship between Blast, junior club, and senior cricket volumes over time. It can describe what the numbers show without asserting causal explanations for individual-level behaviour.
 
@@ -102,7 +102,7 @@ This module analyses the aggregate relationship between Blast, junior club, and 
 |---|---|---|---|
 | Aggregate format decomposition (Blast, junior club, senior, school) | Partial | WS1 | Several seasons have incomplete sub-format data |
 | Year-on-year growth by format | Partial | WS1 | Blast and total registered most consistent |
-| AusPlay vs registered gap analysis | Yes | WS1 + WS2 | Registered count vs total cricket-active population estimate — methodological comparison |
+| AusPlay vs registered gap analysis | Yes | WS1 + WS2 | Registered count vs total cricket-active population estimate - methodological comparison |
 | Demographic trend (female, 5-12, South Asian) | Partial | WS1 | Definition shifts require documentation |
 | State comparison via annual reports | Partial | WS4 | Blast not comparable across states; YoY growth rates are more defensible |
 
@@ -125,10 +125,10 @@ This module analyses the aggregate relationship between Blast, junior club, and 
 | Population by SA2 (exact ages 5-12) | Yes | WS5: Census GCP G04A | Exact single-year columns; 2021 |
 | Population by SA2 (more recent, 5-year bands) | Yes | WS5: ABS Cat. 3235.0 (2025 estimates) | Approximation needed for 5-12 |
 | SEIFA socioeconomic index by SA2 | Yes | WS5: SEIFA 2021 | 0 missing values |
-| Spatial join (facilities to SA2 population) | Yes — confirmed | WS5: test join successful; geopandas installed | CRS conversion WGS84 → GDA2020 required for OSM data |
+| Spatial join (facilities to SA2 population) | Yes - confirmed | WS5: test join successful; geopandas installed | CRS conversion WGS84 → GDA2020 required for OSM data |
 | Facilities per 1,000 children aged 5-12 by LGA/SA2 | Yes (derived) | WS5 + WS6 | Feasible calculation once joins complete |
-| Active clubs (not just facilities) | No | — | Play Cricket program finder inaccessible; neither DataVic nor OSM identifies active clubs |
-| Active junior programs | No | — | Same limitation — no public source confirms active programs |
+| Active clubs (not just facilities) | No | - | Play Cricket program finder inaccessible; neither DataVic nor OSM identifies active clubs |
+| Active junior programs | No | - | Same limitation - no public source confirms active programs |
 | Geographic accessibility score (distance to nearest facility) | Yes (physical) | WS3 OSM + WS5 ABS | Using OSM for point locations; ABS SA2 centroids for population |
 
 **The key limitation:** The geographic analysis maps physical cricket infrastructure (grounds/pitches), not active participating clubs. A facility present in DataVic or OSM does not confirm an active, registered club plays there, nor that junior programs are running. This must be stated prominently in every output.
@@ -223,9 +223,9 @@ The hybrid concept (Concept A + Concept C + Concept B executive module) is **fea
 
 | Addition | Rationale |
 |---|---|
-| AusPlay volunteer analysis | 186,613 cricket volunteers nationally (coaches 76K, officials 40K) — this data is in the downloaded files and is relevant to CA's community cricket strategy. No other portfolio candidate likely uses it. |
+| AusPlay volunteer analysis | 186,613 cricket volunteers nationally (coaches 76K, officials 40K) - this data is in the downloaded files and is relevant to CA's community cricket strategy. No other portfolio candidate likely uses it. |
 | Organised vs informal participation split | AusPlay shows 63.3% of adult cricketers participate in organised cricket. The unorganised 36.7% represents a potential registration/acquisition target. This is analytically interesting and not obvious from public data. |
-| AusPlay age bracket analysis | 15-17yo have the highest cricket participation rate (8.53%) — higher than 18-24 (4.61%). This is a potentially significant finding for retention strategy framing (the drop from youth to young adult). |
+| AusPlay age bracket analysis | 15-17yo have the highest cricket participation rate (8.53%) - higher than 18-24 (4.61%). This is a potentially significant finding for retention strategy framing (the drop from youth to young adult). |
 
 ---
 
@@ -267,7 +267,7 @@ The following must be resolved before development begins:
 | Verify 2025-26 national census total directly on cricket.com.au (August 2026 release) | High | Manual check |
 | Confirm 2023-24 and 2024-25 total registered figures from official CA sources | High | Manual check of original CA articles |
 | Download remaining AusPlay state tables (QLD, SA, WA, TAS, NT, ACT) | Medium | WS2 agent can be resumed, or manual download |
-| Resolve women+girls definition break — confirm exact scope of each year's figure | Medium | Cross-reference CA annual reports (Issuu) |
+| Resolve women+girls definition break - confirm exact scope of each year's figure | Medium | Cross-reference CA annual reports (Issuu) |
 | Test Python pipeline end-to-end: OSM + DataVic + ABS Census GCP join (Victoria) | Medium | Development task |
 | Determine whether 2025-26 DataVic refresh or more recent VIC facility data exists | Low | Check discover.data.vic.gov.au for updated dataset |
 

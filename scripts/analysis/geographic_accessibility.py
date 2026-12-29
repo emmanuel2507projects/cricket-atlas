@@ -58,7 +58,7 @@ def load_or_fallback(canonical_path, fallback_path, label):
         return df, True
     elif fallback_path.exists():
         df = pd.read_parquet(fallback_path)
-        print(f"  WARNING: Canonical not found â€” loading fallback for {label}: {len(df):,} rows")
+        print(f"  WARNING: Canonical not found  -  loading fallback for {label}: {len(df):,} rows")
         return df, False
     else:
         raise FileNotFoundError(f"Neither canonical nor fallback found for {label}")
@@ -94,7 +94,7 @@ def main():
         eligible_sa2s = set(eligibility[eligibility['eligibility_status'] == 'eligible']['sa2_code'])
         print(f"  Eligible SA2s (from eligibility file): {len(eligible_sa2s)}")
     else:
-        print("  WARNING: sa2_eligibility.parquet not found â€” including all SA2s")
+        print("  WARNING: sa2_eligibility.parquet not found  -  including all SA2s")
         eligible_sa2s = None
 
     # --- Load population ---
@@ -127,7 +127,7 @@ def main():
     if state_col:
         bounds = bounds[bounds[state_col].astype(str) == '2']
     else:
-        print("  WARNING: Could not find state code column â€” keeping all boundaries")
+        print("  WARNING: Could not find state code column  -  keeping all boundaries")
 
     bounds = bounds.to_crs(epsg=4326)
 
@@ -234,7 +234,7 @@ def main():
         )
         print(f"  SA2s with nearest facility > 10 km: {len(far_sa2s)}")
     else:
-        print("  WARNING: No lat/lon columns found in facilities â€” skipping distance computation")
+        print("  WARNING: No lat/lon columns found in facilities  -  skipping distance computation")
         eligible['nearest_facility_km'] = None
 
     # --- Compute facility density metrics ---
@@ -254,7 +254,7 @@ def main():
     # Melbourne metro SA2s: SA2 code prefix 2 followed by 10-21 (Statistical Areas in greater Melbourne)
     # This is an approximation; proper classification would use GCCSA boundaries
     # Using SA2 code ranges from ABS ASGS: Greater Melbourne is GCCSA code 2GMEL
-    # For now: use a population density proxy â€” SA2s with total_persons > 15000 are likely metro
+    # For now: use a population density proxy  -  SA2s with total_persons > 15000 are likely metro
     # [PROXY MEASURE]: not an official metro classification
     if 'total_persons' in eligible.columns:
         eligible['metro_proxy'] = (
@@ -359,11 +359,11 @@ def _write_analysis_document(eligible, is_canonical_fc, is_canonical_fac, zero_f
     canonical_note = (
         "Uses **canonical facility dataset** (entity-resolved, duplicate candidates de-counted)."
         if is_canonical_fc else
-        "WARNING: Uses **original Phase 2 facility counts** â€” canonical not available. Results may overcount co-located DataVic+OSM records."
+        "WARNING: Uses **original Phase 2 facility counts**  -  canonical not available. Results may overcount co-located DataVic+OSM records."
     )
 
     content = f"""# Victorian Geographic Accessibility Analysis
-## CricketAtlas â€” Phase 3 Research
+## CricketAtlas  -  Phase 3 Research
 
 **Date:** 2026-12-18
 **Status:** Phase 3 output
@@ -378,7 +378,7 @@ This analysis examines the geographic distribution of cricket infrastructure acr
 **Key findings:**
 
 - **{n_zero_fac} SA2s** ({n_zero_fac/n_total:.1%}) have no recorded cricket facility within their boundaries. \
-[VERIFIED FACT â€” from facility spatial join to SA2 boundaries using unsimplified ABS geometry]
+[VERIFIED FACT  -  from facility spatial join to SA2 boundaries using unsimplified ABS geometry]
 - {total_facilities:,} total cricket facility assignments across {n_total:,} eligible SA2s (average {mean_fac:.1f} per SA2). [VERIFIED FACT]
 - The highest concentration is {max_fac} facilities in a single SA2, suggesting established cricket precincts. [VERIFIED FACT]{dist_summary}
 - **Important caveat**: Facility count is a [PROXY MEASURE] for active program access. Physical infrastructure presence does not confirm active programs, available capacity, or actual participation.
@@ -402,7 +402,7 @@ This analysis examines the geographic distribution of cricket infrastructure acr
 
 ### Socioeconomic context
 - **ABS SEIFA 2021**: IEO (Index of Education and Occupation) used as socioeconomic context variable.
-- [PROXY MEASURE]: IEO decile reflects area-level context â€” it cannot be used to infer individual circumstances or preferences.
+- [PROXY MEASURE]: IEO decile reflects area-level context  -  it cannot be used to infer individual circumstances or preferences.
 
 ---
 
@@ -422,7 +422,7 @@ This analysis examines the geographic distribution of cricket infrastructure acr
 ### SA2s with 0 facilities, ranked by youth population
 
 The following SA2s have no recorded cricket facility and the largest estimated youth populations (5â€“17 approx).
-These represent **potential areas for further investigation** â€” not confirmed gaps, since proximity to adjacent SA2 facilities is not captured at the boundary level.
+These represent **potential areas for further investigation**  -  not confirmed gaps, since proximity to adjacent SA2 facilities is not captured at the boundary level.
 
 ```
 {top_zero_table}

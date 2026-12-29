@@ -1,10 +1,10 @@
-﻿# CricketAtlas â€” Data Architecture
+﻿# CricketAtlas  -  Data Architecture
 ## CricketAtlas
 
 **Document version:** 1.0  
 **Created:** 2026-12-18  
-**Phase:** 1 â€” Product Specification and Architecture  
-**Status:** Draft â€” awaiting approval before Phase 2 begins  
+**Phase:** 1  -  Product Specification and Architecture  
+**Status:** Complete
 **Author:** CricketAtlas portfolio project  
 
 ---
@@ -15,11 +15,11 @@
 2. [Design Principles](#2-design-principles)
 3. [Source Data Inventory](#3-source-data-inventory)
 4. [Four-Layer Architecture](#4-four-layer-architecture)
-5. [SQL DDL â€” Staging Layer (Layer 1)](#5-sql-ddl--staging-layer-layer-1)
-6. [SQL DDL â€” Analytical Layer (Layer 2)](#6-sql-ddl--analytical-layer-layer-2)
+5. [SQL DDL  -  Staging Layer (Layer 1)](#5-sql-ddl--staging-layer-layer-1)
+6. [SQL DDL  -  Analytical Layer (Layer 2)](#6-sql-ddl--analytical-layer-layer-2)
 7. [Transformation Specifications](#7-transformation-specifications)
 8. [DuckDB Analytical Views and Key Queries](#8-duckdb-analytical-views-and-key-queries)
-9. [Export File Specifications â€” Layer 3](#9-export-file-specifications--layer-3)
+9. [Export File Specifications  -  Layer 3](#9-export-file-specifications--layer-3)
 10. [CRS Handling](#10-crs-handling)
 11. [Power BI Dual-Use Design](#11-power-bi-dual-use-design)
 
@@ -32,16 +32,16 @@ CricketAtlas processes 10 source datasets from 5 distinct data providers (Cricke
 The pipeline runs locally on Windows 11 using Python (pandas/polars, GeoPandas, Pandera) and DuckDB as the analytical engine. All data is free and open-licensed. No live queries are executed at frontend runtime; all aggregations are pre-computed during the pipeline run.
 
 ```
-data/raw/            (Layer 0 â€” untouched source files)
+data/raw/            (Layer 0  -  untouched source files)
      â”‚
-     â–¼
-data/staging/        (Layer 1 â€” standardised, schema-enforced, validated)
+     â-¼
+data/staging/        (Layer 1  -  standardised, schema-enforced, validated)
      â”‚
-     â–¼
-data/analytical/     (Layer 2 â€” DuckDB fact/dimension model, joined, enriched)
+     â-¼
+data/analytical/     (Layer 2  -  DuckDB fact/dimension model, joined, enriched)
      â”‚
-     â–¼
-data/export/         (Layer 3 â€” pre-computed JSON/Parquet/CSV for frontend + Power BI)
+     â-¼
+data/export/         (Layer 3  -  pre-computed JSON/Parquet/CSV for frontend + Power BI)
 ```
 
 The DuckDB database file (`data/analytical/cricketatlas.duckdb`) is the single source of truth for analytical queries. All Layer 1 staging tables are loaded into DuckDB; all Layer 2 tables are defined as DuckDB tables or views within that database.
@@ -53,7 +53,7 @@ The DuckDB database file (`data/analytical/cricketatlas.duckdb`) is the single s
 | Principle | Implementation |
 |---|---|
 | **Raw files are immutable** | Layer 0 files are never modified. All transformation happens downstream. |
-| **Analytical integrity first** | Series breaks, definition changes, and data quality flags are first-class schema fields â€” not documentation footnotes. |
+| **Analytical integrity first** | Series breaks, definition changes, and data quality flags are first-class schema fields  -  not documentation footnotes. |
 | **Dual-use by design** | Layer 2 fact and dimension tables are designed to load directly into Power BI as the semantic model source. Column naming and data types follow Power BI conventions from the start. |
 | **Separation of measures and context** | Participation counts (facts) are always stored separately from population denominators and geographic attributes (dimensions). Rates are computed at query time, never stored as the primary fact. |
 | **Epistemic transparency** | Every fact row carries a `source_type` field distinguishing VERIFIED_FACT, SECONDARY_SOURCE, PROXY_MEASURE, and DERIVED values. This maps directly to the project's epistemic labelling requirement. |
@@ -155,7 +155,7 @@ The DuckDB database persists to disk. Pipeline scripts connect via `duckdb.conne
 
 ---
 
-## 5. SQL DDL â€” Staging Layer (Layer 1)
+## 5. SQL DDL  -  Staging Layer (Layer 1)
 
 Staging tables are loaded into DuckDB after Pandera validation passes. These tables mirror the raw data structure with normalised types and quality flags.
 
@@ -236,7 +236,7 @@ CREATE OR REPLACE TABLE stg_abs_population_sa2 (
 );
 
 -- ============================================================
--- STAGING: ABS Census 2021 GCP G04A â€” exact single-year ages, Victoria SA2
+-- STAGING: ABS Census 2021 GCP G04A  -  exact single-year ages, Victoria SA2
 -- ============================================================
 CREATE OR REPLACE TABLE stg_abs_census_gcp_g04a_vic (
     sa2_code_2021       VARCHAR(9)      NOT NULL,
@@ -361,7 +361,7 @@ CREATE OR REPLACE TABLE stg_state_participation_summary (
 
 ---
 
-## 6. SQL DDL â€” Analytical Layer (Layer 2)
+## 6. SQL DDL  -  Analytical Layer (Layer 2)
 
 The analytical layer implements a star schema with conformed dimensions and subject-area fact tables. These tables feed both the frontend exports and the Power BI semantic model.
 
@@ -463,14 +463,14 @@ CREATE OR REPLACE TABLE fact_ausplay_estimates (
     moe_absolute        DOUBLE,                       -- 95% CI absolute MoE (NULL for pre-2023 or state female sub-groups)
     methodology_era     VARCHAR(20)     NOT NULL,     -- PRE_2023_CATI | POST_2023_ONLINE
     is_comparable_to_post2023 BOOLEAN   NOT NULL DEFAULT FALSE,
-    -- FALSE for all PRE_2023_CATI rows â€” reinforces the break prohibition
+    -- FALSE for all PRE_2023_CATI rows  -  reinforces the break prohibition
     suppressed          BOOLEAN         NOT NULL DEFAULT FALSE,
     _source_file        VARCHAR(200),
     _loaded_at          TIMESTAMP       NOT NULL DEFAULT NOW()
 );
 
 -- ============================================================
--- FACT: SA2 population (from ABS â€” both sources)
+-- FACT: SA2 population (from ABS  -  both sources)
 -- ============================================================
 CREATE OR REPLACE TABLE fact_sa2_population (
     population_key      INTEGER         PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
@@ -539,7 +539,7 @@ CREATE OR REPLACE TABLE fact_facility_location (
 );
 
 -- ============================================================
--- AGGREGATE: SA2 opportunity score (Module 3 â€” Victorian Opportunity Atlas)
+-- AGGREGATE: SA2 opportunity score (Module 3  -  Victorian Opportunity Atlas)
 -- ============================================================
 CREATE OR REPLACE TABLE agg_sa2_opportunity (
     opportunity_key     INTEGER         PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
@@ -554,7 +554,7 @@ CREATE OR REPLACE TABLE agg_sa2_opportunity (
     facility_count_osm       INTEGER    NOT NULL DEFAULT 0,
     facility_count_datavic   INTEGER    NOT NULL DEFAULT 0,
     facility_count_combined  INTEGER    NOT NULL DEFAULT 0,  -- Union of matched + unmatched
-    -- Density metrics (PROXY MEASURES â€” physical facilities only, not active programs)
+    -- Density metrics (PROXY MEASURES  -  physical facilities only, not active programs)
     facilities_per_1000_youth_5_12  DOUBLE,  -- NULL if youth_population_5_12 = 0
     facilities_per_1000_youth_5_17  DOUBLE,
     -- Socioeconomic context
@@ -589,8 +589,8 @@ CREATE OR REPLACE TABLE agg_sa2_opportunity (
 1. **Pivot from long to wide then back to fact format.** The source CSV is in long format (one row per season-metric pair). Retain this structure in staging. In the analytical layer, enrich with `series_break_flag` and `womens_definition`.
 
 2. **Women+girls series break handling.** The metric `female_participation` has two incompatible definitions:
-   - Seasons 2019-20 to 2022-23: "clubs and Blast only" (narrow) â€” values: 76,400 / NULL / 71,300 / 50,377
-   - Seasons 2023-24 onward: "all registered formats" (broad) â€” values: 93,091 and beyond
+   - Seasons 2019-20 to 2022-23: "clubs and Blast only" (narrow)  -  values: 76,400 / NULL / 71,300 / 50,377
+   - Seasons 2023-24 onward: "all registered formats" (broad)  -  values: 93,091 and beyond
    - **Action:** Store both definitions as separate rows in `fact_census_participation` with distinct `womens_definition` values. Never compute a continuous YoY growth rate across this boundary. The `series_break_flag` = TRUE is set on the 2022-23 narrow row and the 2023-24 broad row to signal the break to downstream queries.
 
 3. **Secondary source flagging.** Rows sourced from CricExec or ANI wire (2023-24, 2024-25) carry `source_type = 'SECONDARY_SOURCE'`. Any KPI derived from these values propagates the SECONDARY_SOURCE label in export metadata.
@@ -635,7 +635,7 @@ CREATE OR REPLACE TABLE agg_sa2_opportunity (
 
 ---
 
-### 7.4 Spatial Processing â€” Facility Location â†’ `fact_facility_location`
+### 7.4 Spatial Processing  -  Facility Location â†’ `fact_facility_location`
 
 This transformation requires GeoPandas and runs in a dedicated Python script (`scripts/process_facilities.py`).
 
@@ -674,23 +674,23 @@ This is a derived analytical table, computed by joining `fact_facility_location`
 
 ```
 density_component    = INVERTED percentile rank of (facilities_per_1000_youth_5_12) across Victorian SA2s
-                       â€” higher score = fewer facilities relative to youth population = greater opportunity gap
+                        -  higher score = fewer facilities relative to youth population = greater opportunity gap
 
 youth_volume_component = percentile rank of (youth_population_5_12) across Victorian SA2s
-                         â€” higher score = more youth who could benefit from infrastructure investment
+                          -  higher score = more youth who could benefit from infrastructure investment
 
 seifa_component      = INVERTED percentile rank of (ieo_decile) across Victorian SA2s
-                       â€” higher score = lower education/occupation index = greater unmet potential
+                        -  higher score = lower education/occupation index = greater unmet potential
 
 opportunity_score    = (density_component + youth_volume_component + seifa_component) / 3
 ```
 
 **Caveats stored with every row:**
-- `FACILITY_DATA_PHYSICAL_ONLY` â€” neither OSM nor DataVic confirms active programs
-- `SEIFA_AREA_LEVEL_ONLY` â€” SEIFA measures area characteristics, not individual participants
-- `DATAVIC_2020_STALE` â€” DataVic data is from 2020; actual current facility stock may differ
-- `OSM_ACTIVE_CLUB_UNVERIFIED` â€” OSM records confirm a cricket pitch was mapped; active club status unverified
-- `CENSUS_2021_DENOMINATOR` â€” population denominator is from 2021 Census; growth areas may be undercounted
+- `FACILITY_DATA_PHYSICAL_ONLY`  -  neither OSM nor DataVic confirms active programs
+- `SEIFA_AREA_LEVEL_ONLY`  -  SEIFA measures area characteristics, not individual participants
+- `DATAVIC_2020_STALE`  -  DataVic data is from 2020; actual current facility stock may differ
+- `OSM_ACTIVE_CLUB_UNVERIFIED`  -  OSM records confirm a cricket pitch was mapped; active club status unverified
+- `CENSUS_2021_DENOMINATOR`  -  population denominator is from 2021 Census; growth areas may be undercounted
 
 ---
 
@@ -855,7 +855,7 @@ FROM fact_facility_location;
 
 ---
 
-## 9. Export File Specifications â€” Layer 3
+## 9. Export File Specifications  -  Layer 3
 
 All files are written to `data/export/`. The pipeline script `scripts/export_data.py` reads from the DuckDB analytical layer and produces these files.
 

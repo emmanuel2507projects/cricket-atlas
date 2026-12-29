@@ -1,5 +1,5 @@
-# Geographic Data Quality Report
-## CricketAtlas Phase 3 — Priority 1 Investigation
+﻿# Geographic Data Quality Report
+## CricketAtlas Phase 3 - Priority 1 Investigation
 
 **Date:** 2026-12-18
 **Author:** CricketAtlas Phase 3 geo_data_quality.py
@@ -13,7 +13,7 @@ This report documents the investigation and resolution of all geographic data qu
 
 **Key findings:**
 
-- The 4,049 vs 4,048 record mismatch is caused by a single facility (datavic_1357 — Vision Australia Cricket Reserves) matching two overlapping simplified SA2 boundary polygons. **Resolved** by using unsimplified boundaries.
+- The 4,049 vs 4,048 record mismatch is caused by a single facility (datavic_1357 - Vision Australia Cricket Reserves) matching two overlapping simplified SA2 boundary polygons. **Resolved** by using unsimplified boundaries.
 - Unsimplified boundaries improve the SA2 match rate from **89.6%** (3,628/4,048) to **89.7%** (3,631/4,048).
 - Of 417 remaining unmatched facilities: 0 are genuinely out-of-state (NSW/ACT/other), 0 are recovered via 100m buffer (boundary edge artefacts), 0 have invalid coordinates, and 417 remain unresolvable.
 - Entity resolution identifies 27 HIGH-confidence and 120 MEDIUM-confidence DataVic–OSM duplicate pairs; 131 OSM records are superseded. **3,917 canonical facility records** result from 4,048 raw records.
@@ -21,7 +21,7 @@ This report documents the investigation and resolution of all geographic data qu
 - Impact on opportunity scores: **62 SA2s** change opportunity decile under corrected facility counts. Maximum shift: **1 decile(s)**. The score framework is broadly stable.
 
 **Issues remaining for Phase 3:**
-- 417 facilities remain unmatched even after buffering — these are excluded from SA2-level counts.
+- 417 facilities remain unmatched even after buffering - these are excluded from SA2-level counts.
 - 469 LOW-confidence pairs (same ground complex, different pitch/facility records) are retained as separate canonical records pending manual review.
 - Opportunity score weights remain provisional (Phase 3 Workstream 4 task).
 
@@ -29,7 +29,7 @@ This report documents the investigation and resolution of all geographic data qu
 
 ## 2. Facility Record Mismatch: 4,049 vs 4,048
 
-**Cause:** `datavic_1357` — *Vision Australia Cricket Reserves* — was matched to two SA2 polygons simultaneously by the Phase 2 spatial join, which used simplified boundaries (simplify tolerance=0.001 degrees).
+**Cause:** `datavic_1357` - *Vision Australia Cricket Reserves* - was matched to two SA2 polygons simultaneously by the Phase 2 spatial join, which used simplified boundaries (simplify tolerance=0.001 degrees).
 
 The two SA2 polygons matched were:
 - **207011520**: Hawthorn - South
@@ -101,16 +101,16 @@ Canonical rule: DataVic record is retained as the authoritative record for HIGH 
 ### Examples
 
 **HIGH_CONFIDENCE_SAME examples:**
-- DataVic: **Harrietville Recreation reserve** / OSM: **Harrietville Cricket Club** — dist=12.8m, name_sim=0.64
-- DataVic: **William Street Reserve** / OSM: **William Street Reserve** — dist=15.1m, name_sim=1.00
+- DataVic: **Harrietville Recreation reserve** / OSM: **Harrietville Cricket Club** - dist=12.8m, name_sim=0.64
+- DataVic: **William Street Reserve** / OSM: **William Street Reserve** - dist=15.1m, name_sim=1.00
 
 **MEDIUM_CONFIDENCE_SAME examples:**
-- DataVic: **Gapsted Recreation reserve** / OSM: **Gapsted Cricket Ground** — dist=25.0m, name_sim=0.58
-- DataVic: **Memorial Park** / OSM: **Unnamed Cricket Facility** — dist=7.0m, name_sim=0.32
+- DataVic: **Gapsted Recreation reserve** / OSM: **Gapsted Cricket Ground** - dist=25.0m, name_sim=0.58
+- DataVic: **Memorial Park** / OSM: **Unnamed Cricket Facility** - dist=7.0m, name_sim=0.32
 
 **LOW_CONFIDENCE_DIFFERENT examples (retained as separate records):**
-- DataVic: **Mount Beauty recreation Reserve** / OSM: **Unnamed Cricket Facility** — dist=39.2m, name_sim=0.25
-- DataVic: **Lake Bolac Recreation Reserve** / OSM: **Unnamed Cricket Facility** — dist=26.2m, name_sim=0.26
+- DataVic: **Mount Beauty recreation Reserve** / OSM: **Unnamed Cricket Facility** - dist=39.2m, name_sim=0.25
+- DataVic: **Lake Bolac Recreation Reserve** / OSM: **Unnamed Cricket Facility** - dist=26.2m, name_sim=0.26
 
 **Interpretation [PROXY MEASURE]:** LOW-confidence pairs likely represent different cricket pitches or facilities within the same ground complex (e.g., two ovals at the same ground). Retaining them as separate records is conservative and appropriate until a facility-level ground complex identifier is available.
 
@@ -133,7 +133,7 @@ Canonical rule: DataVic record is retained as the authoritative record for HIGH 
 
 **[VERIFIED FACT]:** The ABS does not publish SEIFA scores for SA2s with insufficient residential population or non-residential designations. All 8 excluded SA2s are confirmed as non-residential, industrial, natural reserve, airport, or administrative statistical categories.
 
-**Decision:** These 8 SA2s are **excluded** from opportunity scoring. Median imputation is not analytically defensible — imputing a "typical" socioeconomic score to an airport or botanical gardens SA2 would manufacture meaningless data.
+**Decision:** These 8 SA2s are **excluded** from opportunity scoring. Median imputation is not analytically defensible - imputing a "typical" socioeconomic score to an airport or botanical gardens SA2 would manufacture meaningless data.
 
 ---
 
@@ -259,5 +259,5 @@ The corrected canonical facility counts differ from Phase 2 raw counts for SA2s 
 
 ---
 
-*Report generated by `scripts/analysis/geo_data_quality.py` — 2026-12-18*
+*Report generated by `scripts/analysis/geo_data_quality.py` - 2026-12-18*
 *All statistics derived from real data. No values fabricated or estimated.*

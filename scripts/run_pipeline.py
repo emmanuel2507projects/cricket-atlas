@@ -1,5 +1,5 @@
 ﻿"""
-CricketAtlas Pipeline â€” Master Execution Script
+CricketAtlas Pipeline  -  Master Execution Script
 ================================================
 Executes the full data engineering pipeline in order.
 Each step must succeed before the next begins.
@@ -17,7 +17,7 @@ Steps:
   10  Website JSON exports
 
 Usage:
-  cd C:\\Users\\emman\\OneDrive\\Documents\\Cricket_Atlas
+  cd /path/to/cricket-atlas
   python -I scripts/run_pipeline.py
 
   To run from a specific step:
@@ -51,7 +51,7 @@ STEPS = [
 def run_step(step_num: int, script: str, description: str) -> bool:
     script_path = ROOT / script
     if not script_path.exists():
-        print(f"\n[STEP {step_num:02d}] SKIPPED â€” script not found: {script}")
+        print(f"\n[STEP {step_num:02d}] SKIPPED  -  script not found: {script}")
         return False
 
     print(f"\n{'='*60}")

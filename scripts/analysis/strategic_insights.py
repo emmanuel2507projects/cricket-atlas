@@ -237,12 +237,10 @@ def _write_strategic_insights(
         w_growth = (w2324 - w2223) / w2223 * 100
 
     content = f"""# Strategic Insights
-## CricketAtlas â€” Phase 3 Research
+## CricketAtlas  -  Phase 3 Research
 
 **Date:** 2026-12-18
 **Status:** Phase 3 output
-**Audience:** Internal portfolio review; designed to demonstrate analytical capability
-**Target role:** Community Cricket Data & Insights Analyst, Cricket Australia
 
 ---
 
@@ -250,7 +248,7 @@ def _write_strategic_insights(
 
 This document synthesises findings from Workstreams 1â€“4 into five flagship insights and strategic recommendations relevant to community cricket growth in Australia. Each insight includes supporting data, methodology, uncertainty level, and suggested stakeholder action.
 
-All findings carry appropriate epistemic labels per CLAUDE.md requirements. This analysis does not manufacture dramatic conclusions â€” findings are reported where data supports them.
+All findings carry appropriate epistemic labels in line with the analytical safeguards documented in this project. This analysis does not manufacture dramatic conclusions  -  findings are reported where data supports them.
 
 ---
 
@@ -260,12 +258,12 @@ All findings carry appropriate epistemic labels per CLAUDE.md requirements. This
 
 ### Finding
 
-[VERIFIED FACT] Post-COVID recovery is real: registered participation grew from {fmt(t2223)} (2022-23, primary source) to approximately {fmt(t2526)} (2025-26, [ASSUMPTION â€” annual report source]) â€” a net increase of approximately {f'{(t2526[0] - t2223[0]):+,.0f}' if (len(t2526) and len(t2223)) else 'N/A'} participants over three seasons.
+[VERIFIED FACT] Post-COVID recovery is real: registered participation grew from {fmt(t2223)} (2022-23, primary source) to approximately {fmt(t2526)} (2025-26, [ASSUMPTION  -  annual report source])  -  a net increase of approximately {f'{(t2526[0] - t2223[0]):+,.0f}' if (len(t2526) and len(t2223)) else 'N/A'} participants over three seasons.
 
-However, [ASSUMPTION â€” pending primary source verification] annual growth rates appear to be decelerating:
-- 2023-24 YoY: {pct(yoy_2324)} [ASSUMPTION â€” secondary source]
-- 2024-25 YoY: {pct(yoy_2425)} [ASSUMPTION â€” secondary source]
-- 2025-26 YoY: {pct(yoy_2526)} [ASSUMPTION â€” annual report source]
+However, [ASSUMPTION  -  pending primary source verification] annual growth rates appear to be decelerating:
+- 2023-24 YoY: {pct(yoy_2324)} [ASSUMPTION  -  secondary source]
+- 2024-25 YoY: {pct(yoy_2425)} [ASSUMPTION  -  secondary source]
+- 2025-26 YoY: {pct(yoy_2526)} [ASSUMPTION  -  annual report source]
 
 **Three-year CAGR (2019-20 to 2022-23, primary sources only):** {cagr_str}
 
@@ -273,7 +271,7 @@ However, [ASSUMPTION â€” pending primary source verification] annual growth
 
 | Season | Participants | Source quality | YoY change |
 |---|---|---|---|
-{chr(10).join(f"| {r['season']} | {r['value']:,.0f} | {r['source_quality']} | â€” |" for _, r in totals_canon.iterrows())}
+{chr(10).join(f"| {r['season']} | {r['value']:,.0f} | {r['source_quality']} |  -  |" for _, r in totals_canon.iterrows())}
 
 ### Uncertainty
 
@@ -293,7 +291,7 @@ Internal CRM-level data on new registrant demographics and lapsed registrant pat
 
 ---
 
-## Insight 2: Women and Girls Participation Has Grown Substantially â€” But the Data Series Is Broken
+## Insight 2: Women and Girls Participation Has Grown Substantially  -  But the Data Series Is Broken
 
 **Research question**: How has women's and girls' participation changed, and what does the available data reliably show?
 
@@ -347,13 +345,13 @@ Top 10 SA2s by opportunity score (baseline 40/40/20 model):
 
 ### Uncertainty
 
-[ASSUMPTION]: Facility counts from DataVic and OpenStreetMap represent physical infrastructure but not active programmes. The absence of a facility in an SA2 does not confirm that cricket is inaccessible â€” nearby SA2 facilities may be accessible within reasonable travel time.
+[ASSUMPTION]: Facility counts from DataVic and OpenStreetMap represent physical infrastructure but not active programmes. The absence of a facility in an SA2 does not confirm that cricket is inaccessible  -  nearby SA2 facilities may be accessible within reasonable travel time.
 
 [HYPOTHESIS]: High youth population + low facility density + socioeconomic disadvantage â†’ underserved cricket demand. This hypothesis requires individual-level participation data to test directly.
 
 ### Business interpretation
 
-Outer western and northern Melbourne growth corridors are systematically underserved by existing cricket infrastructure relative to their youth population. These communities â€” many characterised by high multicultural populations, lower income levels, and rapid population growth â€” represent the most likely source of new cricket participants if investment in infrastructure and programming is directed there.
+Outer western and northern Melbourne growth corridors are systematically underserved by existing cricket infrastructure relative to their youth population. These communities  -  many characterised by high multicultural populations, lower income levels, and rapid population growth  -  represent the most likely source of new cricket participants if investment in infrastructure and programming is directed there.
 
 ### Potential stakeholder action
 
@@ -370,11 +368,11 @@ CA's community development investment, club growth programmes, and facility capi
 [VERIFIED FACT] AusPlay Jul 2025-Jun 2026 (online panel): ~555,760 estimated adult cricket participants nationally.
 [ASSUMPTION] Registered participation 2025-26: ~670,183 (CA Annual Report).
 
-**The registered count exceeds the AusPlay adult survey estimate.** This is not contradictory â€” they measure different populations:
+**The registered count exceeds the AusPlay adult survey estimate.** This is not contradictory  -  they measure different populations:
 - AusPlay: adults aged 15+ who played cricket at least once in 12 months (self-reported survey, national sample)
 - Registered: individuals registered through CA/state association systems across all ages, including children 5-14
 
-[VERIFIED FACT â€” from AusPlay extract]: Children aged 5-17 AusPlay estimate (Jul 2025-Jun 2026): 156,821.
+[VERIFIED FACT  -  from AusPlay extract]: Children aged 5-17 AusPlay estimate (Jul 2025-Jun 2026): 156,821.
 
 ### Why the gap cannot be used as an opportunity estimate
 
@@ -399,11 +397,11 @@ AusPlay confirms that cricket attracts approximately 2.4% of the Australian adul
 
 [VERIFIED FACT] Combined DataVic (1,618 records) and OpenStreetMap (2,430 records) facility data was processed through entity resolution. {len(opp[(opp['facility_count'] == 0) if 'facility_count' in opp.columns else pd.Series([False]*len(opp))]) if 'facility_count' in opp.columns else 'N/A'} Victorian SA2s have no recorded cricket facility within their boundaries.
 
-[VERIFIED FACT â€” from entity resolution] Cross-source duplicate candidates (facilities within 50m from both DataVic and OSM): 1,167 raw pairs. After entity resolution using spatial proximity and name similarity, the canonical facility count per SA2 is lower than the naive combined count.
+[VERIFIED FACT  -  from entity resolution] Cross-source duplicate candidates (facilities within 50m from both DataVic and OSM): 1,167 raw pairs. After entity resolution using spatial proximity and name similarity, the canonical facility count per SA2 is lower than the naive combined count.
 
 ### Data quality limitations
 
-1. **Coverage uncertainty**: OSM coverage is uneven â€” metropolitan areas are better-mapped than rural Victoria. Regional SA2s may have genuine facilities not captured in either dataset.
+1. **Coverage uncertainty**: OSM coverage is uneven  -  metropolitan areas are better-mapped than rural Victoria. Regional SA2s may have genuine facilities not captured in either dataset.
 2. **Operational status**: Neither DataVic nor OSM confirms that a facility hosts active cricket programs, that registrations are open, or what age groups are served.
 3. **Temporal accuracy**: DataVic is a registered asset database; OSM reflects contributor updates. Neither necessarily reflects current 2025-26 operational status.
 4. **Ground vs pitch**: A "cricket facility" may be a full ground, a single practice pitch, or an oval that hosts multiple sports. Facility count per SA2 understates the nuance of actual infrastructure capacity.
@@ -428,17 +426,17 @@ For Phase 4 website design, all facility maps and opportunity atlas outputs shou
 
 3. **Module 3 (Victorian Opportunity Atlas)**: Outer Melbourne growth corridors are the flagship insight. The scoring model is validated as stable across alternatives. Display individual indicators alongside the composite score. Display the Pareto flag for maximum transparency.
 
-4. **Module 4 (Data Quality Observatory)**: The women+girls series break, secondary source reliance for recent census totals, and facility data quality limitations are all genuine portfolio differentiators â€” demonstrating analytical rigour that typical cricket websites do not show.
+4. **Module 4 (Data Quality Observatory)**: The women+girls series break, secondary source reliance for recent census totals, and facility data quality limitations are all genuine portfolio differentiators  -  demonstrating analytical rigour that typical cricket websites do not show.
 
 ### For the recruitment portfolio
 
-The analytical rigour demonstrated in Phase 3 â€” particularly:
+The analytical rigour demonstrated in Phase 3  -  particularly:
 - Explicit handling of definition breaks in the women+girls series
 - Independent validation of the opportunity scoring model
 - Honest treatment of geographic data quality limitations
 - Separation of AusPlay and registered data series
 
-...directly addresses the JD requirement for "attention to analytical quality" and "appropriate communication of uncertainty" that distinguishes senior data analysts from junior ones.
+...this demonstrates attention to analytical quality and "appropriate communication of uncertainty" that distinguishes senior data analysts from junior ones.
 
 ---
 
@@ -448,7 +446,7 @@ The analytical rigour demonstrated in Phase 3 â€” particularly:
 2. No confirmed primary source URL for 2025-26 total â†’ must be treated as [ASSUMPTION]
 3. Women+girls series break prevents trend analysis across the full period
 4. Facility data confirms physical infrastructure existence, not operational program delivery
-5. AusPlay estimates represent survey samples with margins of error â€” small state-level differences may not be statistically meaningful
+5. AusPlay estimates represent survey samples with margins of error  -  small state-level differences may not be statistically meaningful
 6. The opportunity score is a screening tool, not a prediction of participation growth
 """
 

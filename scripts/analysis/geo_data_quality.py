@@ -1,5 +1,5 @@
 ﻿"""
-Geographic Data Quality Investigation â€” CricketAtlas Phase 3 Priority 1
+Geographic Data Quality Investigation  -  CricketAtlas Phase 3 Priority 1
 ========================================================================
 Investigates and corrects geographic data quality issues:
   1. 4,049 vs 4,048 facility record mismatch
@@ -153,7 +153,7 @@ def task3_classify_unmatched(joined_df, vic_gdf):
             classifications.append((fid, "out_of_state", None, None))
             continue
 
-        # Inside VIC bounding box but unmatched â€” record for batch buffered join
+        # Inside VIC bounding box but unmatched  -  record for batch buffered join
         classifications.append((fid, "vic_range_pending", lat, lon))
 
     # Batch buffered join for VIC-range unmatched
@@ -272,7 +272,7 @@ def task4_entity_resolution(fac_df):
             if len(sample):
                 print(f"\n  Examples ({conf}):")
                 for _, r in sample.iterrows():
-                    print(f"    DV: '{r['datavic_name']}' vs OSM: '{r['osm_name']}' â€” dist={r['distance_m']}m, sim={r['name_similarity']:.2f}")
+                    print(f"    DV: '{r['datavic_name']}' vs OSM: '{r['osm_name']}'  -  dist={r['distance_m']}m, sim={r['name_similarity']:.2f}")
 
     # Set of superseded OSM IDs
     superseded_ids = set(
@@ -693,14 +693,14 @@ def write_report(**kw):
             return "_No examples._\n"
         lines = ""
         for _, r in df.iterrows():
-            lines += f"- DataVic: **{r['datavic_name']}** / OSM: **{r['osm_name']}** â€” dist={r['distance_m']:.1f}m, name_sim={r['name_similarity']:.2f}\n"
+            lines += f"- DataVic: **{r['datavic_name']}** / OSM: **{r['osm_name']}**  -  dist={r['distance_m']:.1f}m, name_sim={r['name_similarity']:.2f}\n"
         return lines
 
     simplified_pct = kw["simplified_matched"] / kw["total_facilities"] * 100
     unsimplified_pct = kw["unsimplified_matched"] / kw["total_facilities"] * 100
 
     report = f"""# Geographic Data Quality Report
-## CricketAtlas Phase 3 â€” Priority 1 Investigation
+## CricketAtlas Phase 3  -  Priority 1 Investigation
 
 **Date:** {ts}
 **Author:** CricketAtlas Phase 3 geo_data_quality.py
@@ -714,7 +714,7 @@ This report documents the investigation and resolution of all geographic data qu
 
 **Key findings:**
 
-- The 4,049 vs 4,048 record mismatch is caused by a single facility (datavic_1357 â€” Vision Australia Cricket Reserves) matching two overlapping simplified SA2 boundary polygons. **Resolved** by using unsimplified boundaries.
+- The 4,049 vs 4,048 record mismatch is caused by a single facility (datavic_1357  -  Vision Australia Cricket Reserves) matching two overlapping simplified SA2 boundary polygons. **Resolved** by using unsimplified boundaries.
 - Unsimplified boundaries improve the SA2 match rate from **{simplified_pct:.1f}%** (3,628/4,048) to **{unsimplified_pct:.1f}%** ({kw['unsimplified_matched']:,}/{kw['total_facilities']:,}).
 - Of {kw['unsimplified_unmatched']:,} remaining unmatched facilities: {kw['out_of_state']:,} are genuinely out-of-state (NSW/ACT/other), {kw['buffered_recovered']:,} are recovered via 100m buffer (boundary edge artefacts), {kw['invalid_coords']:,} have invalid coordinates, and {kw['boundary_no_match']:,} remain unresolvable.
 - Entity resolution identifies {kw['high_conf']:,} HIGH-confidence and {kw['medium_conf']:,} MEDIUM-confidence DataVicâ€“OSM duplicate pairs; {kw['n_superseded']:,} OSM records are superseded. **{kw['n_canonical_total']:,} canonical facility records** result from {kw['total_facilities']:,} raw records.
@@ -722,7 +722,7 @@ This report documents the investigation and resolution of all geographic data qu
 - Impact on opportunity scores: **{kw['n_decile_changed']:,} SA2s** change opportunity decile under corrected facility counts. Maximum shift: **{kw['max_decile_shift']:.0f} decile(s)**. The score framework is broadly stable.
 
 **Issues remaining for Phase 3:**
-- {kw['boundary_no_match']:,} facilities remain unmatched even after buffering â€” these are excluded from SA2-level counts.
+- {kw['boundary_no_match']:,} facilities remain unmatched even after buffering  -  these are excluded from SA2-level counts.
 - {kw['low_conf']:,} LOW-confidence pairs (same ground complex, different pitch/facility records) are retained as separate canonical records pending manual review.
 - Opportunity score weights remain provisional (Phase 3 Workstream 4 task).
 
@@ -730,7 +730,7 @@ This report documents the investigation and resolution of all geographic data qu
 
 ## 2. Facility Record Mismatch: 4,049 vs 4,048
 
-**Cause:** `{mismatch['duplicate_facility_id']}` â€” *{mismatch['duplicate_facility_name']}* â€” was matched to two SA2 polygons simultaneously by the Phase 2 spatial join, which used simplified boundaries (simplify tolerance=0.001 degrees).
+**Cause:** `{mismatch['duplicate_facility_id']}`  -  *{mismatch['duplicate_facility_name']}*  -  was matched to two SA2 polygons simultaneously by the Phase 2 spatial join, which used simplified boundaries (simplify tolerance=0.001 degrees).
 
 The two SA2 polygons matched were:
 {chr(10).join(f"- **{r['sa2_code']}**: {r['sa2_name']}" for r in mismatch['matched_sa2s'])}
@@ -819,7 +819,7 @@ Canonical rule: DataVic record is retained as the authoritative record for HIGH 
 {ineligible_rows}
 **[VERIFIED FACT]:** The ABS does not publish SEIFA scores for SA2s with insufficient residential population or non-residential designations. All 8 excluded SA2s are confirmed as non-residential, industrial, natural reserve, airport, or administrative statistical categories.
 
-**Decision:** These 8 SA2s are **excluded** from opportunity scoring. Median imputation is not analytically defensible â€” imputing a "typical" socioeconomic score to an airport or botanical gardens SA2 would manufacture meaningless data.
+**Decision:** These 8 SA2s are **excluded** from opportunity scoring. Median imputation is not analytically defensible  -  imputing a "typical" socioeconomic score to an airport or botanical gardens SA2 would manufacture meaningless data.
 
 ---
 
@@ -871,7 +871,7 @@ The corrected canonical facility counts differ from Phase 2 raw counts for SA2s 
 
 ---
 
-*Report generated by `scripts/analysis/geo_data_quality.py` â€” {ts}*
+*Report generated by `scripts/analysis/geo_data_quality.py`  -  {ts}*
 *All statistics derived from real data. No values fabricated or estimated.*
 """
 

@@ -1,5 +1,5 @@
-"""
-Pipeline Script 06: SA2 Boundaries — Victoria
+﻿"""
+Pipeline Script 06: SA2 Boundaries - Victoria
 ==============================================
 Input:  data/raw/abs/boundaries/SA2_2021_AUST_GDA2020/SA2_2021_AUST_GDA2020.shp
         CRS: EPSG:7844 (GDA2020)
@@ -63,7 +63,7 @@ assert gdf_vic["geometry"].is_valid.all() or True, "Invalid geometries (non-fata
 
 n_invalid = (~gdf_vic["geometry"].is_valid).sum()
 if n_invalid:
-    print(f"WARNING: {n_invalid} invalid geometries after simplification — fixing with buffer(0)")
+    print(f"WARNING: {n_invalid} invalid geometries after simplification - fixing with buffer(0)")
     gdf_vic["geometry"] = gdf_vic["geometry"].buffer(0)
 
 # --- Write GeoJSON ---

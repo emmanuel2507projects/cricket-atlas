@@ -47,7 +47,7 @@ def load_phase3_data():
         print(f"  geographic_accessibility.parquet: {len(acc)} rows")
     else:
         acc = None
-        print("  WARNING: geographic_accessibility.parquet not found â€” nearest_facility_km will be null")
+        print("  WARNING: geographic_accessibility.parquet not found  -  nearest_facility_km will be null")
 
     # Canonical facilities
     can_path = STAGING / "facilities_canonical.parquet"
@@ -96,7 +96,7 @@ def build_atlas_export(opp, acc, counts, count_col):
     print("\nBuilding enriched atlas export...")
 
     # opportunity_index_validated.parquet already contains centroid_lat, centroid_lon,
-    # nearest_facility_km â€” do NOT merge from acc (would cause column duplication)
+    # nearest_facility_km  -  do NOT merge from acc (would cause column duplication)
     df = opp.copy()
     print(f"  Base columns available: centroid_lat={('centroid_lat' in df.columns)}, "
           f"nearest_facility_km={('nearest_facility_km' in df.columns)}")
@@ -216,14 +216,14 @@ def build_atlas_export(opp, acc, counts, count_col):
         print(f"  WARNING: Normalised indicators missing: {missing_norms}")
         print("  Browser-side weight recalculation will NOT be functional without these.")
     else:
-        print("  All normalised indicators present â€” browser-side weight recalculation ready.")
+        print("  All normalised indicators present  -  browser-side weight recalculation ready.")
 
     # Sort by score descending
     records.sort(key=lambda r: r['score_baseline'] or 0, reverse=True)
 
     return {
         '_meta': {
-            'description': 'Victorian SA2 community cricket opportunity scores â€” Phase 3 validated',
+            'description': 'Victorian SA2 community cricket opportunity scores  -  Phase 3 validated',
             'generated_at': datetime.now(timezone.utc).isoformat(),
             'total_sa2s': len(records),
             'phase': 'Phase 3 validated (Phase 5 website)',
@@ -231,9 +231,9 @@ def build_atlas_export(opp, acc, counts, count_col):
             'weight_recalculation_note': 'Browser-side weight recalculation uses pre-computed normalised indicators (youth_share_norm, inv_facility_norm, inv_irsd_norm). Score = w1*youth_share_norm + w2*inv_facility_norm + w3*inv_irsd_norm, then rescaled 0-100.',
             'stability_note': 'high_priority_count = number of 8 predefined weight configurations where this SA2 appears in top 2 deciles. NOT recalculated for user-adjusted weights.',
             'proxy_measures': [
-                'pop_5_17_approx: 5-year ERP age bands approximated â€” not exact youth count',
+                'pop_5_17_approx: 5-year ERP age bands approximated  -  not exact youth count',
                 'facility_count_canonical: physical infrastructure count, not active programme delivery',
-                'nearest_facility_km: straight-line haversine from SA2 centroid â€” not road-network distance',
+                'nearest_facility_km: straight-line haversine from SA2 centroid  -  not road-network distance',
                 'inv_irsd_norm: assumes low IRSD -> higher participation barriers (hypothesis only)',
             ],
         },
@@ -310,7 +310,7 @@ def main():
     if s['centroid_lat']:
         print(f"Centroid: ({s['centroid_lat']}, {s['centroid_lon']})")
     else:
-        print("WARNING: centroid_lat/lon missing â€” map centering will not work")
+        print("WARNING: centroid_lat/lon missing  -  map centering will not work")
 
     print("\n=== Done ===")
 

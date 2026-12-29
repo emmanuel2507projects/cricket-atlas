@@ -1,8 +1,8 @@
 ﻿"""
-inspect_abs.py â€” Workstream 5: ABS Demographic and Geography Data Inspection
+inspect_abs.py  -  Workstream 5: ABS Demographic and Geography Data Inspection
 
 Loads downloaded ABS files, prints shape and column names, runs a Victoria
-population Ã— SA2 boundary test join, and produces a summary table.
+population Ã- SA2 boundary test join, and produces a summary table.
 
 Requirements: pandas, openpyxl, geopandas
 Run from the Cricket_Atlas project root:
@@ -43,7 +43,7 @@ def section(title):
 # ---------------------------------------------------------------------------
 # 1. Population by Age and Sex at SA2 (2025 estimates)
 # ---------------------------------------------------------------------------
-section("DATASET 1 â€” Population by Age and Sex, SA2 (ABS Cat 3235.0, 2025)")
+section("DATASET 1  -  Population by Age and Sex, SA2 (ABS Cat 3235.0, 2025)")
 
 if not os.path.exists(POP_FILE):
     print(f"  FILE NOT FOUND: {POP_FILE}")
@@ -53,7 +53,7 @@ else:
     print(f"  Size:   {os.path.getsize(POP_FILE):,} bytes")
     print(f"  Sheets: {xl.sheet_names}")
 
-    # Read Table 3 (persons) â€” header rows 0-5, data from row 6
+    # Read Table 3 (persons)  -  header rows 0-5, data from row 6
     pop_raw = pd.read_excel(POP_FILE, sheet_name="Table 3", header=None, skiprows=6)
     print(f"\n  Table 3 (persons) raw shape: {pop_raw.shape}")
 
@@ -94,7 +94,7 @@ else:
     age_cols_present = [c for c in age_band_labels if c in pop.columns]
     print(f"\n  Age group columns: {age_cols_present}")
     print("  Age bands are 5-year groups from 0-4 to 80-84, then 85+.")
-    print("  For age 5-12 approximation: ages 5-9 (full) + 3/5 Ã— ages 10-14")
+    print("  For age 5-12 approximation: ages 5-9 (full) + 3/5 Ã- ages 10-14")
     print("  (assumes uniform distribution within the 10-14 band)")
 
     # Null check
@@ -121,7 +121,7 @@ else:
 # ---------------------------------------------------------------------------
 # 2. Census 2021 GCP Victoria (DataPack zip, SA2 level)
 # ---------------------------------------------------------------------------
-section("DATASET 2 â€” 2021 Census GCP Victoria DataPack (SA2 level)")
+section("DATASET 2  -  2021 Census GCP Victoria DataPack (SA2 level)")
 
 if not os.path.exists(GCP_ZIP):
     print(f"  FILE NOT FOUND: {GCP_ZIP}")
@@ -178,7 +178,7 @@ else:
 # ---------------------------------------------------------------------------
 # 3. SEIFA 2021 SA2
 # ---------------------------------------------------------------------------
-section("DATASET 3 â€” SEIFA 2021 SA2")
+section("DATASET 3  -  SEIFA 2021 SA2")
 
 if not os.path.exists(SEIFA_FILE):
     print(f"  FILE NOT FOUND: {SEIFA_FILE}")
@@ -234,7 +234,7 @@ else:
 # ---------------------------------------------------------------------------
 # 4. SA2 Boundary Shapefile
 # ---------------------------------------------------------------------------
-section("DATASET 4 â€” SA2 2021 ASGS Boundary Shapefile (GDA2020)")
+section("DATASET 4  -  SA2 2021 ASGS Boundary Shapefile (GDA2020)")
 
 if not os.path.exists(SHP_FILE):
     print(f"  SHAPEFILE NOT FOUND: {SHP_FILE}")
@@ -258,17 +258,17 @@ else:
         )
         print(f"  Extracted size: {shp_size:,} bytes (~{shp_size//1024//1024} MB)")
     except ImportError:
-        print("  geopandas not installed â€” shapefile inspection skipped")
+        print("  geopandas not installed  -  shapefile inspection skipped")
         print("  Install with: pip install geopandas")
 
 
 # ---------------------------------------------------------------------------
-# 5. Test Join â€” Victoria Population x SA2 Shapefile
+# 5. Test Join  -  Victoria Population x SA2 Shapefile
 # ---------------------------------------------------------------------------
-section("TEST JOIN â€” Victoria Population (2025) Ã— SA2 Shapefile (2021)")
+section("TEST JOIN  -  Victoria Population (2025) Ã- SA2 Shapefile (2021)")
 
 if not os.path.exists(POP_FILE) or not os.path.exists(SHP_FILE):
-    print("  Required files not found â€” join skipped")
+    print("  Required files not found  -  join skipped")
 else:
     try:
         import geopandas as gpd
@@ -344,19 +344,19 @@ else:
         print("\n  Join status: SUCCESS")
 
     except ImportError:
-        print("  geopandas not installed â€” join skipped")
+        print("  geopandas not installed  -  join skipped")
 
 
 # ---------------------------------------------------------------------------
 # 6. Summary Table
 # ---------------------------------------------------------------------------
-section("SUMMARY TABLE â€” Downloaded ABS Datasets")
+section("SUMMARY TABLE  -  Downloaded ABS Datasets")
 
 rows = [
     {
         "Dataset": "Population by Age/Sex SA2 (2025)",
         "File": "population_by_age_sa2.xlsx",
-        "Size MB": f"{os.path.getsize(POP_FILE)/1024/1024:.1f}" if os.path.exists(POP_FILE) else "â€”",
+        "Size MB": f"{os.path.getsize(POP_FILE)/1024/1024:.1f}" if os.path.exists(POP_FILE) else " - ",
         "Rows": "2,464",
         "Geographic unit": "SA2",
         "Reference period": "June 2025 (est.)",
@@ -366,7 +366,7 @@ rows = [
     {
         "Dataset": "Census 2021 GCP VIC (SA2)",
         "File": "census_2021_gcp_vic.zip",
-        "Size MB": f"{os.path.getsize(GCP_ZIP)/1024/1024:.0f}" if os.path.exists(GCP_ZIP) else "â€”",
+        "Size MB": f"{os.path.getsize(GCP_ZIP)/1024/1024:.0f}" if os.path.exists(GCP_ZIP) else " - ",
         "Rows": "524 (VIC SA2s)",
         "Geographic unit": "SA2",
         "Reference period": "Census night Aug 2021",
@@ -376,7 +376,7 @@ rows = [
     {
         "Dataset": "SEIFA 2021 SA2",
         "File": "seifa_2021_sa2.xlsx",
-        "Size MB": f"{os.path.getsize(SEIFA_FILE)/1024/1024:.1f}" if os.path.exists(SEIFA_FILE) else "â€”",
+        "Size MB": f"{os.path.getsize(SEIFA_FILE)/1024/1024:.1f}" if os.path.exists(SEIFA_FILE) else " - ",
         "Rows": "2,366",
         "Geographic unit": "SA2",
         "Reference period": "2021 Census",
@@ -386,7 +386,7 @@ rows = [
     {
         "Dataset": "SA2 Boundary Shapefile 2021",
         "File": "SA2_2021_AUST_SHP_GDA2020.zip",
-        "Size MB": f"{os.path.getsize(os.path.join(BASE,'boundaries','SA2_2021_AUST_SHP_GDA2020.zip'))/1024/1024:.0f}" if os.path.exists(os.path.join(BASE,"boundaries","SA2_2021_AUST_SHP_GDA2020.zip")) else "â€”",
+        "Size MB": f"{os.path.getsize(os.path.join(BASE,'boundaries','SA2_2021_AUST_SHP_GDA2020.zip'))/1024/1024:.0f}" if os.path.exists(os.path.join(BASE,"boundaries","SA2_2021_AUST_SHP_GDA2020.zip")) else " - ",
         "Rows": "2,473 polygons",
         "Geographic unit": "SA2",
         "Reference period": "2021 (ASGS Ed. 3)",

@@ -1,5 +1,5 @@
 ﻿"""
-CricketAtlas Pipeline â€” Stage 02: AusPlay Survey Data
+CricketAtlas Pipeline  -  Stage 02: AusPlay Survey Data
 ======================================================
 Extracts cricket participation data from 9 AusPlay Excel files,
 producing a tidy long-format parquet for staging.
@@ -372,7 +372,7 @@ def process_file(meta: dict) -> list:
 
 def main() -> int:
     print("=" * 60)
-    print("02_ausplay.py â€” CricketAtlas AusPlay Pipeline")
+    print("02_ausplay.py  -  CricketAtlas AusPlay Pipeline")
     print("=" * 60)
 
     all_records = []
@@ -410,7 +410,7 @@ def main() -> int:
             table = found["table_description"].iloc[0]
             print(f"  [PASS] {label}: found {actual:,.0f} in '{period}' [{table}]")
         else:
-            print(f"  [FAIL] {label}: expected ~{expected_approx:,} â€” not found in estimates")
+            print(f"  [FAIL] {label}: expected ~{expected_approx:,}  -  not found in estimates")
             failures.append(label)
 
     check_value("National adults ~555,760 (Jul 2025-Jun 2026, online panel)", 555760)

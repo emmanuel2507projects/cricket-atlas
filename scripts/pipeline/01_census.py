@@ -1,5 +1,5 @@
 ﻿"""
-CricketAtlas Pipeline â€” Stage 01: Census Time Series
+CricketAtlas Pipeline  -  Stage 01: Census Time Series
 =====================================================
 Reads raw census_timeseries.csv, validates schema and business rules,
 adds derived columns, and writes data/processed/staging/census.parquet.
@@ -58,7 +58,7 @@ def check(condition: bool, message: str) -> None:
 
 def main() -> int:
     print("=" * 60)
-    print("01_census.py â€” CricketAtlas Census Pipeline")
+    print("01_census.py  -  CricketAtlas Census Pipeline")
     print("=" * 60)
 
     # --- Load ---
@@ -90,7 +90,7 @@ def main() -> int:
     invalid_source = df[~df["source_type"].isin(VALID_SOURCE_TYPES)]
     check(
         len(invalid_source) == 0,
-        f"All source_type values are valid (invalid: {len(invalid_source)} â€” "
+        f"All source_type values are valid (invalid: {len(invalid_source)}  -  "
         f"{invalid_source['source_type'].unique().tolist() if len(invalid_source) > 0 else '[]'})"
     )
 

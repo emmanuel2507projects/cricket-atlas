@@ -191,10 +191,10 @@ def main():
     print(corr_matrix.round(3).to_string())
     print("\nInterpretation notes:")
     print("  High correlation between inv_facility_norm and inv_ieo_norm would suggest")
-    print("  they measure similar geographic variation â€” potential double-counting concern.")
+    print("  they measure similar geographic variation  -  potential double-counting concern.")
     if has_distance:
         print("  Distance and inv_facility_norm correlation: measures whether fewer facilities")
-        print("  correlate with greater distance â€” expected positive relationship.")
+        print("  correlate with greater distance  -  expected positive relationship.")
 
     # --- STEP 2: Alternative SEIFA index comparison (IEO vs IRSD) ---
     print("\n--- STEP 2: IEO vs IRSD Comparison ---")
@@ -272,7 +272,7 @@ def main():
         corr = rank_correlation(base[c1], base[c2])
         print(f"  {l1} vs {l2}: {corr:.3f}")
 
-    # --- STEP 5: Rank stability â€” which SA2s consistently rank high? ---
+    # --- STEP 5: Rank stability  -  which SA2s consistently rank high? ---
     print("\n--- STEP 5: Rank Stability Analysis ---")
     # Compute deciles for each weight configuration
     for label, col in score_cols.items():
@@ -350,11 +350,11 @@ def _write_validation_report(
     n = len(base)
 
     content = f"""# Opportunity Index Validation Report
-## CricketAtlas â€” Phase 3 Research
+## CricketAtlas  -  Phase 3 Research
 
 **Date:** 2026-12-18
 **Status:** Phase 3 output
-**Subject:** Victorian Community Cricket Opportunity Score â€” methodology validation
+**Subject:** Victorian Community Cricket Opportunity Score  -  methodology validation
 
 ---
 
@@ -369,7 +369,7 @@ The Phase 2 provisional opportunity score (40% youth density + 40% inverse facil
 **Key findings:**
 1. The IEO and IRSD scores are highly correlated (Ï = {ieo_irsd_corr:.3f}). Either is defensible; IRSD is recommended as a broader disadvantage measure more directly relevant to participation barriers.
 2. Rankings are substantially stable across weight configurations. The rank correlation between the most extreme tested alternatives is typically >0.80, indicating the composite approach is robust to reasonable weight variation.
-3. {n_stable} SA2s consistently appear in the top 20% across â‰¥75% of weight configurations â€” these are the most robust high-priority communities regardless of methodological choice.
+3. {n_stable} SA2s consistently appear in the top 20% across â‰¥75% of weight configurations  -  these are the most robust high-priority communities regardless of methodological choice.
 4. {len(pareto_top)} SA2s simultaneously flag high on all three independent indicators (high youth population, few facilities, low IEO). These are the strongest Pareto candidates.
 
 **Recommendation for website publication**: Use IRSD rather than IEO; use min-max normalisation (most transparent to non-technical stakeholders); present the composite score alongside individual indicators; display the provisional label on all outputs. Phase 3 findings do not change the fundamental conclusion that outer Melbourne growth corridors are the highest-opportunity communities, but refine the specific ranking.
@@ -385,8 +385,8 @@ Spearman rank correlations between normalised indicators (n = {n} eligible SA2s)
 ```
 
 **Interpretation:**
-- If `inv_facility_norm` and `inv_ieo_norm` are strongly correlated (Ï > 0.7), this suggests potential double-counting â€” both indicators capture overlapping geographic variation. If correlation is low, they provide genuinely independent information.
-- If `youth_share_norm` and `inv_facility_norm` are strongly correlated, this suggests that SA2s with more young people have fewer cricket facilities â€” which is analytically important (the indicators may be pointing to the same communities).
+- If `inv_facility_norm` and `inv_ieo_norm` are strongly correlated (Ï > 0.7), this suggests potential double-counting  -  both indicators capture overlapping geographic variation. If correlation is low, they provide genuinely independent information.
+- If `youth_share_norm` and `inv_facility_norm` are strongly correlated, this suggests that SA2s with more young people have fewer cricket facilities  -  which is analytically important (the indicators may be pointing to the same communities).
 
 [VERIFIED FACT]: Correlations computed from actual SA2-level data for {n} eligible Victorian SA2s.
 
@@ -404,7 +404,7 @@ Spearman rank correlations between normalised indicators (n = {n} eligible SA2s)
 
 **Recommendation**: Use IRSD for the opportunity index. IRSD captures broader socioeconomic disadvantage more directly relevant to barriers to sports participation (financial cost, transport, awareness). IEO focuses on education and employment composition which is a narrower proxy.
 
-[HYPOTHESIS]: Socioeconomic disadvantage (IRSD) is associated with lower cricket participation rates at the SA2 level. This hypothesis requires individual-level participation data to test directly â€” the opportunity index cannot confirm it.
+[HYPOTHESIS]: Socioeconomic disadvantage (IRSD) is associated with lower cricket participation rates at the SA2 level. This hypothesis requires individual-level participation data to test directly  -  the opportunity index cannot confirm it.
 
 ---
 
@@ -451,7 +451,7 @@ These SA2s appear problematic from multiple independent perspectives. The Pareto
 - Youth density indicator: `pop_5_17_approx / total_persons` [PROXY MEASURE]
 - Facility accessibility indicator: inverse of min-max normalised canonical facility count [PROXY MEASURE]
 - Socioeconomic context: inverse of IRSD score, min-max normalised [PROXY MEASURE]
-- Weights: 40% / 40% / 20% (retained â€” rank stability tests show this is a reasonable default)
+- Weights: 40% / 40% / 20% (retained  -  rank stability tests show this is a reasonable default)
 - Normalisation: min-max
 
 **Additional display (supplementary):**
@@ -466,7 +466,7 @@ These SA2s appear problematic from multiple independent perspectives. The Pareto
 ## 9. Limitations
 
 1. **[PROXY MEASURE]**: All three indicators are proxies. Youth density approximates potential demand; facility count approximates supply; IRSD approximates access barriers. None directly measures participation.
-2. **[HYPOTHESIS]**: The relationship between this composite score and actual unmet participation demand is not established. The score identifies communities that appear to have the conditions associated with opportunity â€” it does not predict participation growth.
+2. **[HYPOTHESIS]**: The relationship between this composite score and actual unmet participation demand is not established. The score identifies communities that appear to have the conditions associated with opportunity  -  it does not predict participation growth.
 3. **[ASSUMPTION]**: Equal within-tier weighting of the three indicators treats them as independent and equally important. The correlation analysis provides partial evidence on independence.
 4. **Missing data**: 8 eligible SA2s are missing SEIFA data. These are excluded from scoring (not imputed) following Phase 3 geographic quality investigation.
 """
@@ -501,7 +501,7 @@ def _write_sensitivity_report(base, weight_configs, score_cols):
             decile_changes[label] = (n_changed, n_changed / n)
 
     content = f"""# Sensitivity Analysis
-## CricketAtlas â€” Phase 3 Research
+## CricketAtlas  -  Phase 3 Research
 
 **Date:** 2026-12-18
 **Subject:** Opportunity score sensitivity to weight and normalisation choices

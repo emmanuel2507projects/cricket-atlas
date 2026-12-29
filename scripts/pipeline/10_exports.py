@@ -6,11 +6,11 @@ All exports are optimised for browser delivery (minified, structured
 for direct use by the React frontend).
 
 Outputs (all in data/processed/exports/):
-  national_participation.json        Module 1 â€” timeseries chart data
-  ausplay_estimates.json             Module 1 â€” survey estimates
-  vic_opportunity_atlas.json         Module 3 â€” SA2 opportunity scores (no geometry)
-  vic_facilities.json                Module 3 â€” facility locations
-  data_quality_report.json           Module 4 â€” validation and provenance summary
+  national_participation.json        Module 1  -  timeseries chart data
+  ausplay_estimates.json             Module 1  -  survey estimates
+  vic_opportunity_atlas.json         Module 3  -  SA2 opportunity scores (no geometry)
+  vic_facilities.json                Module 3  -  facility locations
+  data_quality_report.json           Module 4  -  validation and provenance summary
   metadata.json                      Pipeline run metadata
 
 Usage:
@@ -75,7 +75,7 @@ def main():
         ORDER BY rp.season
     """).df()
 
-    # Women and girls â€” broad series only (suppress narrow/broad mixing)
+    # Women and girls  -  broad series only (suppress narrow/broad mixing)
     women = con.execute("""
         SELECT
             season,
@@ -116,7 +116,7 @@ def main():
             "analytical_caution": (
                 "Data quality varies by season. pre-2024 totals are from secondary sources "
                 "or CA press releases. Women+girls broad/narrow definitions must not be compared. "
-                "2025-26 total (670183) from CA FY26 Annual Report â€” primary cricket.com.au "
+                "2025-26 total (670183) from CA FY26 Annual Report  -  primary cricket.com.au "
                 "census article URL not yet confirmed."
             ),
         },
@@ -166,7 +166,7 @@ def main():
     write_json(ausplay_payload, EXPORTS / "ausplay_estimates.json", "Module 1 AusPlay")
 
     # ----------------------------------------------------------------
-    # 3. Victorian Opportunity Atlas (Module 3) â€” SA2 scores, no geometry
+    # 3. Victorian Opportunity Atlas (Module 3)  -  SA2 scores, no geometry
     # ----------------------------------------------------------------
     print("Exporting Victorian SA2 opportunity metrics...")
 
@@ -201,7 +201,7 @@ def main():
                 "Phase 3 research must validate index selection and weights before publication."
             ),
             "proxy_measures": [
-                "pop_5_17_approx: 5-year ERP age bands approximated â€” not exact youth count",
+                "pop_5_17_approx: 5-year ERP age bands approximated  -  not exact youth count",
                 "facility_count: raw count without population or area normalisation",
                 "ieo_inverted: assumes low IEO â†’ less access, proxy for participation barriers",
             ],
@@ -384,7 +384,7 @@ def main():
     metadata_payload = {
         "pipeline_version": "0.1.0",
         "generated_at": run_ts,
-        "phase": "Phase 2 â€” Data Engineering",
+        "phase": "Phase 2  -  Data Engineering",
         "analytical_tables": {row[0]: row[1] for row in table_counts},
         "export_files": [
             "national_participation.json",
@@ -394,7 +394,7 @@ def main():
             "data_quality_report.json",
         ],
         "important_caveats": [
-            "Opportunity scores are PROVISIONAL â€” weights not validated",
+            "Opportunity scores are PROVISIONAL  -  weights not validated",
             "AusPlay pre/post 2023 series cannot be compared",
             "Women+girls broad/narrow series cannot be compared",
             "2025-26 total source URL requires confirmation before publication",

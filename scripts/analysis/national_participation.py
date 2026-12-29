@@ -1,11 +1,11 @@
 ﻿"""
-National Participation Analysis â€” CricketAtlas Phase 3 Workstream 1
+National Participation Analysis  -  CricketAtlas Phase 3 Workstream 1
 =====================================================================
 Analyses the national cricket census timeseries to produce participation
 trends, program breakdowns, and progress against strategic targets.
 
 Usage:
-    cd C:\\Users\\emman\\OneDrive\\Documents\\Cricket_Atlas
+    cd /path/to/cricket-atlas
     python -I scripts/analysis/national_participation.py
 """
 
@@ -26,7 +26,7 @@ con = duckdb.connect(":memory:")
 census_path = str(CENSUS_PARQUET).replace("\\", "/")
 
 print("=" * 70)
-print("CricketAtlas â€” National Participation Analysis")
+print("CricketAtlas  -  National Participation Analysis")
 print("=" * 70)
 print(f"Data source: {CENSUS_PARQUET}")
 print(f"CA 2027 target: {CA_2027_TARGET:,} (from KPI_DICTIONARY.md KPI-004)")
@@ -96,7 +96,7 @@ for _, row in canon_df.iterrows():
         flag = " [COVID]" if row["season"] == "2020-21" else ""
         print(f"{row['season']:<12} {val:>10,.0f} {abs_chg:>+10,.0f} {pct_chg:>+7.1f}%  {row['source_quality']}{flag}")
     else:
-        print(f"{row['season']:<12} {val:>10,.0f} {'â€”':>10} {'â€”':>8}  {row['source_quality']} [base year]")
+        print(f"{row['season']:<12} {val:>10,.0f} {' - ':>10} {' - ':>8}  {row['source_quality']} [base year]")
     prev_val = val
     prev_season = row["season"]
 
@@ -119,7 +119,7 @@ n_post_covid = 4
 cagr_post_covid = (end_latest / start_post_covid) ** (1 / n_post_covid) - 1
 print(f"\n  CAGR 2021-22 -> 2025-26 (n=4, post-COVID recovery):")
 print(f"    ({end_latest:,.0f} / {start_post_covid:,.0f})^(1/4) - 1 = {cagr_post_covid:.4f} = {cagr_post_covid*100:.2f}% pa")
-print(f"    [DERIVED] Note: uses annual_report 2025-26 value â€” primary URL unconfirmed.")
+print(f"    [DERIVED] Note: uses annual_report 2025-26 value  -  primary URL unconfirmed.")
 
 # Peak to current
 print(f"\n  Peak (2019-20): {start_primary:,.0f}")
@@ -132,7 +132,7 @@ shortfall = CA_2027_TARGET - end_latest
 n_remaining = 1  # 2026-27 is 1 season from 2025-26
 req_cagr = (CA_2027_TARGET / end_latest) ** (1 / n_remaining) - 1
 print(f"    2027 target: {CA_2027_TARGET:,}")
-print(f"    Current (2025-26): {end_latest:,.0f} [ASSUMPTION â€” primary URL unconfirmed]")
+print(f"    Current (2025-26): {end_latest:,.0f} [ASSUMPTION  -  primary URL unconfirmed]")
 print(f"    Shortfall: {shortfall:,.0f} participants")
 print(f"    Required growth in 1 season to reach target: +{req_cagr*100:.1f}%")
 print(f"    Recent YoY growth (2024-25->2025-26): +0.1% [ASSUMPTION]")
@@ -176,8 +176,8 @@ pct_change_2425 = 0.06  # from female_participation_pct_change=6.0 in census
 pct_change_2526 = 0.07  # from girls_blast_pct_change=7.0? Actually from definition_note
 val_2425 = broad["2023-24"]["value"] * (1 + pct_change_2425)
 val_2526 = val_2425 * (1 + pct_change_2526)
-broad["2024-25"] = {"value": val_2425, "source": "[DERIVED: 93,091 Ã— 1.06]", "note": "based on female_participation_pct_change=6.0%"}
-broad["2025-26"] = {"value": val_2526, "source": "[DERIVED: 2024-25 estimate Ã— 1.07]", "note": "based on published +7% YoY"}
+broad["2024-25"] = {"value": val_2425, "source": "[DERIVED: 93,091 Ã- 1.06]", "note": "based on female_participation_pct_change=6.0%"}
+broad["2025-26"] = {"value": val_2526, "source": "[DERIVED: 2024-25 estimate Ã- 1.07]", "note": "based on published +7% YoY"}
 
 print(f"\n{'Season':<10} {'Value':>10} {'YoY %':>8}  Source / Note")
 print("-" * 80)
@@ -191,14 +191,14 @@ for season in sorted(broad.keys()):
         yoy_str = "n/a"
         val_str = "not available"
     elif prev_broad is None or prev_broad is None:
-        yoy_str = "â€”"
+        yoy_str = " - "
         val_str = f"{val:>10,.0f}"
     else:
         if prev_broad is not None:
             yoy = (val - prev_broad) / prev_broad * 100
             yoy_str = f"{yoy:+.1f}%"
         else:
-            yoy_str = "â€”"
+            yoy_str = " - "
         val_str = f"{val:>10,.0f}"
     print(f"{season:<10} {val_str:>10}  {yoy_str:>8}  {src}")
     if note:
@@ -207,7 +207,7 @@ for season in sorted(broad.keys()):
         prev_broad = val
 
 print("\n--- NARROW SERIES (clubs + Blast only) ---")
-print("  2022-23: 50,377 [primary] â€” CANNOT be compared to broad series")
+print("  2022-23: 50,377 [primary]  -  CANNOT be compared to broad series")
 print("  This is the ONLY season with a narrow-definition figure.")
 
 # Women as % of total
@@ -242,7 +242,7 @@ blast_canon = {}
 for season, grp in blast_raw.groupby("season"):
     vals = grp["value"].tolist()
     if len(vals) == 2:
-        # Discrepancy pair â€” report both and use midpoint
+        # Discrepancy pair  -  report both and use midpoint
         avg = sum(vals) / 2
         blast_canon[season] = {
             "value": avg,
@@ -265,7 +265,7 @@ for season in sorted(blast_canon.keys()):
     entry = blast_canon[season]
     val = entry["value"]
     total = canonical.get(season, {}).get("value")
-    yoy_str = "â€”" if prev_blast is None else f"{(val-prev_blast)/prev_blast*100:+.1f}%"
+    yoy_str = " - " if prev_blast is None else f"{(val-prev_blast)/prev_blast*100:+.1f}%"
     pct_total = f"{val/total*100:.1f}%" if total else "n/a"
     disc_note = f"  DISC: {entry['values_reported']}" if entry.get("is_discrepancy") else ""
     print(f"{season:<10} {val:>10,.0f} {yoy_str:>8} {pct_total:>12}  [{entry['source_quality']}]{disc_note}")
@@ -313,7 +313,7 @@ print("""
 Note on junior data quality:
 - Different seasons use different junior definitions (12u, 11u, 5-12 program participants)
 - These metrics ARE NOT directly comparable across seasons
-- Cross-season comparison requires common definitions â€” not available in this dataset
+- Cross-season comparison requires common definitions  -  not available in this dataset
 """)
 
 print("Kids 5-12 as % of total (where available):")
@@ -391,7 +391,7 @@ print(f"""
 2. [DERIVED] Post-COVID CAGR (2021-22 -> 2025-26): +{cagr_post_covid*100:.1f}% pa.
    Growth is decelerating: +4.8% (2021-22->2022-23) -> +5.3% (2022-23->2023-24)
    -> +1.3% (2023-24->2024-25) -> +0.1% (2024-25->2025-26).
-   [Note: 2023-24 onwards based on ASSUMPTION â€” secondary sources]
+   [Note: 2023-24 onwards based on ASSUMPTION  -  secondary sources]
 
 3. [DERIVED] The 850,000 target requires +{req_cagr_from_2526*100:.0f}% growth in 2026-27 from
    the current 670,183 estimate [ASSUMPTION]. This is not plausible on current
@@ -405,7 +405,7 @@ print(f"""
    rising from 8.4% to 13.4% of total participants.
    Junior Club Cricket meanwhile declined: 114,400 (2021-22) -> 104,913 (2023-24).
    The divergence between Blast growth and junior club decline is an observed
-   pattern â€” causal mechanism is [HYPOTHESIS], not established fact.
+   pattern  -  causal mechanism is [HYPOTHESIS], not established fact.
 """)
 
 print("Analysis complete.")

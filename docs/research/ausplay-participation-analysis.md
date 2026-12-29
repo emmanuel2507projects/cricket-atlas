@@ -1,20 +1,20 @@
-# AusPlay Participation Analysis
-## CricketAtlas — Phase 3 Workstream 2
+﻿# AusPlay Participation Analysis
+## CricketAtlas - Phase 3 Workstream 2
 
 **Prepared:** 2026-12-18  
 **Script:** `scripts/analysis/ausplay_analysis.py`  
 **Data source:** `data/processed/staging/ausplay.parquet` (819 rows from 9 AusPlay Excel files)  
-**Status:** Phase 3 analytical output — not yet incorporated into website
+**Status:** Phase 3 analytical output - not yet incorporated into website
 
 ---
 
 ## 1. Executive Summary
 
-**Finding 1 [VERIFIED FACT]:** In the 2025-26 reference year (online panel), an estimated 555,760 Australian adults participated in cricket — a rate of 2.43% of the adult population. Of these, 352,152 (63.4%) participated in an organised format.
+**Finding 1 [VERIFIED FACT]:** In the 2025-26 reference year (online panel), an estimated 555,760 Australian adults participated in cricket - a rate of 2.43% of the adult population. Of these, 352,152 (63.4%) participated in an organised format.
 
 **Finding 2 [VERIFIED FACT]:** Adult female cricket participation under the online panel (Jul 2025-Jun 2026: 83,536; 15.0% share) represents a markedly different profile from the pre-2023 CATI estimate (Jul 2022-Jun 2023: 76,300; 11.8% share). These two estimates use different survey methodologies and cannot be compared as a trend. Whether the difference reflects real growth, methodology artefact, or both is unknown with available data.
 
-**Finding 3 [VERIFIED FACT]:** Nationally, an estimated 156,821 children participated in cricket in 2025-26 (online panel). Female children represent 18.6% of child participants — an improvement from 17.4% in 2023-24 within the same methodology era.
+**Finding 3 [VERIFIED FACT]:** Nationally, an estimated 156,821 children participated in cricket in 2025-26 (online panel). Female children represent 18.6% of child participants - an improvement from 17.4% in 2023-24 within the same methodology era.
 
 **Finding 4 [PROXY MEASURE]:** Victoria's adult cricket participation rate (2.57%) and NSW's rate (2.59%) both exceed the national average (2.43%) under the Jul 2025-Jun 2026 online panel. This is suggestive, but state-level samples carry larger confidence intervals than national figures. These point estimates should not be interpreted as statistically definitive.
 
@@ -43,19 +43,19 @@
 ### Tables available
 
 The 9 files together contain data across these table types for cricket:
-- `Participation by activity (adults)` — total and organised, by age and gender
-- `Participation by activity (children)` — total, by age and gender
-- `Organised participation by activity (adults)` — structured participation only
-- `Organised participation by activity (children)` — with historical time series (pre-2023)
-- `Organised participation by activity - top 10 activities (children)` — historical comparison
-- `Volunteers in non-playing roles by activity - top 10/top roles` — volunteers by role and demographic
-- `Organisation/venue use by activity` — facility type context
-- `Type of organising entity by activity` — organisational structure
+- `Participation by activity (adults)` - total and organised, by age and gender
+- `Participation by activity (children)` - total, by age and gender
+- `Organised participation by activity (adults)` - structured participation only
+- `Organised participation by activity (children)` - with historical time series (pre-2023)
+- `Organised participation by activity - top 10 activities (children)` - historical comparison
+- `Volunteers in non-playing roles by activity - top 10/top roles` - volunteers by role and demographic
+- `Organisation/venue use by activity` - facility type context
+- `Type of organising entity by activity` - organisational structure
 
 ### What is missing
 
 - Jul 2024-Jun 2025 provides only a single national adult total (545,354); no breakdowns by age, gender, or organised status.
-- No pre-2023 NSW state file — NSW comparison only available for Jul 2025-Jun 2026.
+- No pre-2023 NSW state file - NSW comparison only available for Jul 2025-Jun 2026.
 - Confidence intervals and margins of error are not included in the downloaded data files.
 - Sport-to-sport comparison tables were downloaded but require a separate extraction pass to present cricket rank reliably (see §8).
 
@@ -63,7 +63,7 @@ The 9 files together contain data across these table types for cricket:
 
 ## 3. National Adult Participation
 
-### CRITICAL: Methodology break — July 2023
+### CRITICAL: Methodology break - July 2023
 
 **[VERIFIED FACT]** AusPlay changed its survey methodology in July 2023 from telephone CATI (Computer-Assisted Telephone Interviewing, ~18,000 adults/year) to an online panel (~30,000 adults/year). The two methodologies produce systematically different participation estimates for the same population.
 
@@ -79,19 +79,19 @@ The apparent change from 648,800 (Jul 2022-Jun 2023 CATI) to 541,743 (Jul 2023-J
 | Jul 2024-Jun 2025 | 545,354 | n/a | n/a | n/a | n/a | n/a | n/a |
 | Jul 2025-Jun 2026 | 555,760 | 2.43% | 470,381 | 4.20% | 83,536 | 0.72% | 15.0% |
 
-[VERIFIED FACT — from AusPlay national Excel files, online panel]
+[VERIFIED FACT - from AusPlay national Excel files, online panel]
 
 Within the online panel era (Jul 2023 to Jul 2026):
 - Total adult participants increased by 13,017 (+2.4%) from Jul 2023-Jun 2024 to Jul 2025-Jun 2026
 - Male adults increased by 14,535 (+3.2%)
-- Female adults decreased slightly by 420 (-0.5%) — within the bounds of sampling variation; not a confirmed trend
+- Female adults decreased slightly by 420 (-0.5%) - within the bounds of sampling variation; not a confirmed trend
 - National participation rate declined marginally (2.47% to 2.43%) as population grew faster than estimated participants
 
 **Note on rate vs absolute numbers:** The participation *rate* fell slightly while absolute *numbers* rose. This reflects population growth: Australia's adult population grew between the two reference periods, so a constant or modestly growing number of participants translates to a slightly lower rate.
 
 ### Pre-2023 CATI: national adult estimates
 
-**[SEPARATE SERIES — NOT COMPARABLE WITH ABOVE]**
+**[SEPARATE SERIES - NOT COMPARABLE WITH ABOVE]**
 
 | Period | Total adults | Rate | Males | Male rate | Females | Female rate |
 |---|---|---|---|---|---|---|
@@ -113,14 +113,14 @@ Age breakdown (Jul 2022-Jun 2023 CATI):
 
 ## 4. Organised vs Informal Participation (Adults)
 
-[VERIFIED FACT — post-2023 online panel]
+[VERIFIED FACT - post-2023 online panel]
 
 | Period | Total adults | Organised | Organised % | Informal | Informal % |
 |---|---|---|---|---|---|
 | Jul 2023-Jun 2024 | 541,743 | 351,754 | 64.9% | 189,989 | 35.1% |
 | Jul 2025-Jun 2026 | 555,760 | 352,152 | 63.4% | 203,608 | 36.6% |
 
-Roughly one-third of adult cricket participants engage informally (backyard cricket, social hit-arounds, non-registered competitions). The organised share declined slightly from 64.9% to 63.4% across the two online periods — a 1.5 percentage point shift. This is directionally consistent with growth in informal participation formats but is not large enough to draw strong conclusions without confidence intervals.
+Roughly one-third of adult cricket participants engage informally (backyard cricket, social hit-arounds, non-registered competitions). The organised share declined slightly from 64.9% to 63.4% across the two online periods - a 1.5 percentage point shift. This is directionally consistent with growth in informal participation formats but is not large enough to draw strong conclusions without confidence intervals.
 
 **Organised participation gender breakdown (Jul 2025-Jun 2026):**
 - Males: 306,566 (87.1% of organised participants)
@@ -132,7 +132,7 @@ The female share of *organised* participation (12.9%) is lower than the female s
 
 ## 5. Adult Age Distribution
 
-[PROXY MEASURE — cross-sectional age distribution; cannot be used to infer longitudinal retention]
+[PROXY MEASURE - cross-sectional age distribution; cannot be used to infer longitudinal retention]
 
 | Age group | Jul 2023-Jun 2024 | Jul 2025-Jun 2026 | Change |
 |---|---|---|---|
@@ -144,7 +144,7 @@ The female share of *organised* participation (12.9%) is lower than the female s
 | 55-64 | 24,009 | 32,595 | +8,586 (+35.7%) |
 | 65+ | 14,551 | 14,088 | -463 (-3.2%) |
 
-**Important caution:** These are single-year cross-sectional snapshots, not longitudinal cohort data. Changes across age groups between two surveys **cannot be interpreted as participation retention or attrition rates**. For example, the apparent decline in 25-34 participants from 148,769 to 136,776 does not mean that 25-34 year olds are leaving the sport — it may reflect population mix shifts, sampling variation, or genuine pattern changes. Without individual-level tracking data, the direction and cause cannot be established.
+**Important caution:** These are single-year cross-sectional snapshots, not longitudinal cohort data. Changes across age groups between two surveys **cannot be interpreted as participation retention or attrition rates**. For example, the apparent decline in 25-34 participants from 148,769 to 136,776 does not mean that 25-34 year olds are leaving the sport - it may reflect population mix shifts, sampling variation, or genuine pattern changes. Without individual-level tracking data, the direction and cause cannot be established.
 
 The largest numeric growth is among 15-17 year olds (+22,787) and 18-24 year olds (+13,068), consistent with the registered Census showing strong youth growth. However, AusPlay and registered participation measure different populations and use different methods. The two series **cannot be used together** to calculate net acquisition or retention rates.
 
@@ -163,7 +163,7 @@ The largest numeric growth is among 15-17 year olds (+22,787) and 18-24 year old
 
 Children's total participation is very stable (+732, +0.5%) between the two online-panel years.
 
-Female children's share improved from 17.4% to 18.6% — a 1.2 percentage point increase within the same methodology. This is directionally consistent with registered women+girls growth but cannot be treated as the same measurement.
+Female children's share improved from 17.4% to 18.6% - a 1.2 percentage point increase within the same methodology. This is directionally consistent with registered women+girls growth but cannot be treated as the same measurement.
 
 The 9-11 and 12-14 age groups are the largest participant cohorts for children. The 5-8 group declined slightly (-2,033 children). Whether this reflects sampling variation or a genuine trend cannot be determined from two data points.
 
@@ -193,7 +193,7 @@ The post-COVID recovery to 241,500 in 2021-22 was followed by a decline to 183,3
 | Jul 2023-Jun 2024 | 541,743 | 83,956 | 15.5% | 0.76% | 4.25% |
 | Jul 2025-Jun 2026 | 555,760 | 83,536 | 15.0% | 0.72% | 4.20% |
 
-Female adult participation is essentially stable in absolute terms (-420 between the two periods), while male participation grew (+14,535). The female share declined marginally (15.5% to 15.0%) — within the bounds of sampling variation.
+Female adult participation is essentially stable in absolute terms (-420 between the two periods), while male participation grew (+14,535). The female share declined marginally (15.5% to 15.0%) - within the bounds of sampling variation.
 
 ### Children females
 
@@ -206,13 +206,13 @@ AusPlay measures any participation in the past 12 months (including school sport
 - Registered women+girls (2023-24): 93,091 / 661,161 = **14.1% of registrations**
 - AusPlay female adult share (2023-24 online panel): 83,956 / 541,743 = **15.5% of estimated participants**
 
-These figures are not directly comparable. The AusPlay population includes unregistered participants; the census excludes them. It is **not valid** to subtract one from the other to estimate an "unregistered female opportunity pool." Doing so would require identical populations, reference periods, and definitions — none of which apply.
+These figures are not directly comparable. The AusPlay population includes unregistered participants; the census excludes them. It is **not valid** to subtract one from the other to estimate an "unregistered female opportunity pool." Doing so would require identical populations, reference periods, and definitions - none of which apply.
 
 ---
 
-## 8. State Comparisons — Victoria and NSW
+## 8. State Comparisons - Victoria and NSW
 
-[PROXY MEASURE — state-level AusPlay samples are smaller; confidence intervals unavailable in downloaded data]
+[PROXY MEASURE - state-level AusPlay samples are smaller; confidence intervals unavailable in downloaded data]
 
 **Jul 2025-Jun 2026 (post-2023 online panel only):**
 
@@ -232,7 +232,7 @@ Both VIC (2.57%) and NSW (2.59%) are above the national average (2.43%). The dif
 
 ## 9. Volunteers and Non-Playing Roles
 
-[VERIFIED FACT — from AusPlay volunteers tables, national]
+[VERIFIED FACT - from AusPlay volunteers tables, national]
 
 | Period | Era | Total volunteers | Males | Females |
 |---|---|---|---|---|
@@ -266,7 +266,7 @@ Official/umpiring roles represent the largest single volunteer category, followe
 
 The following conclusions are **not supported** by the available AusPlay data, and CricketAtlas will not present them:
 
-1. **Cross-era trends:** The drop from 648,800 (2022-23 CATI) to 541,743 (2023-24 online) is not a real participation decline — it reflects the methodology change. No trend line connecting pre- and post-2023 figures should appear in any output.
+1. **Cross-era trends:** The drop from 648,800 (2022-23 CATI) to 541,743 (2023-24 online) is not a real participation decline - it reflects the methodology change. No trend line connecting pre- and post-2023 figures should appear in any output.
 
 2. **Individual retention rates:** AusPlay measures aggregate participation snapshots. The same individual may be counted in one year but not another. The dataset contains no cohort tracking or individual identifiers. Changes in age-group totals between survey years **are not evidence of retention or attrition pipelines**.
 

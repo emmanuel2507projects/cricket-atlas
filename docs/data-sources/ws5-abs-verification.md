@@ -1,4 +1,4 @@
-# Workstream 5 — ABS Demographic and Geography Data Verification
+﻿# Workstream 5 - ABS Demographic and Geography Data Verification
 
 **CricketAtlas Portfolio Project**
 **Prepared:** December 2026
@@ -28,7 +28,7 @@ All four target ABS datasets were successfully downloaded and inspected. The pip
 
 ## Dataset Profiles
 
-### Dataset 1 — Population by Age and Sex, SA2 (ABS Cat. 3235.0, 2025 estimates)
+### Dataset 1 - Population by Age and Sex, SA2 (ABS Cat. 3235.0, 2025 estimates)
 
 | Field | Value |
 |---|---|
@@ -81,13 +81,13 @@ This assumes a uniform distribution of persons within the 10–14 band. For Vict
 
 **Limitations:**
 - 5-year age bands prevent exact age 5–12 counts; approximation required (uniform distribution assumption may not hold in areas with unusual age profiles)
-- Population estimates are for June 2025; Census-based participation data would be from 2021—a 4-year gap
+- Population estimates are for June 2025; Census-based participation data would be from 2021-a 4-year gap
 - SA2 boundaries used in population estimates are the 2021 ASGS edition; care needed if joining to pre-2021 geographic data
 - 4 "Other Territories" SA2s are outside mainland state/territory structures and may require special handling
 
 ---
 
-### Dataset 2 — 2021 Census Community Profiles (GCP), Victoria, SA2 Level
+### Dataset 2 - 2021 Census Community Profiles (GCP), Victoria, SA2 Level
 
 | Field | Value |
 |---|---|
@@ -101,7 +101,7 @@ This assumes a uniform distribution of persons within the 10–14 band. For Vict
 | **Row count** | 524 SA2s in Victoria; 1,914 total entries in zip; 119 SA2-level CSV files |
 | **Verification status** | Downloaded and inspected |
 
-**Actual structure (SA2 level, G04A — Age by Sex):**
+**Actual structure (SA2 level, G04A - Age by Sex):**
 
 The file of primary interest for participation rate analysis is `2021Census_G04A_VIC_SA2.csv` (inside the zip at path `2021 Census GCP All Geographies for VIC/SA2/VIC/`).
 
@@ -152,7 +152,7 @@ pop_5_12_exact = df[["Age_yr_5_P","Age_yr_6_P","Age_yr_7_P","Age_yr_8_P",
 
 ---
 
-### Dataset 3 — SEIFA 2021 SA2 (Socio-Economic Indexes for Areas)
+### Dataset 3 - SEIFA 2021 SA2 (Socio-Economic Indexes for Areas)
 
 | Field | Value |
 |---|---|
@@ -167,7 +167,7 @@ pop_5_12_exact = df[["Age_yr_5_P","Age_yr_6_P","Age_yr_7_P","Age_yr_8_P",
 
 **Actual structure:**
 
-The file contains 8 sheets: Contents, Table 1 (Summary — all 4 indexes), Tables 2–5 (individual index detail), Table 6 (Excluded Areas), Explanatory Notes.
+The file contains 8 sheets: Contents, Table 1 (Summary - all 4 indexes), Tables 2–5 (individual index detail), Table 6 (Excluded Areas), Explanatory Notes.
 
 Table 1 columns (11 total):
 - `sa2_code`: 2021 SA2 9-digit code
@@ -206,7 +206,7 @@ Table 1 columns (11 total):
 
 ---
 
-### Dataset 4 — ASGS SA2 2021 Digital Boundary Files (GDA2020)
+### Dataset 4 - ASGS SA2 2021 Digital Boundary Files (GDA2020)
 
 | Field | Value |
 |---|---|
@@ -223,11 +223,11 @@ Table 1 columns (11 total):
 **Actual structure:**
 
 The zip extracts to 5 files:
-- `SA2_2021_AUST_GDA2020.shp` — geometry (70.5 MB)
-- `SA2_2021_AUST_GDA2020.dbf` — attributes (1.5 MB)
-- `SA2_2021_AUST_GDA2020.prj` — projection definition
-- `SA2_2021_AUST_GDA2020.shx` — shape index
-- `SA2_2021_AUST_GDA2020.xml` — metadata
+- `SA2_2021_AUST_GDA2020.shp` - geometry (70.5 MB)
+- `SA2_2021_AUST_GDA2020.dbf` - attributes (1.5 MB)
+- `SA2_2021_AUST_GDA2020.prj` - projection definition
+- `SA2_2021_AUST_GDA2020.shx` - shape index
+- `SA2_2021_AUST_GDA2020.xml` - metadata
 
 Coordinate Reference System: EPSG:7844 (GDA2020 geographic coordinates)
 
@@ -272,7 +272,7 @@ The age range 5–12 is not a standard ABS grouping. The available options and t
 - Recency: June 2025 estimates (most current available)
 - Error bound: Roughly ±5–10% for typical SA2s; larger errors possible in rapidly growing greenfield areas where the age structure within bands may be skewed
 
-### Option B: 2021 Census GCP (G04A single-year columns) — PREFERRED for exact counts
+### Option B: 2021 Census GCP (G04A single-year columns) - PREFERRED for exact counts
 - Age groups available: individual years 0–85+
 - Calculation: `pop_5_12 = sum(Age_yr_5_P ... Age_yr_12_P)`
 - Accuracy: Exact (no approximation needed)
@@ -281,7 +281,7 @@ The age range 5–12 is not a standard ABS grouping. The available options and t
 ### Recommendation for CricketAtlas Analysis
 Use **Option B (Census GCP G04A)** as the primary participation rate denominator for the age 5–12 group, because exactness is more important than recency at the SA2 level for a portfolio analysis.
 
-For tables and maps where recency is emphasised (e.g., comparing 2024–25 participation to current population), use **Option A** with the approximation and document the method clearly. The difference between the two options for Victoria is approximately 25,000 (637,647 exact vs. approximately 662,383 — a difference partly explained by the 2021 vs. 2025 reference period gap, as Victoria's population grew about 4% in that period).
+For tables and maps where recency is emphasised (e.g., comparing 2024–25 participation to current population), use **Option A** with the approximation and document the method clearly. The difference between the two options for Victoria is approximately 25,000 (637,647 exact vs. approximately 662,383 - a difference partly explained by the 2021 vs. 2025 reference period gap, as Victoria's population grew about 4% in that period).
 
 ---
 

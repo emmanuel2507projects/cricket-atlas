@@ -1,5 +1,5 @@
-# Validation Closure Report
-## CricketAtlas Portfolio — Data Quality Issue Resolution
+﻿# Validation Closure Report
+## CricketAtlas Portfolio - Data Quality Issue Resolution
 
 **Workstreams addressed:** WS1 (National Cricket Census), WS2 (AusPlay)  
 **Date:** 2026-12-18  
@@ -13,15 +13,15 @@
 
 Each item uses the project's epistemic labels:
 
-- **[VERIFIED FACT]** — directly supported by a cited source, retrieved and confirmed during this research session
-- **[PARTIALLY VERIFIED]** — confirmed by multiple corroborating sources but primary official URL not directly accessed
-- **[HYPOTHESIS]** — plausible explanation consistent with the data but not confirmed by a primary source
-- **[ASSUMPTION]** — working premise accepted for pipeline design; must be checked before publication
-- **[UNVERIFIED — MANUAL CHECK REQUIRED]** — could not be confirmed by web research; specific follow-up action listed
+- **[VERIFIED FACT]** - directly supported by a cited source, retrieved and confirmed during this research session
+- **[PARTIALLY VERIFIED]** - confirmed by multiple corroborating sources but primary official URL not directly accessed
+- **[HYPOTHESIS]** - plausible explanation consistent with the data but not confirmed by a primary source
+- **[ASSUMPTION]** - working premise accepted for pipeline design; must be checked before publication
+- **[UNVERIFIED - MANUAL CHECK REQUIRED]** - could not be confirmed by web research; specific follow-up action listed
 
 ---
 
-## Part 1: Validation Items — Resolution Status
+## Part 1: Validation Items - Resolution Status
 
 ### ITEM 1: Verify 2023-24 national participation total (661,161) against primary CA sources
 
@@ -52,7 +52,7 @@ The figure of 661,161 total registered participants for 2023-24 is [PARTIALLY VE
 
 **What was NOT found:** A primary cricket.com.au news article URL for the 2023-24 census. Multiple direct searches of cricket.com.au returned articles from earlier census years but not the August 2024 2023-24 census release. The URL is likely of the form cricket.com.au/news/[ID]/[slug] with an August 2024 publication date.
 
-**Status:** [PARTIALLY VERIFIED] — figure confirmed by CA content syndication partner and consistent with CA annual report references. Not yet confirmed from a directly fetched primary cricket.com.au article.
+**Status:** [PARTIALLY VERIFIED] - figure confirmed by CA content syndication partner and consistent with CA annual report references. Not yet confirmed from a directly fetched primary cricket.com.au article.
 
 **Recommended pipeline treatment:** Flag 2023-24 total as `source_type = SECONDARY_SOURCE_CORROBORATED` in the census CSV until the primary cricket.com.au URL is retrieved. The figure itself is reliable for analysis. Add a note: "Confirmed via CricExec CA media release republication (22 Aug 2024) and CA FY24 Annual Report; primary cricket.com.au URL pending."
 
@@ -73,7 +73,7 @@ The figure of 661,161 total registered participants for 2023-24 is [PARTIALLY VE
 The figure of 669,642 total registered participants for 2024-25 is [PARTIALLY VERIFIED]. It is confirmed by:
 
 1. **Tribune India** (ANI wire syndication), dated August 2025: https://www.tribuneindia.com/news/australia/cricket-australia-reports-south-asian-cricket-participation-surpasses-target-two-years-early  
-   Direct fetch confirmed: total registered participation = 669,642; club cricket = 348,221; school competitions = 95,818; South Asian registered = 103,232 (passing 2027 target of 100,000 two years early). This wire was separately confirmed by The Indian Sun, Latestly, South Asia Times, Madhyamam Online, femalecricket.com, and Times of Oman — all reporting the same CA-released figures.
+   Direct fetch confirmed: total registered participation = 669,642; club cricket = 348,221; school competitions = 95,818; South Asian registered = 103,232 (passing 2027 target of 100,000 two years early). This wire was separately confirmed by The Indian Sun, Latestly, South Asia Times, Madhyamam Online, femalecricket.com, and Times of Oman - all reporting the same CA-released figures.
 
 2. **CA FY25 Annual Report** (Issuu): Search results confirm the FY25 annual report (released October 2025) contains the 669,642 figure along with a 6% increase in female participation and 4% rise in juniors. Full URL: https://issuu.com/cricketaustralia.comms/docs/ca_annual_report_fy25_hres
 
@@ -84,13 +84,13 @@ The figure of 669,642 total registered participants for 2024-25 is [PARTIALLY VE
 | Total registered | 669,642 | [PARTIALLY VERIFIED] |
 | Club cricket | 348,221 | [PARTIALLY VERIFIED] |
 | School competitions | 95,818 | [PARTIALLY VERIFIED] |
-| South Asian registered | 103,232 | [PARTIALLY VERIFIED] — 2027 target exceeded 2 years early |
-| Women and girls | % only (+6%) | [PARTIALLY VERIFIED] — no absolute figure found |
-| Cricket Blast | % only (+11% girls) | [PARTIALLY VERIFIED] — no absolute Blast total found |
+| South Asian registered | 103,232 | [PARTIALLY VERIFIED] - 2027 target exceeded 2 years early |
+| Women and girls | % only (+6%) | [PARTIALLY VERIFIED] - no absolute figure found |
+| Cricket Blast | % only (+11% girls) | [PARTIALLY VERIFIED] - no absolute Blast total found |
 
 **What was NOT found:** A primary cricket.com.au news article URL for the 2024-25 census. Multiple searches of cricket.com.au returned no August 2025 census article URL.
 
-**Status:** [PARTIALLY VERIFIED] — the 669,642 figure is consistent across six or more independent outlets all reporting from the same CA announcement. The annual report on Issuu also supports it.
+**Status:** [PARTIALLY VERIFIED] - the 669,642 figure is consistent across six or more independent outlets all reporting from the same CA announcement. The annual report on Issuu also supports it.
 
 **Recommended pipeline treatment:** Flag 2024-25 total as `source_type = SECONDARY_SOURCE_CORROBORATED`. The figure is reliable for analysis. Add note: "Confirmed via ANI wire syndication (August 2025) across multiple outlets and CA FY25 Annual Report; primary cricket.com.au URL pending."
 
@@ -100,13 +100,13 @@ The figure of 669,642 total registered participants for 2024-25 is [PARTIALLY VE
 
 ### ITEM 3: Confirm whether the 2025-26 full national census has been published
 
-**Classification:** Required before publication (but now partially resolved — a figure is available)
+**Classification:** Required before publication (but now partially resolved - a figure is available)
 
 **Previous status (from ws1-census-verification.md):** Full 2025-26 national census not found. April 2026 article covered juniors only. Cricket NSW (April 2026) stated "the full Census results will be released later this year."
 
 **Research conducted:** Web searches for 2025-26 census; fetches of The Indian Sun and Connected to India October 2026 articles about the CA Annual Report.
 
-**Findings — NEW:**
+**Findings - NEW:**
 
 [VERIFIED FACT] The **Cricket Australia 2025-26 Annual Report** was released on **28 October 2026** and reports total registered participation of **670,183** for the 2025-26 season. This is the first confirmed national aggregate for 2025-26 and was not known at the time of the original ws1 research.
 
@@ -119,13 +119,13 @@ Sources (both independently verified by direct fetch):
 | Metric | 2025-26 | Notes |
 |---|---|---|
 | Total registered | 670,183 | [VERIFIED FACT] from Annual Report |
-| Children aged 5-12 | >150,000 | [VERIFIED FACT] — first time exceeded 150,000 |
-| Women and girls | +7% year-on-year | [VERIFIED FACT] — absolute figure not in Annual Report excerpt |
-| Woolworths Cricket Blast | 90,000 (from April 2026 partial article) | [VERIFIED FACT — different source, April 2026] |
-| Junior cricket (12U) | 72,341 (from April 2026 partial article) | [VERIFIED FACT — different source, April 2026] |
-| South Asian (5-12) | 27,858 (from April 2026 partial article) | [VERIFIED FACT — different source, April 2026] |
+| Children aged 5-12 | >150,000 | [VERIFIED FACT] - first time exceeded 150,000 |
+| Women and girls | +7% year-on-year | [VERIFIED FACT] - absolute figure not in Annual Report excerpt |
+| Woolworths Cricket Blast | 90,000 (from April 2026 partial article) | [VERIFIED FACT - different source, April 2026] |
+| Junior cricket (12U) | 72,341 (from April 2026 partial article) | [VERIFIED FACT - different source, April 2026] |
+| South Asian (5-12) | 27,858 (from April 2026 partial article) | [VERIFIED FACT - different source, April 2026] |
 
-**Important note — potential discrepancy:** The web search summary also mentioned a "census" figure of 669,642 for 2025-26, but this appears to be a conflation by the search engine of the 2024-25 total (669,642) with 2025-26 Annual Report figures. The directly fetched articles confirm 670,183 as the 2025-26 Annual Report figure. [HYPOTHESIS: The 670,183 is the Annual Report figure which may differ marginally from a dedicated census release (as in prior years, e.g. 627,693 vs 627,793 discrepancy between census article and annual report).]
+**Important note - potential discrepancy:** The web search summary also mentioned a "census" figure of 669,642 for 2025-26, but this appears to be a conflation by the search engine of the 2024-25 total (669,642) with 2025-26 Annual Report figures. The directly fetched articles confirm 670,183 as the 2025-26 Annual Report figure. [HYPOTHESIS: The 670,183 is the Annual Report figure which may differ marginally from a dedicated census release (as in prior years, e.g. 627,693 vs 627,793 discrepancy between census article and annual report).]
 
 **What is STILL NOT confirmed:** A dedicated 2025-26 Australian Cricket Census news article on cricket.com.au (the equivalent of the annual August census release). The annual report total of 670,183 satisfies the analytical need for a 2025-26 national aggregate, but a dedicated census article may contain additional breakdowns (Blast, junior, women's absolute figures).
 
@@ -139,9 +139,9 @@ Sources (both independently verified by direct fetch):
 
 ### ITEM 4: Confirm women+girls definition change from primary CA sources
 
-**Classification:** Critical blocker — a continuous trend series across this boundary is analytically misleading
+**Classification:** Critical blocker - a continuous trend series across this boundary is analytically misleading
 
-**Previous status:** 2022-23 contemporaneous article reports 50,377 (clubs+Blast). 2023-24 article uses 78,679 as the 2022-23 baseline — a discrepancy of 28,302. No explicit documentation of the definition change found.
+**Previous status:** 2022-23 contemporaneous article reports 50,377 (clubs+Blast). 2023-24 article uses 78,679 as the 2022-23 baseline - a discrepancy of 28,302. No explicit documentation of the definition change found.
 
 **Research conducted:** Direct fetch of cricket.com.au article for 2022-23 census; web search for CA sources on the definition change; fetch of CA Women and Girls Action Plan article.
 
@@ -159,20 +159,20 @@ Sources (both independently verified by direct fetch):
 
 **What was NOT found:** Any primary CA source (cricket.com.au article, annual report, census methodology document) that explicitly documents this definition change with effective dates and scope descriptions. The CA Women and Girls Action Plan article (cricket.com.au/news/3990032, April 2024) does not describe the census definition.
 
-**Status:** UNRESOLVED — the definition discontinuity is [VERIFIED FACT] by the data; the specific scope of each definition remains [HYPOTHESIS]. Cannot build a defensible analytical statement about women+girls trend without resolving this.
+**Status:** UNRESOLVED - the definition discontinuity is [VERIFIED FACT] by the data; the specific scope of each definition remains [HYPOTHESIS]. Cannot build a defensible analytical statement about women+girls trend without resolving this.
 
 **Recommended pipeline treatment:**
 
 1. **Mandatory series split:** Do NOT draw a continuous trend line for women+girls participation across the 2022-23/2023-24 boundary.
 2. Use 50,377 for the 2022-23 figure only in analyses using the "clubs+Blast" narrow definition.
 3. Use 78,679 as the 2022-23 figure only in analyses using the "all registered formats" broad definition (consistent with the 2023-24 baseline of 78,679 → 93,091 → +18%).
-4. Label each series separately: "Women and girls in clubs and Blast (2021-22 to 2022-23)" and "Registered women and girls — all formats (2022-23 onwards, using restated baseline)".
+4. Label each series separately: "Women and girls in clubs and Blast (2021-22 to 2022-23)" and "Registered women and girls - all formats (2022-23 onwards, using restated baseline)".
 5. Add a prominent data note in every output: "The women+girls participation series has a definition discontinuity between 2022-23 and 2023-24. The 2022-23 figure of 50,377 (clubs and Blast only) is not directly comparable to the restated 2022-23 baseline of 78,679 used in subsequent census releases."
 
 **Manual follow-up required:** This item cannot be fully resolved from public news articles. Recommended sources:
-- Cricket Australia Annual Reports on Issuu (FY23 and FY24): https://issuu.com/cricketaustralia.comms — search for the community participation section which may include methodology definitions
+- Cricket Australia Annual Reports on Issuu (FY23 and FY24): https://issuu.com/cricketaustralia.comms - search for the community participation section which may include methodology definitions
 - The cricket.com.au community cricket strategy pages: https://www.cricket.com.au/governing-the-game/ca-strategy/participation-growth
-- CA Multicultural Plan 2022 (mentioned in original research brief) — if available on cricket.com.au
+- CA Multicultural Plan 2022 (mentioned in original research brief) - if available on cricket.com.au
 
 ---
 
@@ -199,15 +199,15 @@ Sources (both independently verified by direct fetch):
 
 [VERIFIED FACT] For children, AusPlay only captures **organised participation outside school hours**. All children's participation data in AusPlay is by definition organised; there is no "informal" children's category in the downloadable tables.
 
-[VERIFIED FACT — from search result] Secondary sources describe organised participation as: "activity run through an organisation or at a venue." The Victorian Parliament's 2025 report on community sport describes AusPlay's "organised" category as activity "run by or at a club/association, commercial organisation, government/council facility, education institution, workplace, or community group" — corresponding exactly to the breakdown in Table 20 of the AusPlay national file.
+[VERIFIED FACT - from search result] Secondary sources describe organised participation as: "activity run through an organisation or at a venue." The Victorian Parliament's 2025 report on community sport describes AusPlay's "organised" category as activity "run by or at a club/association, commercial organisation, government/council facility, education institution, workplace, or community group" - corresponding exactly to the breakdown in Table 20 of the AusPlay national file.
 
-[ASSUMPTION — requires Key Terms PDF confirmation] Based on the Table 3 heading "Organisational nature of activity — overview (adults)" and Table 4 "Organisational nature of activity — detail (adults)" in the AusPlay national file, the operative distinction is: organised = participation where there is an external organising entity; informal = participation arranged by the individual without an organising body (e.g. backyard cricket, informal social games not through a club or venue).
+[ASSUMPTION - requires Key Terms PDF confirmation] Based on the Table 3 heading "Organisational nature of activity - overview (adults)" and Table 4 "Organisational nature of activity - detail (adults)" in the AusPlay national file, the operative distinction is: organised = participation where there is an external organising entity; informal = participation arranged by the individual without an organising body (e.g. backyard cricket, informal social games not through a club or venue).
 
 **Status:** PARTIALLY RESOLVED. The distinction is functional and well-evidenced from the Excel data. The exact formal definition wording from the Key Terms PDF was not retrieved due to a rate limit interruption.
 
 **Recommended pipeline treatment:**
 
-1. Always label the two figures distinctly: "Total cricket participation — AusPlay (all formats, formal + informal, adults 15+)" and "Organised cricket participation — AusPlay (through an organisation or venue, adults 15+)".
+1. Always label the two figures distinctly: "Total cricket participation - AusPlay (all formats, formal + informal, adults 15+)" and "Organised cricket participation - AusPlay (through an organisation or venue, adults 15+)".
 2. Never compare AusPlay total participation (555,760) directly with CA registered count (669,642) without a methodological bridge note. The CA registered count covers all ages (not just 15+) and counts seasonal registrations. The AusPlay total covers adults only and counts at-least-once-in-12-months.
 3. The organised cricket total (352,152 adults) is the more comparable figure to CA registered count, but still differs in age scope and threshold.
 4. For children: note explicitly that AusPlay children's data covers organised outside-school-hours participation only. The AusPlay children's figure (156,821) is not directly comparable to CA's total registered figures, which include school program registrations.
@@ -226,7 +226,7 @@ These items are dataset pipeline design issues, not resolvable by web research. 
 
 **Classification:** Required before publication (affects cross-state comparisons)
 
-**Status:** CONFIRMED as an ongoing design constraint — no additional research needed.
+**Status:** CONFIRMED as an ongoing design constraint - no additional research needed.
 
 [VERIFIED FACT] Different states count Woolworths Cricket Blast differently:
 - South Australia: club delivery only
@@ -244,7 +244,7 @@ These items are dataset pipeline design issues, not resolvable by web research. 
 
 **Classification:** Non-blocking enhancement (affects Victorian comparisons only)
 
-**Status:** CONFIRMED as a definition incompatibility — no additional research needed.
+**Status:** CONFIRMED as a definition incompatibility - no additional research needed.
 
 [VERIFIED FACT] Victoria's self-reported "total participants" figure of 214,509 uses a broader definition than the CA national census "registered participation" count. The VIC figure likely includes volunteers, non-playing members, school participants, and other formats excluded from the census's "formal program, minimum 4 sessions" threshold.
 
@@ -258,17 +258,17 @@ These items are dataset pipeline design issues, not resolvable by web research. 
 
 | Item | Description | Status | Classification |
 |---|---|---|---|
-| 1 | 2023-24 total (661,161) source verification | [PARTIALLY VERIFIED] — CricExec CA republication confirmed; primary cricket.com.au URL not found | Required before publication |
-| 2 | 2024-25 total (669,642) source verification | [PARTIALLY VERIFIED] — ANI wire + CA FY25 Annual Report confirmed; primary cricket.com.au URL not found | Required before publication |
-| 3 | 2025-26 full census published? | [PARTIALLY RESOLVED] — 670,183 confirmed from CA FY26 Annual Report (Oct 2026); dedicated census article not confirmed | Required before publication |
-| 4 | Women+girls definition change 2022-23/2023-24 | [UNRESOLVED] — data discrepancy confirmed as fact; definition scope not confirmed by any primary source | Critical blocker |
-| 5 | AusPlay total vs organised participation definitions | [PARTIALLY RESOLVED] — distinction documented from Excel data; formal Key Terms PDF not fetched | Required before publication |
-| 6 | Blast figures not comparable across states | Confirmed design constraint — no further research needed | Required before publication |
-| 7 | Victoria 214,509 incompatibility | Confirmed definition mismatch — no further research needed | Non-blocking enhancement |
+| 1 | 2023-24 total (661,161) source verification | [PARTIALLY VERIFIED] - CricExec CA republication confirmed; primary cricket.com.au URL not found | Required before publication |
+| 2 | 2024-25 total (669,642) source verification | [PARTIALLY VERIFIED] - ANI wire + CA FY25 Annual Report confirmed; primary cricket.com.au URL not found | Required before publication |
+| 3 | 2025-26 full census published? | [PARTIALLY RESOLVED] - 670,183 confirmed from CA FY26 Annual Report (Oct 2026); dedicated census article not confirmed | Required before publication |
+| 4 | Women+girls definition change 2022-23/2023-24 | [UNRESOLVED] - data discrepancy confirmed as fact; definition scope not confirmed by any primary source | Critical blocker |
+| 5 | AusPlay total vs organised participation definitions | [PARTIALLY RESOLVED] - distinction documented from Excel data; formal Key Terms PDF not fetched | Required before publication |
+| 6 | Blast figures not comparable across states | Confirmed design constraint - no further research needed | Required before publication |
+| 7 | Victoria 214,509 incompatibility | Confirmed definition mismatch - no further research needed | Non-blocking enhancement |
 
 ---
 
-## Part 4: Updated Census Time Series — Confirmed Figures
+## Part 4: Updated Census Time Series - Confirmed Figures
 
 The following national participation totals are confirmed for the analytical pipeline:
 
@@ -280,7 +280,7 @@ The following national participation totals are confirmed for the analytical pip
 | 2022-23 | 627,693 | cricket.com.au/news/3646243 (primary) | HIGH |
 | 2023-24 | 661,161 | CricExec (CA media release republication, 22 Aug 2024); CA FY24 Annual Report | MODERATE-HIGH |
 | 2024-25 | 669,642 | ANI wire (multiple outlets, August 2025); CA FY25 Annual Report | MODERATE-HIGH |
-| 2025-26 | 670,183 | CA FY26 Annual Report (October 2026) [NEW — not in census_timeseries.csv] | MODERATE |
+| 2025-26 | 670,183 | CA FY26 Annual Report (October 2026) [NEW - not in census_timeseries.csv] | MODERATE |
 
 **Action required:** Add 2025-26 row to census_timeseries.csv with:
 - `season = 2025-26`
@@ -294,19 +294,19 @@ The following national participation totals are confirmed for the analytical pip
 
 ---
 
-## Part 5: AusPlay Methodology — Working Definitions for Pipeline
+## Part 5: AusPlay Methodology - Working Definitions for Pipeline
 
 Based on confirmed data from the downloaded AusPlay Excel files (ws2) and secondary source descriptions, the following working definitions apply:
 
 **Total cricket participation (AusPlay):** Any adult (15+) who participated in cricket at least once during the 12-month survey period, regardless of formality. Includes registered club players, social/workplace cricket, informal beach or backyard cricket at any organised venue, and other casual participation. This is the Table 17/Table 1 figure.
 
-**Organised cricket participation (AusPlay):** Adults (15+) who participated in cricket through an organising entity — a club, association, government/council facility, commercial organisation, education institution, workplace, or community group. This is the Table 19/Table 3 figure. For the Jul 2025–Jun 2026 period, 352,152 adults (63.3% of all cricket participants) fell into this category.
+**Organised cricket participation (AusPlay):** Adults (15+) who participated in cricket through an organising entity - a club, association, government/council facility, commercial organisation, education institution, workplace, or community group. This is the Table 19/Table 3 figure. For the Jul 2025–Jun 2026 period, 352,152 adults (63.3% of all cricket participants) fell into this category.
 
 **Children's participation (AusPlay):** Children aged 0–14 who participated in organised activity outside school hours. All children's AusPlay data is organised by definition. The Jul 2025–Jun 2026 figure is 156,821 nationally.
 
 **Key distinction for CricketAtlas:** Neither the AusPlay total (555,760 adults) nor the AusPlay organised (352,152 adults) is directly comparable to the CA registered total (670,183 all ages, 2025-26). The CA census counts paid seasonal registrations across all ages; AusPlay counts self-reported at-least-once-per-year participation for adults only.
 
-[ASSUMPTION — pending Key Terms PDF confirmation] The threshold for counting a participant in AusPlay is participation at least once in the 12-month reference period. This is the standard AusPlay methodology; formal confirmation requires the Key Terms PDF.
+[ASSUMPTION - pending Key Terms PDF confirmation] The threshold for counting a participant in AusPlay is participation at least once in the 12-month reference period. This is the standard AusPlay methodology; formal confirmation requires the Key Terms PDF.
 
 ---
 
@@ -321,7 +321,7 @@ The following are specific manual checks required before the CricketAtlas websit
 This is the only item that could cause an actively misleading visualisation if not resolved. Without knowing whether 50,377 or 78,679 is the "correct" 2022-23 women+girls figure for a given analysis, any trend line drawn across this boundary is analytically indefensible.
 
 Recommended actions (in order of effort):
-1. Load the CA FY23 Annual Report at https://issuu.com/cricketaustralia.comms — search for the community cricket section. The annual report typically contains a methodology box or footnote explaining what "women and girls" participation includes. Check whether the FY23 report's figure matches 50,377 or 78,679 for the 2022-23 season.
+1. Load the CA FY23 Annual Report at https://issuu.com/cricketaustralia.comms - search for the community cricket section. The annual report typically contains a methodology box or footnote explaining what "women and girls" participation includes. Check whether the FY23 report's figure matches 50,377 or 78,679 for the 2022-23 season.
 2. Load the CA FY24 Annual Report at https://issuu.com/cricketaustralia.comms (FY24 version) for the same purpose.
 3. If Issuu doesn't yield results, search cricket.com.au for "women and girls participation methodology" or "female participation definition cricket census".
 
@@ -329,7 +329,7 @@ Recommended actions (in order of effort):
 
 **B. Find or rule out primary cricket.com.au articles for 2023-24 and 2024-25 censuses (Items 1 and 2)**
 
-These are not critical blockers — the figures are confirmed — but upgrading from "secondary source corroborated" to "primary source verified" is required for a portfolio that claims to demonstrate data integrity.
+These are not critical blockers - the figures are confirmed - but upgrading from "secondary source corroborated" to "primary source verified" is required for a portfolio that claims to demonstrate data integrity.
 
 For 2023-24:
 - Navigate to https://www.cricket.com.au/news and search "census" filtered to August 2024
@@ -369,7 +369,7 @@ QLD, SA, WA, TAS, NT, ACT state tables were not downloaded during WS2. Required 
 
 ---
 
-## Appendix: Source Register — New Citations From This Research Session
+## Appendix: Source Register - New Citations From This Research Session
 
 | Item | Source | URL | Date | Verification method |
 |---|---|---|---|---|

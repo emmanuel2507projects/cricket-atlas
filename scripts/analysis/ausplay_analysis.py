@@ -1,5 +1,5 @@
 ﻿"""
-AusPlay Participation Analysis â€” CricketAtlas Phase 3 Workstream 2
+AusPlay Participation Analysis  -  CricketAtlas Phase 3 Workstream 2
 ===================================================================
 Exploratory analysis of validated AusPlay datasets (9 Excel files,
 pre-processed into ausplay.parquet by pipeline step 02_ausplay.py).
@@ -33,7 +33,7 @@ def main():
     con.execute(f"CREATE VIEW ausplay AS SELECT * FROM read_parquet('{PARQUET}')")
 
     print("=" * 70)
-    print("AusPlay Cricket Participation â€” CricketAtlas Phase 3 Analysis")
+    print("AusPlay Cricket Participation  -  CricketAtlas Phase 3 Analysis")
     print("=" * 70)
 
     # ----------------------------------------------------------------
@@ -54,10 +54,10 @@ def main():
         print(f"    - {r[0]}")
 
     # ----------------------------------------------------------------
-    # 2. NATIONAL ADULT PARTICIPATION â€” POST-2023 ONLINE
+    # 2. NATIONAL ADULT PARTICIPATION  -  POST-2023 ONLINE
     # ----------------------------------------------------------------
     print("\n--- 2. NATIONAL ADULT PARTICIPATION: POST-2023 ONLINE PANEL ---")
-    print("  [VERIFIED FACT â€” from AusPlay national Excel files, online panel era]")
+    print("  [VERIFIED FACT  -  from AusPlay national Excel files, online panel era]")
 
     post = con.execute("""
         SELECT period_label, demographic_label, metric_type, value
@@ -100,14 +100,14 @@ def main():
                 print(f"    Female share of adult participants: {pct(f, t):.1f}%")
                 print(f"    Male:Female ratio: {m/f:.1f}:1")
 
-    print("\n  *** METHODOLOGY BREAK â€” Jul 2023 ***")
+    print("\n  *** METHODOLOGY BREAK  -  Jul 2023 ***")
     print("  Pre-2023 CATI and post-2023 online panel estimates CANNOT be compared.")
 
     # ----------------------------------------------------------------
-    # 3. NATIONAL ADULT PARTICIPATION â€” PRE-2023 CATI (separate section)
+    # 3. NATIONAL ADULT PARTICIPATION  -  PRE-2023 CATI (separate section)
     # ----------------------------------------------------------------
     print("\n--- 3. NATIONAL ADULT PARTICIPATION: PRE-2023 TELEPHONE CATI ---")
-    print("  [VERIFIED FACT â€” from AusPlay national Excel file, CATI era]")
+    print("  [VERIFIED FACT  -  from AusPlay national Excel file, CATI era]")
     print("  Reference period: Jul 2022-Jun 2023 ONLY")
 
     cati = con.execute("""
@@ -187,7 +187,7 @@ def main():
     # 5. AGE BREAKDOWN (post-2023 adults)
     # ----------------------------------------------------------------
     print("\n--- 5. ADULT AGE BREAKDOWN (post-2023 online panel) ---")
-    print("  [PROXY MEASURE: cross-sectional snapshot â€” cannot infer longitudinal retention]")
+    print("  [PROXY MEASURE: cross-sectional snapshot  -  cannot infer longitudinal retention]")
     age_rows = con.execute("""
         SELECT period_label, demographic_label, value
         FROM ausplay
@@ -218,7 +218,7 @@ def main():
     # 6. CHILDREN PARTICIPATION
     # ----------------------------------------------------------------
     print("\n--- 6. CHILDREN PARTICIPATION ---")
-    print("  [VERIFIED FACT â€” AusPlay 'children' = 0-14 years, any participation in past year]")
+    print("  [VERIFIED FACT  -  AusPlay 'children' = 0-14 years, any participation in past year]")
     print("  Post-2023 online: total children including unorganised school activities.")
     print("  Pre-2023 CATI: 'organised' participation only.")
     print("  These series are NOT comparable. Historical context provided from pre-2023.")
@@ -250,7 +250,7 @@ def main():
                 if key in d:
                     print(f"    {key}: {d[key]:,.0f}")
 
-    print("\n  Pre-2023 CATI (Jul 2022-Jun 2023 â€” ORGANISED children only, different methodology):")
+    print("\n  Pre-2023 CATI (Jul 2022-Jun 2023  -  ORGANISED children only, different methodology):")
     child_cati = con.execute("""
         SELECT demographic_label, value
         FROM ausplay
@@ -264,7 +264,7 @@ def main():
     for r in child_cati:
         print(f"    {r[0]}: {r[1]:,.0f}")
 
-    print("\n  Historical organised children (pre-2023 CATI trend â€” same methodology):")
+    print("\n  Historical organised children (pre-2023 CATI trend  -  same methodology):")
     hist = con.execute("""
         SELECT demographic_label, value
         FROM ausplay
@@ -400,7 +400,7 @@ def main():
     # 9. VOLUNTEERS
     # ----------------------------------------------------------------
     print("\n--- 9. VOLUNTEER AND NON-PLAYING ROLES ---")
-    print("  [VERIFIED FACT â€” from AusPlay volunteers table, national]")
+    print("  [VERIFIED FACT  -  from AusPlay volunteers table, national]")
     vol_data = con.execute("""
         SELECT period_label, methodology_era, demographic_label, value
         FROM ausplay
@@ -449,7 +449,7 @@ def main():
   - Female adult share: ~15.0% (Jul 2025) vs ~15.5% (Jul 2023-24)
   - Male:Female adult ratio: ~5.6:1
   - Children participants: 156,821 (Jul 2025-Jun 2026)
-  - Female children share: 18.6% (Jul 2025) vs 17.3% (Jul 2023-24) â€” small improvement
+  - Female children share: 18.6% (Jul 2025) vs 17.3% (Jul 2023-24)  -  small improvement
   - VIC adult rate (2.57%) above national average (2.43%)
   - Total volunteers: ~186,613 (consistent across two online periods)
 

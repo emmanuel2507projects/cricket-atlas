@@ -1,4 +1,4 @@
-# CricketAtlas
+﻿# CricketAtlas
 
 **Understanding Australian community cricket through data.**
 
@@ -7,7 +7,7 @@
 
 ---
 
-<img src="public/images/homepage-hero.webp" alt="CricketAtlas — community cricket at golden hour" width="100%">
+<img src="public/images/homepage-hero.webp" alt="CricketAtlas: community cricket at golden hour" width="100%">
 
 ---
 
@@ -25,22 +25,15 @@ This is an independent research project. CricketAtlas is not affiliated with Cri
 
 The flagship module. Each of Victoria's 516 eligible Statistical Areas Level 2 (SA2) receives a composite opportunity score derived from three publicly available indicators:
 
-- **Youth population density** — proportion of residents aged approximately 5-17, from the 2021 ABS Census
-- **Facility gap** — inverse of the canonical cricket facility count per 1,000 youth residents, after entity resolution across two infrastructure datasets
-- **Socioeconomic accessibility** — SEIFA Index of Relative Socioeconomic Disadvantage (IRSD), 2021
+- **Youth population density:** proportion of residents aged approximately 5-17, from the 2021 ABS Census
+- **Facility gap:** inverse of the canonical cricket facility count per 1,000 youth residents, after entity resolution across two infrastructure datasets
+- **Socioeconomic accessibility:** SEIFA Index of Relative Socioeconomic Disadvantage (IRSD), 2021
 
 Weights: 40% youth density, 40% facility gap, 20% IRSD. All scores are provisional and labelled as such.
 
-<!-- Screenshots: replace the lines below with actual captures before the public push.
-     See docs/screenshots/README.md for guidance. -->
+**Opportunity Atlas: map view and detail panel**
 
-**Opportunity Atlas — map view**
-
-> *[Add screenshot: docs/screenshots/atlas-overview.png]*
-
-**SA2 detail panel — score breakdown**
-
-> *[Add screenshot: docs/screenshots/atlas-detail.png]*
+![Victorian Opportunity Atlas showing 516 SA2 communities scored for cricket growth potential](docs/screenshots/atlas.webp)
 
 ### Scoring validation
 
@@ -48,7 +41,7 @@ The score is tested against eight weight configurations, three normalisation met
 
 - Rank correlation between baseline and all eight tested weight alternatives: typically > 0.80
 - Rank correlation between IEO-based and IRSD-based models: 0.969
-- 83 SA2s consistently appear in the top 20% across 75% or more of tested weight configurations — these are the most robust high-priority communities regardless of methodological choice
+- 83 SA2s consistently appear in the top 20% across 75% or more of tested weight configurations; these are the most robust high-priority communities regardless of methodological choice
 - 8 SA2s flag simultaneously high on all three independent indicators (youth density, facility gap, low IRSD)
 
 Full methodology and sensitivity results: [`docs/methodology/opportunity-scoring.md`](docs/methodology/opportunity-scoring.md)
@@ -63,7 +56,7 @@ Seven seasons of registered Cricket Australia participation data, from 2019-20 t
 
 | Season | Registered participants | Source quality | YoY change |
 |---|---|---|---|
-| 2019-20 | 709,957 | Primary | — |
+| 2019-20 | 709,957 | Primary | n/a |
 | 2020-21 | 539,424 | Primary | -24.0% (COVID) |
 | 2021-22 | 598,931 | Primary | +11.0% |
 | 2022-23 | 627,693 | Primary | +4.8% |
@@ -71,13 +64,13 @@ Seven seasons of registered Cricket Australia participation data, from 2019-20 t
 | 2024-25 | 669,642 | Secondary `[ASSUMPTION]` | +1.3% |
 | 2025-26 | 670,183 | CA annual report `[ASSUMPTION]` | +0.1% |
 
-> *[Add screenshot: docs/screenshots/participation-chart.png]*
+![National Participation Monitor showing six seasons of registered participation](docs/screenshots/participation.webp)
 
 **Key findings:**
 
 - Participation has not recovered to its 2019-20 peak of 709,957. The 2025-26 figure of approximately 670,183 sits 5.6% below that level, six seasons later. `[VERIFIED FACT for primary seasons; ASSUMPTION for 2023-24 onwards]`
-- Post-COVID recovery CAGR (2021-22 to 2025-26): +2.85% per year. `[DERIVED — includes secondary sources]`
-- Growth decelerated to near-zero (+0.1%) in 2025-26. `[ASSUMPTION — primary URL unconfirmed]`
+- Post-COVID recovery CAGR (2021-22 to 2025-26): +2.85% per year. `[DERIVED: includes secondary sources]`
+- Growth decelerated to near-zero (+0.1%) in 2025-26. `[ASSUMPTION: primary URL unconfirmed]`
 - Cricket Blast grew from approximately 59,350 (2019-20) to 90,000 (2025-26), a 52% increase. `[VERIFIED FACT for 2019-20; ASSUMPTION for 2025-26]`
 - Junior Club Cricket moved in the opposite direction: 114,400 (2021-22) to 104,913 (2023-24). `[VERIFIED FACT (2021-22); ASSUMPTION (2023-24)]`
 
@@ -133,7 +126,7 @@ For a detailed description of each pipeline step and data model: [`docs/methodol
 |---|---|---|---|
 | 1 | **National Participation Monitor** | Seven seasons of registered participation, COVID recovery, demographic breakdown, 2027 target progress | Live |
 | 2 | **Cricket Participation Explorer** | AusPlay survey analysis with the July 2023 methodology break explicitly marked | Live |
-| 3 | **Victorian Opportunity Atlas** | Composite opportunity score across 516 Victorian SA2 communities | Live — flagship |
+| 3 | **Victorian Opportunity Atlas** | Composite opportunity score across 516 Victorian SA2 communities | Live (flagship) |
 | 4 | **Behind the Data** | Sources, definitions, scoring methodology, analytical limitations | Live |
 | 5 | **Data Quality Observatory** | Pipeline validation outputs | Planned |
 | 6 | **Participation Strategy Lab** | Growth scenario modelling | Planned |
@@ -201,7 +194,7 @@ npm test
 pytest tests/pipeline/ -v
 ```
 
-Pipeline tests that read parquet staging files skip automatically when those files are absent (staging files are excluded from this repository). Tests that run against committed files — the DuckDB database, exported JSON, and processed GeoJSON — run unconditionally.
+Pipeline tests that read parquet staging files skip automatically when those files are absent (staging files are excluded from this repository). Tests that run against committed files (the DuckDB database, exported JSON, and processed GeoJSON) run unconditionally.
 
 ---
 
@@ -218,8 +211,8 @@ cricket-atlas/
 │   │   ├── infrastructure/     OSM and DataVic infrastructure cross-comparison
 │   │   └── state_reports/      Participation summary CSV; PDFs via README
 │   └── processed/
-│       ├── analytical/         cricket_atlas.duckdb — 7 tables
-│       ├── boundaries/         sa2_vic_4326.geojson — 516 Victorian SA2s, WGS 84
+│       ├── analytical/         cricket_atlas.duckdb (7 tables)
+│       ├── boundaries/         sa2_vic_4326.geojson (516 Victorian SA2s, WGS 84)
 │       ├── exports/            JSON data files served to the frontend
 │       └── powerbi_exports/    Relational CSVs for Power BI
 ├── docs/
@@ -256,7 +249,7 @@ cricket-atlas/
 - The AusPlay methodology changed in July 2023. Pre- and post-2023 series are not directly comparable. CricketAtlas marks this boundary explicitly.
 - Cricket Australia's women+girls participation definition changed between 2022-23 and 2023-24. The trend is split at this boundary.
 - Geographic analysis maps physical cricket infrastructure. It does not confirm active clubs, running programmes, or access by transport.
-- No individual-level retention, acquisition or conversion rates are calculated — only aggregate trend analysis.
+- No individual-level retention, acquisition or conversion rates are calculated; only aggregate trend analysis.
 - The opportunity score is composite and provisional. It identifies communities where multiple indicators align; it does not determine which specific intervention is appropriate.
 
 ---

@@ -1,6 +1,6 @@
-﻿# Workstream 3 â€” Club and Program Location Data: Verification Report
+﻿# Workstream 3  -  Club and Program Location Data: Verification Report
 
-**Project:** Cricket Atlas portfolio â€” Community Cricket Data & Insights Analyst (Cricket Australia)  
+**Project:** Cricket Atlas portfolio  -  Community Cricket Data & Insights Analyst (Cricket Australia)  
 **Date compiled:** 2026-12-18  
 **Analyst:** Emmanuel  
 **Status:** Research complete
@@ -65,7 +65,7 @@ robots.txt permits crawling of all paths. However, robots.txt permissiveness doe
 
 ---
 
-### 2. Cricket Australia â€” cricket.com.au
+### 2. Cricket Australia  -  cricket.com.au
 
 **URL:** https://www.cricket.com.au  
 **robots.txt:** `User-agent: * / Disallow:` (all paths crawlable)
@@ -89,7 +89,7 @@ Investigation covered all eight state/territory associations. Summary:
 | Queensland Cricket | qldcricket.com.au | None found | play.cricket.com.au |
 | SACA (SA) | saca.com.au | None found (club support resources only) | play.cricket.com.au |
 | WA Cricket | wacricket.com.au | None found (links to play.cricket.com.au) | play.cricket.com.au |
-| NT Cricket | ntcricket.com.au | Partial â€” club names by region, with links to Facebook/club websites. No addresses. | play.cricket.com.au program finder |
+| NT Cricket | ntcricket.com.au | Partial  -  club names by region, with links to Facebook/club websites. No addresses. | play.cricket.com.au program finder |
 | Cricket ACT | cricketact.com.au | None found | play.cricket.com.au |
 | Cricket Tasmania | crickettas.com.au | None found | play.cricket.com.au |
 
@@ -102,7 +102,7 @@ Investigation covered all eight state/territory associations. Summary:
 ### 4. OpenStreetMap (Overpass API)
 
 **Licence:** Open Data Commons Open Database Licence (ODbL v1.0)  
-**Attribution required:** "Â© OpenStreetMap contributors" â€” see https://www.openstreetmap.org/copyright  
+**Attribution required:** "Â© OpenStreetMap contributors"  -  see https://www.openstreetmap.org/copyright  
 **Share-alike:** Derivative databases must also be released under ODbL.
 
 **Query used:**
@@ -208,7 +208,7 @@ out center;
 | Dataset | Publisher | Licence | Coverage |
 |---|---|---|---|
 | Surf Coast Shire Cricket Ovals | Surf Coast Shire Council (VIC) | CC BY 3.0 AU | Local |
-| Cricket Ovals â€” City of Greater Geelong | City of Greater Geelong (VIC) | CC BY 3.0 AU | Local |
+| Cricket Ovals  -  City of Greater Geelong | City of Greater Geelong (VIC) | CC BY 3.0 AU | Local |
 | Melton Cricket Wickets | Melton City Council (VIC) | CC BY 2.5 AU | Local |
 | Park Land Sporting Facilities (inc. cricket) | City of Adelaide | CC BY 3.0 AU | Local |
 | Joondalup Facilities / Assets (inc. cricket pitches) | City of Joondalup (WA) | Not specified | Local |
@@ -221,7 +221,7 @@ out center;
 |---|---|---|---|
 | Sport and Recreational Facilities list | Dept. of Jobs, Skills, Industry and Regions (VIC) | CC BY 3.0 AU | Victoria-wide; downloaded |
 | Victoria Sport and Recreation Facility Locations 2015-2016 | Dept. of Health and Human Services (VIC) | CC BY 4.0 | Victoria; hosted via AURIN |
-| Tasmania Sport & Recreation Facility Locations â€” 2015 | Dept. of Primary Industries, Parks, Water and Env (TAS) | CC BY 3.0 AU | Tasmania |
+| Tasmania Sport & Recreation Facility Locations  -  2015 | Dept. of Primary Industries, Parks, Water and Env (TAS) | CC BY 3.0 AU | Tasmania |
 | Brisbane Sport and Recreation Facility Locations (Point) 2015 | Brisbane City Council | CC BY 4.0 | Brisbane only |
 | Sport and Recreational Facilities list (Victoria) | City of Casey (VIC) | Other (Open) | LGA level |
 
@@ -260,7 +260,7 @@ This dataset is the most significant state-level open dataset found and was down
 **Columns (31):**
 `Facility ID`, `LGA Name`, `Facility Name`, `Facility_AutoNumber`, `Street #`, `Street Name`, `Street Type`, `Suburb/Town`, `Pcode`, `Melway Ref`, `VicRoads Ref`, `Latitude`, `Longitude`, `Facility Ownership`, `Facility Purpose`, `Facility Category`, `CFA Safer Place?`, `Access_`, `FaciltySportPlayedID`, `Facility ID` (duplicate), `Sports Played`, `Number of Field/Courts`, `Field/Surface Type`, `Age of Facility`, `Condition of Facility`, `Facility Upgrade Age`, `Changerooms`, `Facility Features`, `Spectator numbers for seating/shelter`, `FullAddress`, `MelwaysVicRoadsRef`
 
-**Cricket subset â€” field completeness:**
+**Cricket subset  -  field completeness:**
 - Latitude: 99.7% populated (1,619/1,624; 5 missing)
 - Suburb/Town: 100% (all rows)
 - Postcode: 97.8% (1,588/1,624; 36 missing)
@@ -303,7 +303,7 @@ This dataset is the most significant state-level open dataset found and was down
 - Joining to ABS SEIFA to assess whether lower-socioeconomic areas have fewer turf pitches
 
 **Limitations:**
-- Victoria only â€” no equivalent open dataset found for other states
+- Victoria only  -  no equivalent open dataset found for other states
 - Reference date uncertain; dataset appears to be from circa 2016-2020 (original DJSIR collection)
 - Facility Ownership column is sparsely populated; cannot reliably distinguish public from private facilities
 - Does not indicate current club registration or program offerings (e.g., Cricket Blast availability)
@@ -330,7 +330,7 @@ This dataset is the most significant state-level open dataset found and was down
 **Gaps that limit national analysis:**
 1. No equivalent open state-level facility dataset found for NSW, QLD, SA, WA, TAS, ACT, or NT.
 2. No dataset identifies which facilities host active Cricket Australia programs (Woolworths Cricket Blast, junior club cricket, etc.). This is held by CA in PlayHQ but is not publicly exportable.
-3. Travel-time accessibility (road network distance) would require additional routing data (OpenStreetMap road network via OSRM, or Google Maps API â€” the latter is not free at scale).
+3. Travel-time accessibility (road network distance) would require additional routing data (OpenStreetMap road network via OSRM, or Google Maps API  -  the latter is not free at scale).
 
 **Recommended approach:**
 - Use OSM as the national facility layer (with acknowledgement of completeness limitations).

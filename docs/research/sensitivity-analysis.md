@@ -1,5 +1,5 @@
-# Sensitivity Analysis
-## CricketAtlas — Phase 3 Research
+﻿# Sensitivity Analysis
+## CricketAtlas - Phase 3 Research
 
 **Date:** 2026-12-18
 **Subject:** Opportunity score sensitivity to weight and normalisation choices

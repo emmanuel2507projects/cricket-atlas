@@ -1,11 +1,11 @@
-# Content and Data Licensing
+﻿# Content and Data Licensing
 
 ## Original analytical content
 
 The original analytical documents in `docs/` and research outputs in `docs/research/` are
 licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-    CricketAtlas — original analytical content
+    CricketAtlas: original analytical content
     Copyright (c) 2026 Emmanuel Martin
     CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
@@ -69,7 +69,7 @@ Processed data files derived solely from ABS and AusPlay sources:
 | OpenStreetMap cricket facilities | ODbL 1.0 | OpenStreetMap contributors |
 | DataVic Sport Facilities Victoria | CC BY 4.0 | Victorian Government (data.vic.gov.au) |
 | Cricket Australia annual census figures | Public report (aggregate figures) | Cricket Australia |
-| State cricket association reports | Copyright — reference only, not redistributed | Respective state associations |
+| State cricket association reports | Copyright (reference only, not redistributed) | Respective state associations |
 
 ---
 

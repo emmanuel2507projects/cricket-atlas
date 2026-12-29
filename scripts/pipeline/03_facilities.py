@@ -1,5 +1,5 @@
-"""
-Pipeline Script 03: Cricket Facilities — DataVic + OSM Victoria
+﻿"""
+Pipeline Script 03: Cricket Facilities - DataVic + OSM Victoria
 ================================================================
 Inputs:
   data/raw/infrastructure/datavic_cricket_records.csv  (1,624 rows, already filtered to cricket)
@@ -98,7 +98,7 @@ for elem in elements:
     eid = elem.get("id")
     tags = elem.get("tags", {})
 
-    # Sport filter: sport=cricket OR (leisure=pitch — potential cricket pitch)
+    # Sport filter: sport=cricket OR (leisure=pitch - potential cricket pitch)
     is_cricket = tags.get("sport") == "cricket"
     is_pitch = tags.get("leisure") == "pitch"
     if not (is_cricket or is_pitch):

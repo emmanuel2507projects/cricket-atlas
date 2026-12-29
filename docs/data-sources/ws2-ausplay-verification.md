@@ -1,10 +1,10 @@
-﻿# Workstream 2 â€” AusPlay Data Verification
+﻿# Workstream 2  -  AusPlay Data Verification
 
 **Project:** CricketAtlas  
 **Role target:** Community Cricket Data & Insights Analyst, Cricket Australia  
 **Date:** 18 December 2026  
 **Researcher:** Data verification agent (automated inspection)  
-**Status:** Completed â€” all files downloaded and inspected
+**Status:** Completed  -  all files downloaded and inspected
 
 ---
 
@@ -94,18 +94,18 @@ Nine Excel data files were successfully downloaded from the Australian Sports Co
 | 29 | Body part injured (adults) |
 | 30 | Demographics of non-participants (adults) |
 | 31 | Demographics of non-participants (children) |
-| 32 | Demographics of participants (adults) â€” YoY |
-| 33 | Demographics of organised participants outside of school hours (children) â€” YoY |
-| 34 | Frequency of participation by state/territory (adults) â€” YoY |
-| 35 | Frequency of participation by state/territory (children) â€” YoY |
-| 36 | Participation by activity (adults) â€” YoY |
-| 37 | Organised participation by activity (children) â€” YoY |
+| 32 | Demographics of participants (adults)  -  YoY |
+| 33 | Demographics of organised participants outside of school hours (children)  -  YoY |
+| 34 | Frequency of participation by state/territory (adults)  -  YoY |
+| 35 | Frequency of participation by state/territory (children)  -  YoY |
+| 36 | Participation by activity (adults)  -  YoY |
+| 37 | Organised participation by activity (children)  -  YoY |
 | 38 | Margins of error |
 | 39 | Key terms and definitions |
 
 **Cricket-relevant sheets in this file:**
 
-**Table 17 â€” Participation by activity (adults)**  
+**Table 17  -  Participation by activity (adults)**  
 Column structure (row 14): Activity name | Total rate | [blank] | Males rate | Females rate | [blank] | Age 15â€“17 | 18â€“24 | 25â€“34 | 35â€“44 | 45â€“54 | 55â€“64 | 65+  
 Row 15 clarifies: values are "Participation rate" (proportions, e.g. 0.0243 = 2.43%)  
 Row 184 (second data block): same columns, values are "Estimated number of participants" (absolute counts)
@@ -134,7 +134,7 @@ Cricket row 184 (estimated participant counts, Jul 2025â€“Jun 2026):
 - 55â€“64: 32,595
 - 65+: 14,088
 
-**Table 18 â€” Participation by activity (children)**  
+**Table 18  -  Participation by activity (children)**  
 Column structure: Activity name | Total rate | [blank] | Males rate | Females rate | [blank] | Age 0â€“4 | 5â€“8 | 9â€“11 | 12â€“14  
 Note: children's tables cover organised participation outside school hours; 15â€“17 appears in the last column position in some sheets.
 
@@ -156,7 +156,7 @@ Cricket row 184 (estimated counts):
 - 12â€“14: 53,644
 - 15â€“17: 53,447
 
-**Table 19 â€” Organised participation by activity (adults)**
+**Table 19  -  Organised participation by activity (adults)**
 
 Cricket row 41 (rates):
 - Total: 0.01542153 (1.54%)
@@ -174,7 +174,7 @@ Cricket row 184 (counts): Total 352,152 | Males 306,566 | Females 45,586
 
 Interpretation: 352,152 of 555,760 adult cricketers (63.3%) participate in organised cricket. The remaining 36.7% participate informally only.
 
-**Table 20 â€” Type of organising entity by activity (adults)**  
+**Table 20  -  Type of organising entity by activity (adults)**  
 Column structure: Activity name | Total | Government/council | Commercial | Club/association | Education institution | Workplace | Community group
 
 Cricket row 41 (rates): 0.01542153 | 0.01017779 | 0.00217576 | 0.00148682 | 0.00079623 | 0.00140980 | 0.00243871
@@ -182,22 +182,22 @@ Cricket row 184 (counts): 352,152 | 232,411 | 49,684 | 33,952 | 18,182 | 32,193 
 
 Interpretation: Of organised adult cricketers, 66% participate through government/council facilities, 14% through commercial organisations, 10% through clubs/associations, and 10% through other entity types.
 
-**Table 21 â€” Type of organising entity by activity (children)**
+**Table 21  -  Type of organising entity by activity (children)**
 
 Cricket row 41 (rates): 0.03247380 | 0.01894442 | 0.00474056 | 0.00182017 | 0.00158589 | 0.00247323 | 0.00557203
 Cricket row 184 (counts): 156,821 | 91,486 | 22,893 | 8,790 | 7,659 | 11,944 | 26,908
 
-**Table 26 â€” Volunteers in non-playing roles by activity â€” top 10 activities (adults)**
+**Table 26  -  Volunteers in non-playing roles by activity  -  top 10 activities (adults)**
 
 Cricket row 20 (rates): 0.00817221 (0.82%)
 Cricket row 31 (counts): 186,613 total volunteers | 138,382 males | 48,231 females
 
-**Table 27 â€” Volunteers by role and top 5 activities (adults)**
+**Table 27  -  Volunteers by role and top 5 activities (adults)**
 
 Cricket row 19 (rates): 0.00207137 (administrative) | 0.00333426 (coaching) | 0.00175637 (officiating) | 0.00155743 (other)
 Cricket row 25 (counts): 47,300 (administrative) | 76,138 (coaching/instructing) | 40,107 (officiating/refereeing) | 35,564 (other)
 
-**Table 36 â€” Participation by activity (adults) â€” Year-on-year comparison**
+**Table 36  -  Participation by activity (adults)  -  Year-on-year comparison**
 
 Cricket row 41 (participation rates across periods):
 - 2023/24 FY: 0.024738441 (2.47%)
@@ -231,8 +231,8 @@ This file is a compact version containing only sport-by-activity tables, extract
 | 3 | Organised participation by activity (adults) |
 | 4 | Type of organising entity by activity (adults) |
 | 5 | Type of organising entity by activity (children) |
-| 6 | Participation by activity (adults) â€” Year-on-year |
-| 7 | Organised participation by activity (children) â€” Year-on-year |
+| 6 | Participation by activity (adults)  -  Year-on-year |
+| 7 | Organised participation by activity (children)  -  Year-on-year |
 | 8 | Margins of error |
 | 9 | Key terms and definitions |
 
@@ -240,9 +240,9 @@ This file is a compact version containing only sport-by-activity tables, extract
 
 **Row count in Table 1:** 305 rows total (8 header rows + 143 activity rate rows + separator + 143 activity count rows + separator + key terms).
 
-**Table 8 â€” Margins of error (Table 8):**
+**Table 8  -  Margins of error (Table 8):**
 
-Provides relative MoE (%) and absolute MoE (number) for a range of estimate sizes, by state and national. This is a lookup table â€” users find the row matching their estimate size to determine confidence interval.
+Provides relative MoE (%) and absolute MoE (number) for a range of estimate sizes, by state and national. This is a lookup table  -  users find the row matching their estimate size to determine confidence interval.
 
 For cricket at ~555,760 nationally, relevant entries:
 
@@ -273,19 +273,19 @@ State files have the same structure as the national file but lack some tables (Y
 
 **Cricket data extracted:**
 
-Table 16 â€” Participation by activity (adults, VIC):
+Table 16  -  Participation by activity (adults, VIC):
 - Total: 2.57% = 150,311 participants
 - Males: 4.29% = 123,604
 - Females: 0.88% = 26,069
 - Age groups: 15â€“17 (8.41% = 21,190), 18â€“24 (4.33% = 29,776), 25â€“34 (4.08% = 43,208), 35â€“44 (2.65% = 27,267), 45â€“54 (2.06% = 17,938), 55â€“64 (0.87% = 6,707), 65+ (0.36% = 4,226)
 
-Table 17 â€” Participation by activity (children, VIC):
+Table 17  -  Participation by activity (children, VIC):
 - Total: 3.82% = 47,042 (Males 5.92% = 37,055; Females 1.65% = 9,987)
 
-Table 18 â€” Organised participation by activity (adults, VIC):
+Table 18  -  Organised participation by activity (adults, VIC):
 - Total: 1.69% = 99,190 (Males 2.92% = 84,105; Females 0.51% = 15,085)
 
-Table 23 â€” Volunteers in non-playing roles by activity â€” top 10 (VIC):
+Table 23  -  Volunteers in non-playing roles by activity  -  top 10 (VIC):
 - Total: 1.04% = 60,708 (Males 1.31% = 37,717; Females 0.78% = 22,990)
 
 ---
@@ -299,19 +299,19 @@ Table 23 â€” Volunteers in non-playing roles by activity â€” top 10 (V
 
 **Cricket data extracted:**
 
-Table 16 â€” Participation by activity (adults, NSW):
+Table 16  -  Participation by activity (adults, NSW):
 - Total: 2.59% = 183,866 participants
 - Males: 4.45% = 157,855
 - Females: 0.74% = 26,011
 - Age groups: 15â€“17 (9.43% = 30,924), 18â€“24 (5.21% = 39,023), 25â€“34 (3.22% = 41,033), 35â€“44 (2.81% = 33,400), 45â€“54 (2.43% = 25,456), 55â€“64 (1.09% = 10,104), 65+ (0.25% = 3,926)
 
-Table 17 â€” Participation by activity (children, NSW):
+Table 17  -  Participation by activity (children, NSW):
 - Total: 3.42% = 51,289 (Males 5.64% = 43,799; Females 1.04% = 7,490)
 
-Table 18 â€” Organised participation by activity (adults, NSW):
+Table 18  -  Organised participation by activity (adults, NSW):
 - Total: 1.50% = 106,933 (Males 2.63% = 93,454; Females 0.38% = 13,479)
 
-Table 23 â€” Volunteers in non-playing roles by activity â€” top 10 (NSW):
+Table 23  -  Volunteers in non-playing roles by activity  -  top 10 (NSW):
 - Total: 0.66% = 46,829 (Males 1.06% = 37,750; Females 0.26% = 9,079)
 
 ---
@@ -320,20 +320,20 @@ Table 23 â€” Volunteers in non-playing roles by activity â€” top 10 (N
 
 **Survey period:** July 2023 to June 2024  
 **Released:** (from main results page)  
-**Methodology:** Online panel (Dynata) â€” first full financial year under new methodology  
+**Methodology:** Online panel (Dynata)  -  first full financial year under new methodology  
 **Sheet count:** 36 (Index + 35 numbered tables)
 
 This is the baseline for the post-2023 series. Cricket values:
 
-Table 17 â€” Participation by activity (adults, national, Jul 2023â€“Jun 2024):
+Table 17  -  Participation by activity (adults, national, Jul 2023â€“Jun 2024):
 - Total rate: 2.47% = 541,743 participants
 - Males: 4.25% = 455,846; Females 0.76% = 83,956
 - Age groups: 15â€“17 (6.60% = 63,978), 18â€“24 (4.35% = 102,401), 25â€“34 (3.81% = 148,769), 35â€“44 (3.34% = 124,445), 45â€“54 (1.92% = 63,589), 55â€“64 (0.78% = 24,009), 65+ (0.32% = 14,551)
 
-Table 19 â€” Organised participation by activity (adults):
+Table 19  -  Organised participation by activity (adults):
 - Total: 1.61% = 351,754 (Males 2.92% = 313,160; Females 0.34% = 37,596)
 
-Table 26 â€” Volunteers top 10 activities:
+Table 26  -  Volunteers top 10 activities:
 - Cricket: 0.85% = 186,857 (Males 1.51% = 150,748; Females 0.19% = 36,109)
 
 ---
@@ -341,7 +341,7 @@ Table 26 â€” Volunteers top 10 activities:
 ### File 6: ausplay_by_sport_2023-07_2024-06.xlsx
 
 **Survey period:** July 2023 to June 2024  
-**Methodology:** Online panel (Dynata) â€” baseline  
+**Methodology:** Online panel (Dynata)  -  baseline  
 **Sheet count:** 8 (Index + 7 numbered tables)
 
 Cricket data matches ausplay_national_2023-07_2024-06.xlsx for all matching tables. No YoY sheet in this file (it was the first period).
@@ -352,14 +352,14 @@ Cricket data matches ausplay_national_2023-07_2024-06.xlsx for all matching tabl
 
 **Survey period:** July 2022 to June 2023  
 **Released:** 31 October 2023  
-**Methodology:** Computer-Assisted Telephone Interviewing (CATI) â€” final telephone period  
+**Methodology:** Computer-Assisted Telephone Interviewing (CATI)  -  final telephone period  
 **Sheet count:** 37 (Index + 36 numbered tables)
 
 **Important structural difference from post-2023 files:** Values in the data tables are expressed in thousands (e.g. Cricket = 648.8 means 648,800 participants). Post-2023 files provide actual counts (e.g. 541,743) alongside participation rates. Pre-2023 files provide estimates in thousands alongside participation rates.
 
 **Cricket data extracted:**
 
-Table 14 â€” Participation by activity (adults):
+Table 14  -  Participation by activity (adults):
 Columns: Activity | Total (000s) | 15â€“17 | 18â€“24 | 25â€“34 | 35â€“44 | 45â€“54 | 55â€“64 | 65+ | Males | Females
 Cricket row 40 values (000s): 648.8 | 49.6 | 104.5 | 185.4 | 132.6 | 110.6 | 38.4 | 27.7 | 572.5 | 76.3
 
@@ -377,16 +377,16 @@ Converting to whole numbers:
 
 Cricket row 175 (participation rates): Total 2.96% | Males 5.13% | Females 0.69%
 
-Table 15 â€” Participation by activity (children):
+Table 15  -  Participation by activity (children):
 Cricket row 40 (000s): 183.3 | 0 | 44.2 | 78.0 | 61.2 | 150.3 | 33.1
 (columns: Total | 0â€“4 | 5â€“8 | 9â€“11 | 12â€“14 | Males | Females)
 Children's total: 183,300
 
-Table 16 â€” Organised participation by activity (adults):
+Table 16  -  Organised participation by activity (adults):
 Cricket row 40 (000s): 448.9 | 35.6 | 78.1 | 127.5 | 82.5 | 83.3 | 26.7 | 15.2 | 411.9 | 37.0
 Organised adults total: 448,900 (69.2% of all adult cricketers)
 
-Table 34 â€” Year-on-year participation by activity (adults) â€” covers last 7 telephone periods:
+Table 34  -  Year-on-year participation by activity (adults)  -  covers last 7 telephone periods:
 Cricket row 25 (counts in 000s): 282.3 | 239.1 | 261.5 | 200.3 | 189.7 | 241.5 | 183.3
 Cricket row 37 (rates): 6.05% | 5.04% | 5.40% | 4.13% | 3.85% | 4.84% | 3.63%
 
@@ -403,7 +403,7 @@ Note: The historical YoY telephone series shows cricket rates ranging from about
 
 Values in thousands. Cricket data matches ausplay_national_2022-07_2023-06.xlsx for all matching tables.
 
-Sheet 7 (Year-on-year by activity â€” top 15 adults):
+Sheet 7 (Year-on-year by activity  -  top 15 adults):
 Cricket row 25 (000s): 282.3 | 239.1 | 261.5 | 200.3 | 189.7 | 241.5 | 183.3
 Cricket row 37 (rates): 0.0605 | 0.0504 | 0.0540 | 0.0413 | 0.0385 | 0.0484 | 0.0363
 
@@ -418,15 +418,15 @@ Cricket row 37 (rates): 0.0605 | 0.0504 | 0.0540 | 0.0413 | 0.0385 | 0.0484 | 0.
 
 Victorian cricket data (telephone methodology, all values in 000s):
 
-Table 9 â€” Participation by activity (adults, VIC):
+Table 9  -  Participation by activity (adults, VIC):
 Cricket row 29 (000s): 207.2 | 184.5 | 22.8 (Total | Males | Females)
 Cricket row 46 (rates): 3.57% total | 6.47% males | 0.77% females
 
-Table 10 â€” Participation by activity (children, VIC):
+Table 10  -  Participation by activity (children, VIC):
 Cricket row 23 (000s): 63.3 | 54.1 | 9.2
 Cricket row 35 (rates): 4.80% total | 8.15% males | 1.40% females
 
-Table 11 â€” Organised participation by activity (adults, VIC):
+Table 11  -  Organised participation by activity (adults, VIC):
 Cricket row 27 (000s): 151.1 | 136.4 | 14.7
 Cricket row 44 (rates): 2.60% total | 4.78% males | 0.50% females
 
@@ -434,7 +434,7 @@ Cricket row 44 (rates): 2.60% total | 4.78% males | 0.50% females
 
 ## Confidence Intervals and Suppression Rules
 
-### Margins of Error â€” Post-2023 Methodology
+### Margins of Error  -  Post-2023 Methodology
 
 AusPlay includes a lookup table of relative and absolute margins of error (Table 8 in the by-sport file). These are pre-computed for a range of estimate sizes by state/territory and national. Key properties:
 
@@ -465,14 +465,14 @@ AusPlay includes a lookup table of relative and absolute margins of error (Table
 
 **Practical implication:** State-level cricket participation estimates for VIC and NSW are statistically meaningful for high-level comparisons but carry MoEs of about Â±13â€“15% at the 95% level. Sub-state or sub-demographic slices (e.g. VIC females) would have very large relative errors and should not be reported as point estimates.
 
-### Suppression Rules â€” Pre-2023 Methodology
+### Suppression Rules  -  Pre-2023 Methodology
 
 Pre-2023 files used the following suppression convention:
 - Zero values in the data tables may represent either genuine zero (no participants) or suppressed cells where the sample was too small to report reliably. The key terms sheet documents: "An estimate is considered unreliable if the relative standard error (RSE) is 25% or greater. Unreliable estimates are shown as 0 in the tables."
 - For cricket, all national and state-level estimates in the telephone series are non-zero and above the suppression threshold.
-- Some age-group cells for cricket at state level show 0 (e.g. VIC pre-2023 children's 0â€“4 age group) â€” these are genuine zeros or suppressed unreliable cells.
+- Some age-group cells for cricket at state level show 0 (e.g. VIC pre-2023 children's 0â€“4 age group)  -  these are genuine zeros or suppressed unreliable cells.
 
-### Suppression Rules â€” Post-2023 Methodology
+### Suppression Rules  -  Post-2023 Methodology
 
 Post-2023 files use a different threshold. The key terms sheet states estimates with RSE >= 25% should be treated as unreliable. In the data tables:
 - Cells showing 0 or very small numbers (e.g. 0.000057 for some minor sports) should be verified against the MoE table before use.
@@ -496,7 +496,7 @@ Post-2023 files use a different threshold. The key terms sheet states estimates 
 - **Sample:** Approximately 20,000 responses per year nationally, panel-weighted to match ABS population benchmarks.
 - **Timing:** Commenced July 2023 onward; first full financial year reported as Jul 2023â€“Jun 2024.
 - **Coverage bias:** Online panels may overcount highly digitally engaged demographics and may undercount older, less digitally active individuals. The Australian Sports Commission conducted a parallel-run study comparing CATI and online results (documented in the "Detailed information about the changes" PDF, available on the results page).
-- **Cricket metric:** Same definition â€” participation rate = proportion of adults participating at least once in 12 months.
+- **Cricket metric:** Same definition  -  participation rate = proportion of adults participating at least once in 12 months.
 
 ### Specific Impact on Cricket
 
@@ -522,7 +522,7 @@ Plausible reasons for the cricket-specific discrepancy:
 |---|---|---|
 | Trend within post-2023 series (2023/24â€“2025/26 FY) | Valid | Consistent methodology; three data points show flat trend (2.47% â†’ 2.43% â†’ 2.43%) |
 | Trend within pre-2023 telephone series (2015â€“2023) | Valid within series | The YoY table in the by-sport file shows within-series telephone trends. Use these for context but label clearly. |
-| Comparison across the break (e.g. 2022/23 phone vs. 2023/24 online) | Invalid â€” not permitted | The 107,000 drop is a measurement artefact. Never present this as a participation decline. |
+| Comparison across the break (e.g. 2022/23 phone vs. 2023/24 online) | Invalid  -  not permitted | The 107,000 drop is a measurement artefact. Never present this as a participation decline. |
 | Long-term trend back to 2015 | Invalid in simple form | Only valid if the Australian Sports Commission's official "bridge" or link factor (from the parallel study) is applied. Without that, cannot be compared. |
 
 ### Identifying the Break in Published Figures
@@ -540,7 +540,7 @@ Any CricketAtlas visualisation showing time series must clearly:
 | Analysis type | Reliability | Reasoning |
 |---|---|---|
 | Participation trend (post-2023 series only, 3 FY periods) | **High** | Three annual data points from consistent online-panel methodology. Cricket flat at 2.43â€“2.47%. |
-| Participation trend (long-term, pre+post 2023) | **Low â€” not feasible without bridge factor** | Methodology break makes direct comparison invalid. The ASC parallel study PDF could provide a bridge factor but it was not downloaded for this workstream. |
+| Participation trend (long-term, pre+post 2023) | **Low  -  not feasible without bridge factor** | Methodology break makes direct comparison invalid. The ASC parallel study PDF could provide a bridge factor but it was not downloaded for this workstream. |
 | National adult participation level (point-in-time) | **High** | 555,760 Â± ~38,500 (95% CI). Relative MoE approximately 7%, acceptable for portfolio-level analysis. |
 | State comparison (NSW vs VIC vs others) | **High for large states; Moderate for smaller states** | NSW, VIC, QLD, SA, WA have adequate samples. NT, ACT, TAS have smaller samples; MoE table shows some estimate sizes unsupported for those territories. |
 | Age group breakdown (adults) | **High** | Seven age bands (15â€“17, 18â€“24, 25â€“34, 35â€“44, 45â€“54, 55â€“64, 65+) with non-trivial cricket counts in all national cells. Youngest male group (8.5%) and oldest (0.3%) are both well above suppression. |
@@ -562,7 +562,7 @@ Any CricketAtlas visualisation showing time series must clearly:
 | Field | Value |
 |---|---|
 | **Source** | Australian Sports Commission AusPlay survey |
-| **Exact URL** | https://ascwrstorageprod001.ausport.gov.au/assets/HSG8O9Aa_FlCCYIO1xddjg.xlsx (signed, expired) â€” fresh link from https://www.ausport.gov.au/clearinghouse/research/ausplay/results |
+| **Exact URL** | https://ascwrstorageprod001.ausport.gov.au/assets/HSG8O9Aa_FlCCYIO1xddjg.xlsx (signed, expired)  -  fresh link from https://www.ausport.gov.au/clearinghouse/research/ausplay/results |
 | **Licence** | Australian Sports Commission website terms of use. Data is published under a Creative Commons Attribution 3.0 Australia licence (CC BY 3.0 AU) as stated in the AusPlay Key Terms document. Attribution required: "Source: Australian Sports Commission AusPlay survey". |
 | **Local filename** | ausplay_national_2026-10.xlsx |
 | **Reference period** | July 2025 to June 2026 (financial year 2025â€“26) |
@@ -583,7 +583,7 @@ Any CricketAtlas visualisation showing time series must clearly:
 |---|---|
 | **Source** | Australian Sports Commission AusPlay survey |
 | **Exact URL** | https://ascwrstorageprod001.ausport.gov.au/assets/RSN0xjBpozsvvWBeCMHgrg.xlsx (signed, expired) |
-| **Licence** | CC BY 3.0 AU â€” same as above |
+| **Licence** | CC BY 3.0 AU  -  same as above |
 | **Local filename** | ausplay_by_sport_2026-10.xlsx |
 | **Reference period** | July 2025 to June 2026 |
 | **Geographic granularity** | National only |
@@ -682,7 +682,7 @@ Any CricketAtlas visualisation showing time series must clearly:
 | Field | Value |
 |---|---|
 | **Source** | Australian Sports Commission AusPlay survey |
-| **Exact URL** | https://ascwrstorageprod001.ausport.gov.au/assets/1123267-FRMi7de5QN2t8y6o80MLJw.xlsx (signed, expired â€” fresh link from https://www.ausport.gov.au/clearinghouse/research/ausplay/2015-2023) |
+| **Exact URL** | https://ascwrstorageprod001.ausport.gov.au/assets/1123267-FRMi7de5QN2t8y6o80MLJw.xlsx (signed, expired  -  fresh link from https://www.ausport.gov.au/clearinghouse/research/ausplay/2015-2023) |
 | **Licence** | CC BY 3.0 AU |
 | **Local filename** | ausplay_national_2022-07_2023-06.xlsx |
 | **Reference period** | July 2022 to June 2023 (final CATI telephone period) |
@@ -691,8 +691,8 @@ Any CricketAtlas visualisation showing time series must clearly:
 | **Row count** | Table 14: 286 rows |
 | **Missingness** | Some age-group cells for minor sports show 0 (suppressed). Cricket national cells are all non-zero and reliable. |
 | **Suitable join keys** | Activity name ("Cricket") |
-| **Potential analytical applications** | (1) Documents the final CATI-era cricket participation estimate (648,800 adults). (2) The YoY telephone series (Table 34) provides within-series context back to ~2016 â€” useful for showing long-term context if clearly labelled with methodology caveat. (3) Pre/post-2023 comparison document: confirms the break magnitude for cricket (107,000 apparent decline, entirely methodological). |
-| **Limitations** | CANNOT be compared to post-2023 data. Values in thousands (not whole counts). No sub-state geography. 15â€“17 age group for cricket pre-2023 is 49,600 vs. 86,765 post-2023 â€” this is likely a methodological artefact (young people less likely to respond to phone surveys). |
+| **Potential analytical applications** | (1) Documents the final CATI-era cricket participation estimate (648,800 adults). (2) The YoY telephone series (Table 34) provides within-series context back to ~2016  -  useful for showing long-term context if clearly labelled with methodology caveat. (3) Pre/post-2023 comparison document: confirms the break magnitude for cricket (107,000 apparent decline, entirely methodological). |
+| **Limitations** | CANNOT be compared to post-2023 data. Values in thousands (not whole counts). No sub-state geography. 15â€“17 age group for cricket pre-2023 is 49,600 vs. 86,765 post-2023  -  this is likely a methodological artefact (young people less likely to respond to phone surveys). |
 | **Verification status** | **Downloaded and inspected** |
 
 ---
@@ -731,7 +731,7 @@ Any CricketAtlas visualisation showing time series must clearly:
 | **Row count** | Tables: ~100 rows each |
 | **Missingness** | None for cricket in VIC |
 | **Suitable join keys** | Activity name ("Cricket") |
-| **Potential analytical applications** | Documents the pre-2023 VIC cricket participation (207,200 adults, 3.57% rate) for comparison with the 2026-10 VIC figure (150,311, 2.57%) â€” again this apparent decline is methodological, but recording it is important for data integrity. |
+| **Potential analytical applications** | Documents the pre-2023 VIC cricket participation (207,200 adults, 3.57% rate) for comparison with the 2026-10 VIC figure (150,311, 2.57%)  -  again this apparent decline is methodological, but recording it is important for data integrity. |
 | **Limitations** | CATI only. VIC adult female figure (22,800) confirms long-standing gender participation gap. |
 | **Verification status** | **Downloaded and inspected** |
 

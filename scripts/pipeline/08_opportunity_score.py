@@ -37,7 +37,7 @@ FACILITY_COUNTS_IN = STAGING / "facility_counts_sa2.parquet"
 BOUNDARIES_META_IN = STAGING / "sa2_boundaries_meta.parquet"
 SCORES_OUT = STAGING / "opportunity_scores.parquet"
 
-# PROVISIONAL weights â€” explicitly not finalised
+# PROVISIONAL weights  -  explicitly not finalised
 WEIGHT_YOUTH_DENSITY = 0.40
 WEIGHT_INVERSE_FACILITY = 0.40
 WEIGHT_IEO = 0.20
@@ -92,14 +92,14 @@ def main():
     print("\nJoining tables on sa2_code...")
     df = bounds.copy()
 
-    # Population â€” keep youth and total columns
+    # Population  -  keep youth and total columns
     pop_cols = ['sa2_code', 'sa2_name']
     for col in ('pop_5_17_approx', 'pop_5_12_approx', 'pop_0_17_approx', 'total_persons'):
         if col in pop.columns:
             pop_cols.append(col)
     df = df.merge(pop[pop_cols], on='sa2_code', how='left', suffixes=('', '_pop'))
 
-    # SEIFA â€” keep all index scores and deciles
+    # SEIFA  -  keep all index scores and deciles
     seifa_cols = ['sa2_code']
     for col in seifa.columns:
         if col not in ('sa2_code', 'sa2_name'):
@@ -131,12 +131,12 @@ def main():
     # --- Compute input indicators ---
     print("\nComputing indicators...")
 
-    # 1. Youth share (proxy for youth density â€” proportion of population aged 5-17)
+    # 1. Youth share (proxy for youth density  -  proportion of population aged 5-17)
     # [PROXY MEASURE]: uses approximate population band, not exact youth count
     df['youth_share'] = df['pop_5_17_approx'] / df['total_persons'].replace(0, np.nan)
     df['youth_share'] = df['youth_share'].fillna(0).clip(0, 1)
 
-    # 2. Inverse facility ratio (SA2s with fewer facilities score higher â€” more opportunity)
+    # 2. Inverse facility ratio (SA2s with fewer facilities score higher  -  more opportunity)
     # [PROXY MEASURE]: raw facility count without normalising by population or area
     df['facility_count_safe'] = df['facility_count_total'].fillna(0)
     # Normalise facility count 0-1 (high = well-serviced), then invert
@@ -145,7 +145,7 @@ def main():
 
     # 3. IEO score (higher = more advantaged = less likely to have access barriers)
     # We INVERT: low IEO (disadvantaged) â†’ high opportunity score (more in need of support)
-    # [HYPOTHESIS]: IEO captures relevant access barriers â€” to be validated in Phase 3
+    # [HYPOTHESIS]: IEO captures relevant access barriers  -  to be validated in Phase 3
     ieo = df['ieo_score'].fillna(df['ieo_score'].median())
     df['ieo_norm'] = min_max_norm(ieo)
     df['ieo_inverted'] = 1.0 - df['ieo_norm']  # invert: low IEO â†’ high score

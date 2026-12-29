@@ -1,9 +1,9 @@
-# Workstream 6 — Cricket Infrastructure and Accessibility: Data Verification
+﻿# Workstream 6 - Cricket Infrastructure and Accessibility: Data Verification
 
 **Date:** 2026-12-18
-**Workstream:** WS6 — Infrastructure and Accessibility Analysis
+**Workstream:** WS6 - Infrastructure and Accessibility Analysis
 **Purpose:** Assess whether geographic data on Victorian cricket facilities is sufficient to analyse participation access.
-**Status:** Research complete — data downloaded, inspected, cross-compared.
+**Status:** Research complete - data downloaded, inspected, cross-compared.
 
 ---
 
@@ -11,18 +11,18 @@
 
 A Victorian cricket infrastructure accessibility analysis is **partially feasible** using currently available open data. Two sources have been successfully downloaded and inspected:
 
-1. **DataVic — DJSIR Sport and Recreational Facilities list** (XLSX, downloaded and inspected): 1,624 cricket-specific rows covering 1,485 distinct venues across 82 Victorian LGAs, with 99.7% coordinate completeness. This is the richest administrative dataset available. Its critical limitation is that the underlying data was published in August 2020 and has not been refreshed, making it five-plus years stale as of December 2026.
+1. **DataVic - DJSIR Sport and Recreational Facilities list** (XLSX, downloaded and inspected): 1,624 cricket-specific rows covering 1,485 distinct venues across 82 Victorian LGAs, with 99.7% coordinate completeness. This is the richest administrative dataset available. Its critical limitation is that the underlying data was published in August 2020 and has not been refreshed, making it five-plus years stale as of December 2026.
 
-2. **OpenStreetMap — Victoria sport=cricket** (JSON, downloaded and inspected): 2,430 elements (30 nodes + 2,400 ways), all with coordinates, covering individual cricket pitches rather than facilities. OSM is current but structurally sparse — 85% of elements are unnamed, 99.3% lack address data, and the data does not distinguish active clubs from disused or seasonal grounds.
+2. **OpenStreetMap - Victoria sport=cricket** (JSON, downloaded and inspected): 2,430 elements (30 nodes + 2,400 ways), all with coordinates, covering individual cricket pitches rather than facilities. OSM is current but structurally sparse - 85% of elements are unnamed, 99.3% lack address data, and the data does not distinguish active clubs from disused or seasonal grounds.
 
 **Neither source cleanly identifies currently active cricket clubs** as distinct from physical facilities. Neither can be used without supplementary club or competition data to confirm that a ground is in active competitive use. A partial accessibility analysis is feasible using the DataVic coordinates and LGA fields; a full active-participation accessibility analysis requires cross-referencing with Cricket Victoria club registration data.
 
 **Feasibility verdict: Partially feasible**
 - Geographic distribution of cricket facilities by LGA: **Yes**, DataVic provides this.
 - Accessibility analysis (distance to facilities, population coverage): **Yes**, with coordinate data available.
-- Identification of active clubs vs dormant grounds: **No** — requires Cricket Victoria operational data.
-- Currency of the facility data: **No** — DataVic data is from 2020; OSM is current but sparse.
-- Distinguishing grounds / clubs / training facilities: **Partial** — DataVic has surface types and "Cricket (Indoor)" for nets; clubs vs grounds not distinguished.
+- Identification of active clubs vs dormant grounds: **No** - requires Cricket Victoria operational data.
+- Currency of the facility data: **No** - DataVic data is from 2020; OSM is current but sparse.
+- Distinguishing grounds / clubs / training facilities: **Partial** - DataVic has surface types and "Cricket (Indoor)" for nets; clubs vs grounds not distinguished.
 
 ---
 
@@ -30,7 +30,7 @@ A Victorian cricket infrastructure accessibility analysis is **partially feasibl
 
 ---
 
-### Dataset 1: DataVic — Sport and Recreational Facilities list (DJSIR)
+### Dataset 1: DataVic - Sport and Recreational Facilities list (DJSIR)
 
 | Field | Value |
 |---|---|
@@ -67,7 +67,7 @@ The dataset is structured in long format: one row per facility-sport combination
 |---|---|---|
 | Latitude | 1,619 / 1,624 | 5 missing |
 | Longitude | 1,619 / 1,624 | 5 missing |
-| Valid Victoria coordinates (-39.5 to -33.5 lat) | 1,618 | 1 swapped (Woorinen Recreation Reserve, Swan Hill — lat/lon transposed) |
+| Valid Victoria coordinates (-39.5 to -33.5 lat) | 1,618 | 1 swapped (Woorinen Recreation Reserve, Swan Hill - lat/lon transposed) |
 | LGA Name | 1,623 / 1,624 | 1 missing |
 | Facility Ownership | 1,347 / 1,624 | 277 blank |
 | Facility Category | 1,210 / 1,624 | 414 blank |
@@ -158,14 +158,14 @@ The dataset is structured in long format: one row per facility-sport combination
 
 ---
 
-### Dataset 2: OpenStreetMap — Victoria cricket facilities (sport=cricket)
+### Dataset 2: OpenStreetMap - Victoria cricket facilities (sport=cricket)
 
 | Field | Value |
 |---|---|
 | **Source** | OpenStreetMap contributors |
 | **Query** | Overpass API: `sport=cricket` within Victoria bounding box (-39.2, 140.9, -34.0, 149.9) |
 | **Exact query URL** | `https://overpass-api.de/api/interpreter?data=[out:json][timeout:60];(way["sport"="cricket"](-39.2,140.9,-34.0,149.9);node["sport"="cricket"](-39.2,140.9,-34.0,149.9););out center;` |
-| **Licence** | Open Database Licence (ODbL) — requires attribution and share-alike |
+| **Licence** | Open Database Licence (ODbL) - requires attribution and share-alike |
 | **Local filename** | `data/raw/infrastructure/osm_cricket_victoria.json` |
 | **Reference date** | Retrieved 2026-12-18 (OSM data is continuously updated; this is a snapshot) |
 | **Format** | JSON (Overpass API format, 2.1 MB) |
@@ -191,12 +191,12 @@ The dataset is structured in long format: one row per facility-sport combination
 | lit | 561 / 2,430 | Lighting information |
 | name | 365 / 2,430 | 15% named |
 | source | 304 / 2,430 | Authorship/survey source |
-| addr:street | 16 / 2,430 | — |
-| addr:suburb | 13 / 2,430 | — |
-| addr:housenumber | 12 / 2,430 | — |
-| addr:postcode | 12 / 2,430 | — |
+| addr:street | 16 / 2,430 | - |
+| addr:suburb | 13 / 2,430 | - |
+| addr:housenumber | 12 / 2,430 | - |
+| addr:postcode | 12 / 2,430 | - |
 | club | 30 / 2,430 | Present on node elements |
-| website | 11 / 2,430 | — |
+| website | 11 / 2,430 | - |
 
 #### Coordinate completeness
 
@@ -215,13 +215,13 @@ All 2,430 elements have coordinates (100%). Ways are exported with `center` coor
 | stadium | 1 |
 | Other | 2 |
 
-The dominant element type is `leisure=pitch` — these are the actual playing surface polygons. The 22 `practice_pitch` elements are likely cricket net facilities (confirmed by this tag's OSM definition). The 30 node elements without `leisure=pitch` tags represent club buildings, entrances, or points of interest tagged with `sport=cricket`.
+The dominant element type is `leisure=pitch` - these are the actual playing surface polygons. The 22 `practice_pitch` elements are likely cricket net facilities (confirmed by this tag's OSM definition). The 30 node elements without `leisure=pitch` tags represent club buildings, entrances, or points of interest tagged with `sport=cricket`.
 
 #### Surface type distribution
 
 | surface value | Count |
 |---|---|
-| (blank — no surface tag) | 1,600 |
+| (blank - no surface tag) | 1,600 |
 | grass | 755 |
 | artificial_turf | 38 |
 | concrete | 15 |
@@ -247,7 +247,7 @@ A small number of elements fall outside Victoria proper (near the NSW border), c
 
 - Current snapshot of cricket pitch locations (more up-to-date than DataVic 2020 data)
 - Spatial extent of pitches (way polygons available via separate Overpass query)
-- Surface type distribution (partial — 34% coverage)
+- Surface type distribution (partial - 34% coverage)
 - Net/training facility identification via `practice_pitch` tag
 - Supplementing DataVic to cover facilities added after 2020
 
@@ -269,7 +269,7 @@ A small number of elements fall outside Victoria proper (near the NSW border), c
 
 ---
 
-### Dataset 3: DataVic — Sport and Recreation Playing Surfaces (City of Casey)
+### Dataset 3: DataVic - Sport and Recreation Playing Surfaces (City of Casey)
 
 | Field | Value |
 |---|---|
@@ -286,7 +286,7 @@ This dataset is tagged with "cricket", "cricket net", and other sports. It cover
 
 ---
 
-### Dataset 4: City of Melbourne — Landmarks and Places of Interest
+### Dataset 4: City of Melbourne - Landmarks and Places of Interest
 
 | Field | Value |
 |---|---|
@@ -303,7 +303,7 @@ This dataset has 242 total records and contains fields: `theme`, `sub_theme`, `f
 
 ---
 
-### Dataset 5: data.gov.au — National Sport Facilities
+### Dataset 5: data.gov.au - National Sport Facilities
 
 | Field | Value |
 |---|---|
@@ -321,7 +321,7 @@ The Australian Sports Commission was checked as a potential publisher of a natio
 
 ---
 
-### Dataset 6: OpenStreetMap — Nominatim validation sample
+### Dataset 6: OpenStreetMap - Nominatim validation sample
 
 As a validation step, three known Victorian cricket venues were queried against the Nominatim geocoding service to confirm OSM captures major facilities:
 
@@ -435,7 +435,7 @@ The DataVic dataset can support a physical accessibility analysis (how far is th
 
 2. **Refresh of the DataVic DJSIR dataset:** The 2020 underlying data is the core limitation of that dataset. DJSIR should be contacted to request a data refresh or to understand the update schedule.
 
-3. **LGA boundary spatial join layer:** To assign OSM elements to LGAs, the ABS Digital Boundaries — LGA 2023 (or current year) ESRI shapefile is required. This is freely available from the ABS. With it, all 2,430 OSM elements can be assigned to LGAs and counts produced.
+3. **LGA boundary spatial join layer:** To assign OSM elements to LGAs, the ABS Digital Boundaries - LGA 2023 (or current year) ESRI shapefile is required. This is freely available from the ABS. With it, all 2,430 OSM elements can be assigned to LGAs and counts produced.
 
 4. **Supplementary LGA open data:** Some LGAs maintain their own sports facility registers (City of Casey, potentially others). A systematic audit of Victorian LGA open data portals would take approximately one day's effort and could identify additional sources for LGAs underrepresented in the DataVic data.
 
@@ -470,7 +470,7 @@ The DataVic dataset can support a physical accessibility analysis (how far is th
 ## References and Citations
 
 - DataVic DJSIR Sport and Recreational Facilities list: https://discover.data.vic.gov.au/dataset/sport-and-recreational-facilities-list (accessed 2026-12-18)
-- OpenStreetMap: https://www.openstreetmap.org — data retrieved via Overpass API https://overpass-api.de (accessed 2026-12-18)
+- OpenStreetMap: https://www.openstreetmap.org - data retrieved via Overpass API https://overpass-api.de (accessed 2026-12-18)
 - DataVic CKAN API: https://discover.data.vic.gov.au/api/3/action/package_search
 - City of Melbourne open data: https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/landmarks-and-places-of-interest-including-schools-theatres-health-services-spor/records (accessed 2026-12-18)
 - Nominatim geocoding: https://nominatim.openstreetmap.org (used for MCG, Junction Oval, Albert Ground validation only)

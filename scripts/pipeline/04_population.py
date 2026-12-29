@@ -1,7 +1,7 @@
-"""
+﻿"""
 Pipeline Script 04: ABS Estimated Resident Population by SA2
 =============================================================
-Input:  data/raw/abs/population_by_age_sa2.xlsx  (Table 3 — Persons, 30 June 2025)
+Input:  data/raw/abs/population_by_age_sa2.xlsx  (Table 3 - Persons, 30 June 2025)
 Output: data/processed/staging/population_sa2.parquet
 
 Column layout (0-indexed positional after skiprows=6, header=None):
@@ -13,7 +13,7 @@ Column layout (0-indexed positional after skiprows=6, header=None):
   5  = sa4_name
   6  = sa3_code
   7  = sa3_name
-  8  = sa2_code (stored as float, e.g. 201011001.0 — convert to 9-digit str)
+  8  = sa2_code (stored as float, e.g. 201011001.0 - convert to 9-digit str)
   9  = sa2_name
   10 = age 0-4,  11 = age 5-9,  12 = age 10-14, 13 = age 15-19
   14 = age 20-24, 15 = age 25-29, ... 27 = age 85+
@@ -45,7 +45,7 @@ vic["sa2_code"] = vic[8].astype(int).astype(str).str.zfill(9)
 # Validate all codes are exactly 9 digits
 bad = vic[vic["sa2_code"].str.len() != 9]
 if len(bad):
-    print(f"WARNING: {len(bad)} rows with non-9-digit SA2 codes — dropping")
+    print(f"WARNING: {len(bad)} rows with non-9-digit SA2 codes - dropping")
     vic = vic[vic["sa2_code"].str.len() == 9]
 
 print(f"Valid Victoria SA2 rows: {len(vic)}")

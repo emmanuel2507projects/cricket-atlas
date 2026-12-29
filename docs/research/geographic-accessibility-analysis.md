@@ -1,5 +1,5 @@
-# Victorian Geographic Accessibility Analysis
-## CricketAtlas — Phase 3 Research
+﻿# Victorian Geographic Accessibility Analysis
+## CricketAtlas - Phase 3 Research
 
 **Date:** 2026-12-18
 **Status:** Phase 3 output
@@ -13,7 +13,7 @@ This analysis examines the geographic distribution of cricket infrastructure acr
 
 **Key findings:**
 
-- **44 SA2s** (8.5%) have no recorded cricket facility within their boundaries. [VERIFIED FACT — from facility spatial join to SA2 boundaries using unsimplified ABS geometry]
+- **44 SA2s** (8.5%) have no recorded cricket facility within their boundaries. [VERIFIED FACT - from facility spatial join to SA2 boundaries using unsimplified ABS geometry]
 - 3,499 total cricket facility assignments across 516 eligible SA2s (average 6.8 per SA2). [VERIFIED FACT]
 - The highest concentration is 23 facilities in a single SA2, suggesting established cricket precincts. [VERIFIED FACT]
 - Median nearest facility distance: 0.95 km
@@ -42,7 +42,7 @@ This analysis examines the geographic distribution of cricket infrastructure acr
 
 ### Socioeconomic context
 - **ABS SEIFA 2021**: IEO (Index of Education and Occupation) used as socioeconomic context variable.
-- [PROXY MEASURE]: IEO decile reflects area-level context — it cannot be used to infer individual circumstances or preferences.
+- [PROXY MEASURE]: IEO decile reflects area-level context - it cannot be used to infer individual circumstances or preferences.
 
 ---
 
@@ -62,7 +62,7 @@ This analysis examines the geographic distribution of cricket infrastructure acr
 ### SA2s with 0 facilities, ranked by youth population
 
 The following SA2s have no recorded cricket facility and the largest estimated youth populations (5–17 approx).
-These represent **potential areas for further investigation** — not confirmed gaps, since proximity to adjacent SA2 facilities is not captured at the boundary level.
+These represent **potential areas for further investigation** - not confirmed gaps, since proximity to adjacent SA2 facilities is not captured at the boundary level.
 
 ```
                  sa2_name  pop_5_17_approx  nearest_facility_km  ieo_decile
