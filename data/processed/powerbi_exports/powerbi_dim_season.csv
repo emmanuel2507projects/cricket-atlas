@@ -1,0 +1,8 @@
+season,season_start_year,season_end_year,is_covid_affected,season_context
+2019-20,2019,2020,False,standard
+2020-21,2020,2021,True,COVID-19 disruption
+2021-22,2021,2022,False,standard
+2022-23,2022,2023,False,standard
+2023-24,2023,2024,False,post-pandemic recovery
+2024-25,2024,2025,False,post-pandemic recovery
+2025-26,2025,2026,False,post-pandemic recovery

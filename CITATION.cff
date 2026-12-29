@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >
+  If you reference or build on this project, please cite it using the
+  metadata below.
+title: "CricketAtlas: Understanding Australian community cricket through data"
+version: "1.0.0"
+date-released: "2026-12-29"
+url: "https://cricketatlas.pages.dev"
+repository-code: "https://github.com/emmanuel2507projects/cricket-atlas"
+license: MIT
+abstract: >
+  CricketAtlas is an independent, research-driven analytics project that
+  combines seven public datasets (ABS Census, SEIFA, population estimates,
+  SA2 boundaries, AusPlay, OpenStreetMap, and DataVic) into a reproducible
+  Python data pipeline. The pipeline produces an opportunity score for 516
+  Victorian SA2 communities, surfaced through a React TypeScript web
+  application. The project addresses the research question: where could
+  community cricket grow next?
+keywords:
+  - cricket
+  - geospatial analysis
+  - community sport
+  - data engineering
+  - open data
+  - Victoria
+  - Australia
+  - DuckDB
+  - GeoPandas
+authors:
+  - family-names: Martin
+    given-names: Emmanuel
+    # Add orcid: "https://orcid.org/0000-0000-0000-0000" if applicable
