@@ -1,4 +1,4 @@
-﻿# CricketAtlas  -  Data Architecture
+# CricketAtlas  -  Data Architecture
 ## CricketAtlas
 
 **Document version:** 1.0  

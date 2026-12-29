@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Script 06: SA2 Boundaries - Victoria
 ==============================================
 Input:  data/raw/abs/boundaries/SA2_2021_AUST_GDA2020/SA2_2021_AUST_GDA2020.shp

@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Step 07: Facility to SA2 Spatial Join
 ===============================================
 Joins cricket facilities (DataVic + OSM) to Victorian SA2 boundaries

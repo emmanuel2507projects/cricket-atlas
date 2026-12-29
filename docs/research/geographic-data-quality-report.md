@@ -1,4 +1,4 @@
-﻿# Geographic Data Quality Report
+# Geographic Data Quality Report
 ## CricketAtlas Phase 3 - Priority 1 Investigation
 
 **Date:** 2026-12-18

@@ -1,4 +1,4 @@
-﻿"""
+"""
 Geographic Data Quality Investigation  -  CricketAtlas Phase 3 Priority 1
 ========================================================================
 Investigates and corrects geographic data quality issues:

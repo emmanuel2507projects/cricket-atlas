@@ -1,4 +1,4 @@
-﻿"""
+"""
 Tests for census pipeline output.
 Run: pytest tests/pipeline/test_census.py -v
 """

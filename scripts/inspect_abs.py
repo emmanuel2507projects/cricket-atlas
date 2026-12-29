@@ -1,4 +1,4 @@
-﻿"""
+"""
 inspect_abs.py  -  Workstream 5: ABS Demographic and Geography Data Inspection
 
 Loads downloaded ABS files, prints shape and column names, runs a Victoria

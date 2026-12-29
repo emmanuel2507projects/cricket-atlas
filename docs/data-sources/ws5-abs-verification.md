@@ -1,4 +1,4 @@
-﻿# Workstream 5 - ABS Demographic and Geography Data Verification
+# Workstream 5 - ABS Demographic and Geography Data Verification
 
 **CricketAtlas Portfolio Project**
 **Prepared:** December 2026

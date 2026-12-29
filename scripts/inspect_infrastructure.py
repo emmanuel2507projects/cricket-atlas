@@ -1,4 +1,4 @@
-﻿"""
+"""
 Workstream 6  -  Cricket Infrastructure and Accessibility
 Inspection script: loads DataVic and OSM cricket facility data,
 produces counts by LGA/region, and compares the two sources.

@@ -1,4 +1,4 @@
-﻿"""
+"""
 CricketAtlas Pipeline  -  Master Execution Script
 ================================================
 Executes the full data engineering pipeline in order.

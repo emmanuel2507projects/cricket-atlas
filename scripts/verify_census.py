@@ -1,4 +1,4 @@
-﻿"""
+"""
 verify_census.py  -  Cricket Australia National Census Time Series Validation Script
 ===================================================================================
 Workstream 1: National Cricket Census Time Series

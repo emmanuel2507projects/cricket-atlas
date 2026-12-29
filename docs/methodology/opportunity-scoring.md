@@ -1,4 +1,4 @@
-﻿# Analytical Methodology
+# Analytical Methodology
 ## CricketAtlas Portfolio  -  Community Cricket Data & Insights Analyst, Cricket Australia
 
 **Version:** 1.0  

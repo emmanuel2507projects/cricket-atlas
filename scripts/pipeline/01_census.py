@@ -1,4 +1,4 @@
-﻿"""
+"""
 CricketAtlas Pipeline  -  Stage 01: Census Time Series
 =====================================================
 Reads raw census_timeseries.csv, validates schema and business rules,

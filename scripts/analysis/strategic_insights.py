@@ -1,4 +1,4 @@
-﻿"""
+"""
 Phase 3 WS5: Strategic Insights Synthesis
 ==========================================
 Synthesises findings from WS1-WS4 into actionable insights for the

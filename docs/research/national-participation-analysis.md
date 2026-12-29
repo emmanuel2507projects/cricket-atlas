@@ -1,4 +1,4 @@
-﻿# National Participation Analysis
+# National Participation Analysis
 ## CricketAtlas - Phase 3 Workstream 1
 
 **Prepared:** 2026-12-18  

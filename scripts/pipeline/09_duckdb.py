@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Step 09: DuckDB Analytical Database
 =============================================
 Loads all staging parquet files into DuckDB and creates fact/dimension

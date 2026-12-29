@@ -1,4 +1,4 @@
-﻿# Workstream 2  -  AusPlay Data Verification
+# Workstream 2  -  AusPlay Data Verification
 
 **Project:** CricketAtlas  
 **Role target:** Community Cricket Data & Insights Analyst, Cricket Australia  

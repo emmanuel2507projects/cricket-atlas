@@ -1,4 +1,4 @@
-﻿# CricketAtlas
+# CricketAtlas
 
 **Understanding Australian community cricket through data.**
 

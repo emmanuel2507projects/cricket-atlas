@@ -1,4 +1,4 @@
-﻿# KPI Dictionary
+# KPI Dictionary
 ## CricketAtlas  -  Community Cricket Growth Intelligence
 
 **Document version:** 1.0  

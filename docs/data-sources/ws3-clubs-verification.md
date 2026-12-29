@@ -1,4 +1,4 @@
-﻿# Workstream 3  -  Club and Program Location Data: Verification Report
+# Workstream 3  -  Club and Program Location Data: Verification Report
 
 **Project:** Cricket Atlas portfolio  -  Community Cricket Data & Insights Analyst (Cricket Australia)  
 **Date compiled:** 2026-12-18  

@@ -1,4 +1,4 @@
-﻿# Dataset Feasibility Report
+# Dataset Feasibility Report
 ## CricketAtlas Portfolio - Consolidated Assessment
 
 **Date:** 2026-12-18  

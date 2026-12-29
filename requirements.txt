@@ -1,4 +1,4 @@
-﻿# CricketAtlas â€” Python pipeline dependencies
+# CricketAtlas â€” Python pipeline dependencies
 # Install: pip install -r requirements.txt
 # Tested with Python 3.11
 

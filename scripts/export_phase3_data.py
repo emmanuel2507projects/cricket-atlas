@@ -1,4 +1,4 @@
-﻿"""
+"""
 Phase 3 â†’ Frontend Export Bridge
 ==================================
 Generates enriched JSON exports from Phase 3 analytical parquets,

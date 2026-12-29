@@ -1,4 +1,4 @@
-﻿"""
+"""
 Tests for geospatial pipeline outputs: boundaries, facilities, SA2 join.
 Run: pytest tests/pipeline/test_geospatial.py -v
 """

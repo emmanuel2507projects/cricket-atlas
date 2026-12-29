@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Script 04: ABS Estimated Resident Population by SA2
 =============================================================
 Input:  data/raw/abs/population_by_age_sa2.xlsx  (Table 3 - Persons, 30 June 2025)

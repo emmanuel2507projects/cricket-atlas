@@ -1,4 +1,4 @@
-﻿"""
+"""
 Phase 3 WS4: Opportunity Index Validation and Sensitivity Analysis
 ==================================================================
 Investigates the provisional 40/40/20 opportunity scoring model.

@@ -1,4 +1,4 @@
-﻿# Workstream 6 - Cricket Infrastructure and Accessibility: Data Verification
+# Workstream 6 - Cricket Infrastructure and Accessibility: Data Verification
 
 **Date:** 2026-12-18
 **Workstream:** WS6 - Infrastructure and Accessibility Analysis

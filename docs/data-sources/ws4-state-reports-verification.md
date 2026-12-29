@@ -1,4 +1,4 @@
-﻿# Workstream 4: State and Territory Annual Reports Verification
+# Workstream 4: State and Territory Annual Reports Verification
 ## CricketAtlas Portfolio  -  Data Verification Research
 
 **Research Date:** December 2026  

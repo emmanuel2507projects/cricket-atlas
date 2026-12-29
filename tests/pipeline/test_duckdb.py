@@ -1,4 +1,4 @@
-﻿"""
+"""
 Tests for the DuckDB analytical database.
 Run: pytest tests/pipeline/test_duckdb.py -v
 """

@@ -1,4 +1,4 @@
-﻿# AusPlay Participation Analysis
+# AusPlay Participation Analysis
 ## CricketAtlas - Phase 3 Workstream 2
 
 **Prepared:** 2026-12-18  

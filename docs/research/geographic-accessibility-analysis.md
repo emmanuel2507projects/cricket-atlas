@@ -1,4 +1,4 @@
-﻿# Victorian Geographic Accessibility Analysis
+# Victorian Geographic Accessibility Analysis
 ## CricketAtlas - Phase 3 Research
 
 **Date:** 2026-12-18

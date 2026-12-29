@@ -1,4 +1,4 @@
-﻿# Validation Closure Report
+# Validation Closure Report
 ## CricketAtlas Portfolio - Data Quality Issue Resolution
 
 **Workstreams addressed:** WS1 (National Cricket Census), WS2 (AusPlay)  

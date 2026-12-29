@@ -1,4 +1,4 @@
-﻿"""
+"""
 inspect_clubs.py
 Cricket Atlas -- Workstream 3: Club and Program Location Data Inspection
 

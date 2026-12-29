@@ -1,4 +1,4 @@
-﻿"""
+"""
 CricketAtlas Pipeline  -  Stage 02: AusPlay Survey Data
 ======================================================
 Extracts cricket participation data from 9 AusPlay Excel files,

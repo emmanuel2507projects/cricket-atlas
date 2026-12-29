@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Step 10: Website JSON Exports
 =======================================
 Generates website-ready JSON files from the DuckDB analytical database.

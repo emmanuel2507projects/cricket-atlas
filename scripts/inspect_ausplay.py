@@ -1,4 +1,4 @@
-﻿"""
+"""
 AusPlay Excel File Inspection Script
 =====================================
 Loads each downloaded AusPlay Excel file, prints sheet names and column

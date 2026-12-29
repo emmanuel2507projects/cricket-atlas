@@ -1,4 +1,4 @@
-﻿# WS1  -  National Cricket Census Time Series: Verification Report
+# WS1  -  National Cricket Census Time Series: Verification Report
 
 **Workstream:** 1  -  National Cricket Census  
 **Prepared for:** CricketAtlas portfolio project (Community Cricket Data & Insights Analyst, Cricket Australia)  

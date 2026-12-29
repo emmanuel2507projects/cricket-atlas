@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Step 08: Opportunity Score Computation (PROVISIONAL)
 =============================================================
 Computes the Victorian Community Cricket Opportunity Score per SA2.

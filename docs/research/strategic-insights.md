@@ -1,4 +1,4 @@
-﻿# Strategic Insights
+# Strategic Insights
 ## CricketAtlas  -  Phase 3 Research
 
 **Date:** 2026-12-18

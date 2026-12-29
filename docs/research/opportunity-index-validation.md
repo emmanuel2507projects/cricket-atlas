@@ -1,4 +1,4 @@
-﻿# Opportunity Index Validation Report
+# Opportunity Index Validation Report
 ## CricketAtlas - Phase 3 Research
 
 **Date:** 2026-12-18

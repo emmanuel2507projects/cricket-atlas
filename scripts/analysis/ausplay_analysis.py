@@ -1,4 +1,4 @@
-﻿"""
+"""
 AusPlay Participation Analysis  -  CricketAtlas Phase 3 Workstream 2
 ===================================================================
 Exploratory analysis of validated AusPlay datasets (9 Excel files,

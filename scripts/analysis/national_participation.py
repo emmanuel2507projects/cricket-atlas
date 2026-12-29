@@ -1,4 +1,4 @@
-﻿"""
+"""
 National Participation Analysis  -  CricketAtlas Phase 3 Workstream 1
 =====================================================================
 Analyses the national cricket census timeseries to produce participation

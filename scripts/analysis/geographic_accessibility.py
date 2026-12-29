@@ -1,4 +1,4 @@
-﻿"""
+"""
 Phase 3 WS3: Victorian Geographic Accessibility Analysis
 =========================================================
 Analyses the geographic distribution of cricket facilities relative to

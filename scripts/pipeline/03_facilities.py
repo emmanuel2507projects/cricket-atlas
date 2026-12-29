@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Script 03: Cricket Facilities - DataVic + OSM Victoria
 ================================================================
 Inputs:
